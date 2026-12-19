@@ -498,7 +498,8 @@
 	},
 	"mainhand": {
 		"name": "Mano principale",
-		"desc": "Per le armi della mano principale."
+		"desc": "Per le armi della mano principale.",
+		"emptyDesc": "Pugni"
 	},
 	"offhand": {
 		"name": "Mano secondaria",
@@ -534,15 +535,18 @@
 	},
 	"chest": {
 		"name": "Torso",
-		"desc": "armatura."
+		"desc": "armatura.",
+		"emptyDesc": "Camicia da popolano"
 	},
 	"shins": {
 		"name": "Stinchi",
-		"desc": "armatura."
+		"desc": "armatura.",
+		"emptyDesc": "Pantaloni da popolano"
 	},
 	"feet": {
 		"name": "Piedi",
-		"desc": "armatura."
+		"desc": "armatura.",
+		"emptyDesc": "Stivali da popolano"
 	},
 	"cleanstables": {
 		"name": "Pulisci le stalle",
@@ -645,7 +649,8 @@
 	"act_mine": {
 		"name": "Scava in miniera",
 		"desc": "Scava nelle profondità in cerca di gemme dal potenziale mistico. Serve una miniera o abbastanza geoscultura.",
-		"verb": "scavando"
+		"verb": "scavando",
+		"needtext": "Devi possedere un pozzo minerario o essere un mago della terra specializzato."
 	},
 	"dreamweaver": {
 		"name": "Tessitore di sogni",
@@ -717,7 +722,8 @@
 		"name": "Vagabonda",
 		"desc": "Vaga per il vasto mondo.",
 		"flavor": "Un vagabondo all'estero.",
-		"verb": "Vagabondando"
+		"verb": "Vagabondando",
+		"needtext": "Devi vivere in un carro o in un accampamento, oppure rinunciare ai beni materiali diventando mendicante."
 	},
 	"pace": {
 		"name": "Cammina avanti e indietro",
@@ -1176,11 +1182,13 @@
 	},
 	"craftmotley": {
 		"name": "Disegna l'abito da giullare",
-		"desc": "Crea un abito da giullare che incarni i principi del caos."
+		"desc": "Crea un abito da giullare che incarni i principi del caos.",
+		"needtext": "Servono almeno 4 posti liberi nell'inventario."
 	},
 	"replacemotley": {
 		"name": "Rifai l'abito",
-		"desc": "Rifai il tuo abito da giullare."
+		"desc": "Rifai il tuo abito da giullare.",
+		"needtext": "Servono almeno 4 posti liberi nell'inventario, anche se devi sostituire solo una parte del set."
 	},
 	"facecollect": {
 		"name": "Colleziona un volto",
@@ -1234,7 +1242,8 @@
 	"templeexpansion": {
 		"name": "Ampliamento del tempio",
 		"desc": "Aggiungi un piano al tempio per stare al passo con le tue esigenze.",
-		"verb": "costruendo"
+		"verb": "costruendo",
+		"needtext": "Devi aver preso classi con l'etichetta 'Maestro della divinazione' almeno tante volte quante hai svolto questa attività. Il massimo resta 3."
 	},
 	"templepinnacle": {
 		"name": "Pinnacolo del tempio",
@@ -1266,13 +1275,15 @@
 	"plantattunement": {
 		"name": "Sintonia con la natura selvaggia",
 		"desc": "Mettiti comodo in mezzo a tutto quel verde.",
-		"verb": "fumando"
+		"verb": "fumando",
+		"needtext": "Devi vivere all'aperto."
 	},
 	"caveattunement": {
 		"name": "Sintonia con le profondità",
 		"desc": "Mettiti comodo nelle profondità della terra.",
 		"flavor": "I funghi dalle lamelle blu sono molto belli, anche se hanno un sapore orribile.",
-		"verb": "vedendo gli orrori"
+		"verb": "vedendo gli orrori",
+		"needtext": "Devi vivere sottoterra."
 	},
 	"bookdiving": {
 		"name": "Esplorazione del lessirinto",
@@ -1305,17 +1316,20 @@
 	"newskies": {
 		"name": "Nuovi cieli",
 		"desc": "Scruta il cielo e scopri qualcosa di nuovo nel vuoto tra le stelle.",
-		"verb": "osservando le stelle"
+		"verb": "osservando le stelle",
+		"needtext": "Devi possedere una ziggurat."
 	},
 	"worldmap": {
 		"name": "Mappa il mondo",
 		"desc": "Proietta la tua coscienza ancora più in alto e osserva la forma segreta del mondo. Fissane i contorni nella mente.",
 		"flavor": "Una sfera? Un disco? Un toro? Tutt'altro? Muori dalla voglia di scoprirlo.",
-		"verb": "contemplando"
+		"verb": "contemplando",
+		"needtext": "Devi possedere una ziggurat."
 	},
 	"sindelstudy": {
 		"name": "Studia un frammento di stella",
-		"desc": "Studia un frammento di stella per saperne di più sulla sua origine."
+		"desc": "Studia un frammento di stella per saperne di più sulla sua origine.",
+		"needtext": "Ti serve almeno un frammento di stella intero da studiare, per quanto strano suoni chiedere un frammento intero."
 	},
 	"animalstudy": {
 		"name": "Osserva gli animali",
@@ -1356,7 +1370,8 @@
 	"shopwork": {
 		"name": "Lavoro in bottega",
 		"desc": "Prendi confidenza con la tua nuova bottega.",
-		"flavor": "Fondamentale per non inciampare in niente quando inizia il lavoro vero."
+		"flavor": "Fondamentale per non inciampare in niente quando inizia il lavoro vero.",
+		"needtext": "Devi possedere un laboratorio."
 	},
 	"toolwork": {
 		"name": "Pratica con gli attrezzi",
@@ -1474,16 +1489,19 @@
 	"elementalriftrealize": {
 		"name": "Rivelazione planare",
 		"desc": "La tua prima visita al confine tra piani ti ha fatto riflettere sul rapporto tra i piani.",
-		"flavor": "Ma come sono disposti, perché sia possibile uno squarcio come questo?"
+		"flavor": "Ma come sono disposti, perché sia possibile uno squarcio come questo?",
+		"needtext": "Torna allo squarcio elementale per indagare ancora."
 	},
 	"elementalplaneephiphany": {
 		"name": "Epifania planare",
 		"desc": "Le ripetute incursioni in altri piani ti hanno dato una pista per indagare sulla struttura del cosmo.",
-		"flavor": "Ha senso parlare di una disposizione precisa? E se i piani si muovessero?"
+		"flavor": "Ha senso parlare di una disposizione precisa? E se i piani si muovessero?",
+		"needtext": "Torna al piano elementale per indagare ancora."
 	},
 	"unpackcache": {
 		"name": "Svuota la scorta in cantina",
-		"desc": "Sai abbastanza di creazione di equipaggiamento per sistemare questi materiali."
+		"desc": "Sai abbastanza di creazione di equipaggiamento per sistemare questi materiali.",
+		"needtext": "Devi aver imparato le basi della creazione di equipaggiamento."
 	},
 	"apprentice_movein": {
 		"name": "Sistemati",
@@ -1573,7 +1591,8 @@
 	"t1_prismatic": {
 		"name": "Contemplazioni più profonde",
 		"desc": "Con la meditazione si impara solo fino a un certo punto, ma non ne hai ancora esaurito il potenziale.",
-		"log.desc": "Luce e Ombra non sono le vere fondamenta del mondo, ma la loro opposizione muove molti dei suoi processi. Capirle non può che aiutarti nella ricerca di verità più grandi."
+		"log.desc": "Luce e Ombra non sono le vere fondamenta del mondo, ma la loro opposizione muove molti dei suoi processi. Capirle non può che aiutarti nella ricerca di verità più grandi.",
+		"needtext": "Serve Lumenologia o Umbramanzia a 6."
 	},
 	"t1_studies": {
 		"name": "Studi professionali",
@@ -1714,7 +1733,8 @@
 	"unseenscribe": {
 		"name": "Scrivano invisibile",
 		"desc": "La penna si solleva dalla scrivania e comincia a scrivere...",
-		"flavor": "Ora la magia farà la magia al posto nostro."
+		"flavor": "Ora la magia farà la magia al posto nostro.",
+		"needtext": "Scrittoio"
 	},
 	"ghostcompiler": {
 		"name": "Compilatore fantasma",
@@ -2184,13 +2204,15 @@
 		"name": "Intagliatore di rune nanico",
 		"desc": "Assumi un nano che crei pietre runiche per te.",
 		"actname": "Assumi un intagliatore di rune nanico",
-		"extdesc": "Un nano non serve nessun tiranno. Se scivolassi nel male, questi intagliatori ti abbandonerebbero di sicuro."
+		"extdesc": "Un nano non serve nessun tiranno. Se scivolassi nel male, questi intagliatori ti abbandonerebbero di sicuro.",
+		"needtext": "Devi possedere in tutto meno di 5 runisti nanici o incisori di rune scheletrici."
 	},
 	"up_evil_runecrafter": {
 		"name": "Intagliatore di rune scheletrico",
 		"desc": "Crea uno scheletro che intagli pietre runiche per te.",
 		"actname": "Anima un intagliatore di rune scheletrico",
-		"extdesc": "Se avessi una coscienza morale, non riusciresti a sopportare di usare i morti come servitori."
+		"extdesc": "Se avessi una coscienza morale, non riusciresti a sopportare di usare i morti come servitori.",
+		"needtext": "Devi possedere in tutto meno di 5 runisti nanici o incisori di rune scheletrici."
 	},
 	"up_apprentice": {
 		"name": "Apprendista",
@@ -2303,7 +2325,8 @@
 	},
 	"stonyresilience": {
 		"name": "Resistenza di pietra",
-		"desc": "Ispirato dalle tue statue, rendi la tua carne resistente come il granito."
+		"desc": "Ispirato dalle tue statue, rendi la tua carne resistente come il granito.",
+		"needtext": "Il tuo livello di geomanzia deve superare il numero di volte che hai comprato questo potenziamento. Gargoyle e grottesche contano ciascuno come 1 livello di geomanzia per questo requisito."
 	},
 	"up_magiccircle": {
 		"name": "Cerchio magico",
@@ -2409,10 +2432,12 @@
 	},
 	"conlanging": {
 		"name": "Costruzione di rune",
-		"desc": "Le antiche lingue runiche andarono per lo più perdute nella Lacerazione. Creane una tua."
+		"desc": "Le antiche lingue runiche andarono per lo più perdute nella Lacerazione. Creane una tua.",
+		"needtext": "Ti servono 15 pietre runiche in più dell'ultima volta che hai preso questo potenziamento, partendo da 15 fino a 75."
 	},
 	"chantrest": {
-		"name": "Canto"
+		"name": "Canto",
+		"needtext": "Non puoi essere sinistro."
 	},
 	"naturecamprest": {
 		"name": "Comunione",
@@ -2432,7 +2457,8 @@
 	"internalizelore": {
 		"name": "Interiorizza il sapere",
 		"desc": "Incidi nella memoria gli antichi segreti dei tuoi tomi.",
-		"flavor": "Molto di ciò che è perduto si può ricordare di nuovo."
+		"flavor": "Molto di ciò che è perduto si può ricordare di nuovo.",
+		"needtext": "Ogni acquisto richiede 10 tomi in più del precedente, partendo da 10 per il primo fino a 100 per il decimo."
 	},
 	"gate": {
 		"name": "Nesso dhrunico",
@@ -2557,7 +2583,8 @@
 	"up_mustylibrary": {
 		"name": "Bottino di biblioteca",
 		"desc": "Leggere i testi del tuo maestro approfondisce la tua conoscenza arcana.",
-		"flavor": "Dove sarebbero bastate tre righe di spiegazione, il testo rimanda a cinque libri, da cercare con fatica nella biblioteca del maestro."
+		"flavor": "Dove sarebbero bastate tre righe di spiegazione, il testo rimanda a cinque libri, da cercare con fatica nella biblioteca del maestro.",
+		"needtext": "Puoi acquistarlo una volta per ogni completamento di 'Biblioteca ammuffita'."
 	},
 	"up_mustylibrary_air": {
 		"name": "Studia l'aria",
@@ -2623,7 +2650,8 @@
 	"trickery": {
 		"name": "Inganno",
 		"flavor": "Un gioco di prestigio abbastanza avanzato è indistinguibile dalla magia.",
-		"verb": "tramando"
+		"verb": "tramando",
+		"needtext": "Esegui l'attività Prestidigitazione 10 volte in tutto oppure raggiungi il Livello 1 - Magia professionale."
 	},
 	"conjuration": {
 		"name": "Evocazione",
@@ -2738,7 +2766,8 @@
 	},
 	"enchanting": {
 		"name": "Incantamento",
-		"desc": "Infondi proprietà magiche in gemme e oggetti comuni."
+		"desc": "Infondi proprietà magiche in gemme e oggetti comuni.",
+		"needtext": "Devi possedere almeno 3 tipi di gemme magiche. Forse si trovano esplorando qualche luogo vicino."
 	},
 	"alchemy": {
 		"name": "Alchimia"
@@ -2775,7 +2804,8 @@
 	},
 	"heallore": {
 		"name": "Ringiovanimento",
-		"desc": "Una rivelazione della magia della vita."
+		"desc": "Una rivelazione della magia della vita.",
+		"needtext": "Lancia incantesimi di recupero 50 volte in tutto."
 	},
 	"chaoslore": {
 		"name": "Imposizione",
@@ -3582,7 +3612,9 @@
 	},
 	"hall_time_3": {
 		"name": "Spiedo del tempo",
-		"desc": "Forando questa linea temporale senescente, fai trapelare potenziale nella prossima."
+		"desc": "Forando questa linea temporale senescente, fai trapelare potenziale nella prossima.",
+		"needtext": "L'arma equipaggiata deve essere Filo fiorito del tempo.",
+		"modtext": "I maghi futuri inizieranno con un'ora di tempo accumulato."
 	},
 	"magicstables": {
 		"name": "Stalle magiche",
@@ -4576,7 +4608,9 @@
 	},
 	"loc_orrem": {
 		"name": "Sabbie di Orrem",
-		"desc": "Solo un piccolo posto di scambio segna il confine delle città perdute di Orrem. Le pietre consumate che spuntano dalla sabbia più in là parlano di monumenti di proporzioni inimmaginabili."
+		"desc": "Solo un piccolo posto di scambio segna il confine delle città perdute di Orrem. Le pietre consumate che spuntano dalla sabbia più in là parlano di monumenti di proporzioni inimmaginabili.",
+		"start.name": "Città di Orrem",
+		"start.desc": "Una visione in una sfera di cristallo ti rivela le rovine delle città perdute di Orrem."
 	},
 	"loc_ettinmoors": {
 		"name": "Brughiere di Ettin"
@@ -4616,7 +4650,8 @@
 		"flavor": "Occhio per occhio."
 	},
 	"counterstance_dot": {
-		"name": "Posizione di contrattacco"
+		"name": "Posizione di contrattacco",
+		"conditiontext": "Devi usare un'arma marziale"
 	},
 	"defensiveunstance": {
 		"name": "Posizione base",
@@ -4685,11 +4720,13 @@
 	},
 	"mk_spirit": {
 		"name": "Richiama spirito",
-		"desc": "Evoca un piccolo spirito che ti protegga, anche solo per un attimo."
+		"desc": "Evoca un piccolo spirito che ti protegga, anche solo per un attimo.",
+		"modtext": "Sblocca la voce Spiritello nel bestiario dopo il primo lancio."
 	},
 	"mk_willowisp": {
 		"name": "Richiama fuoco fatuo",
-		"desc": "Evoca uno spirito di luce tremolante."
+		"desc": "Evoca uno spirito di luce tremolante.",
+		"modtext": "Sblocca la voce Fuoco fatuo nel bestiario dopo il primo lancio."
 	},
 	"lightbolt": {
 		"name": "Dardo di luce",
@@ -4713,11 +4750,13 @@
 	},
 	"mk_hobgoblin": {
 		"name": "Evoca hobgoblin",
-		"desc": "In combattimento, evoca un hobgoblin che combatta per te."
+		"desc": "In combattimento, evoca un hobgoblin che combatta per te.",
+		"modtext": "Sblocca la voce Hobgoblin nel bestiario dopo il primo lancio."
 	},
 	"mk_spider": {
 		"name": "Evoca ragno",
-		"desc": "Evoca un ragno che combatta per te."
+		"desc": "Evoca un ragno che combatta per te.",
+		"modtext": "Sblocca la voce Ragno grosso nel bestiario dopo il primo lancio."
 	},
 	"revive": {
 		"name": "Rianima",
@@ -4725,7 +4764,8 @@
 	},
 	"mk_unicorn": {
 		"name": "Evoca unicorno",
-		"desc": "In combattimento, evoca un unicorno che combatta per te."
+		"desc": "In combattimento, evoca un unicorno che combatta per te.",
+		"modtext": "Sblocca la voce Unicorno nel bestiario dopo il primo lancio."
 	},
 	"quicksand": {
 		"name": "Sabbie mobili",
@@ -4733,7 +4773,8 @@
 	},
 	"fissure": {
 		"name": "Fenditura",
-		"desc": "Spacca la terra sotto i piedi del nemico."
+		"desc": "Spacca la terra sotto i piedi del nemico.",
+		"needtext": "L'arma equipaggiata deve essere contundente."
 	},
 	"heal1": {
 		"name": "Luce sigillante",
@@ -4840,7 +4881,8 @@
 	"mk_apiary": {
 		"name": "Alveare di Dbulm",
 		"desc": "In combattimento, evoca un'ape molto arrabbiata che combatta per te.",
-		"flavor": "Apiii."
+		"flavor": "Apiii.",
+		"modtext": "Sblocca nel bestiario le voci di Ape regina e Vespa da guerra dopo il primo lancio."
 	},
 	"starfall": {
 		"name": "Pioggia di stelle",
@@ -4911,7 +4953,8 @@
 	},
 	"luminescent_enchantment": {
 		"name": "Incanto luminescente",
-		"desc": "Evoca uno sciame vorticante di luci danzanti che si attaccano a tutti."
+		"desc": "Evoca uno sciame vorticante di luci danzanti che si attaccano a tutti.",
+		"needtext": "Non puoi essere sinistro."
 	},
 	"glimmering_aura": {
 		"name": "Aura scintillante",
@@ -4970,49 +5013,59 @@
 	},
 	"mk_snek": {
 		"name": "Evoca serpente arcano",
-		"desc": "In combattimento, evoca un serpente arcano che combatta per te."
+		"desc": "In combattimento, evoca un serpente arcano che combatta per te.",
+		"modtext": "Sblocca la voce Serpente arcano nel bestiario dopo il primo lancio."
 	},
 	"mk_prism": {
 		"name": "Evoca prisma fulminante",
-		"desc": "In combattimento, crea un prisma fulminante che distrugga i nemici."
+		"desc": "In combattimento, crea un prisma fulminante che distrugga i nemici.",
+		"modtext": "Sblocca la voce Prisma fulminante nel bestiario dopo il primo lancio."
 	},
 	"mk_hero_ancestor": {
 		"name": "Evoca antenato eroico",
-		"desc": "In combattimento, evoca un eroe antenato che ti difenda."
+		"desc": "In combattimento, evoca un eroe antenato che ti difenda.",
+		"modtext": "Sblocca la voce Antenato eroico nel bestiario dopo il primo lancio."
 	},
 	"mk_frostgiant": {
 		"name": "Evoca gigante del gelo",
-		"desc": "In combattimento, evoca un gigante del gelo che combatta per te."
+		"desc": "In combattimento, evoca un gigante del gelo che combatta per te.",
+		"modtext": "Sblocca la voce Gigante del gelo nel bestiario dopo il primo lancio."
 	},
 	"mon_mk_stingybee": {
 		"name": "Genera api"
 	},
 	"mk_phoenix": {
 		"name": "Evoca fenice",
-		"desc": "In combattimento, evoca una fenice che combatta per te."
+		"desc": "In combattimento, evoca una fenice che combatta per te.",
+		"modtext": "Sblocca la voce Fenice nel bestiario dopo il primo lancio."
 	},
 	"mk_sandmite": {
 		"name": "Evoca acaro delle sabbie",
-		"desc": "In combattimento, evoca un acaro delle sabbie che combatta per te."
+		"desc": "In combattimento, evoca un acaro delle sabbie che combatta per te.",
+		"modtext": "Sblocca la voce Acaro delle sabbie nel bestiario dopo il primo lancio."
 	},
 	"mon_dig": {
 		"name": "Scava"
 	},
 	"mk_shadow": {
 		"name": "Condensa l'ombra",
-		"desc": "Anima la tua ombra per avere un alleato affidabile. Una mossa rischiosa."
+		"desc": "Anima la tua ombra per avere un alleato affidabile. Una mossa rischiosa.",
+		"modtext": "Sblocca la voce La tua ombra nel bestiario dopo il primo lancio."
 	},
 	"mk_painrune": {
 		"name": "Evoca runa dell'agonia",
-		"desc": "Evoca una runa di pura sofferenza. Il suo potere oscuro non distingue tra amici e nemici."
+		"desc": "Evoca una runa di pura sofferenza. Il suo potere oscuro non distingue tra amici e nemici.",
+		"modtext": "Sblocca la voce Runa dell'agonia nel bestiario dopo il primo lancio."
 	},
 	"mk_nova": {
 		"name": "Evoca nova",
-		"desc": "Evoca come alleato un'incarnazione della luce estrema."
+		"desc": "Evoca come alleato un'incarnazione della luce estrema.",
+		"modtext": "Sblocca la voce Nova nel bestiario dopo il primo lancio."
 	},
 	"mk_black_hole": {
 		"name": "Evoca buco nero",
-		"desc": "Evoca come alleato un'incarnazione dell'ombra estrema."
+		"desc": "Evoca come alleato un'incarnazione dell'ombra estrema.",
+		"modtext": "Sblocca la voce Buco nero nel bestiario dopo il primo lancio."
 	},
 	"reclaim_power": {
 		"name": "Riprendi il potere",
@@ -5030,11 +5083,13 @@
 	},
 	"conjure_stone_barrier": {
 		"name": "Evoca barriera di pietra",
-		"desc": "Evoca un muro di pietra per proteggerti."
+		"desc": "Evoca un muro di pietra per proteggerti.",
+		"modtext": "Sblocca la voce Muro di pietra nel bestiario dopo il primo lancio."
 	},
 	"conjure_beartrap": {
 		"name": "Evoca tagliola",
-		"desc": "Evoca una tagliola per mutilare qualcuno."
+		"desc": "Evoca una tagliola per mutilare qualcuno.",
+		"modtext": "Sblocca la voce Tagliola nel bestiario dopo il primo lancio."
 	},
 	"illusiondance": {
 		"name": "Danza illusoria",
@@ -5142,7 +5197,8 @@
 	"mk_mirror_image": {
 		"name": "Evoca immagine speculare",
 		"desc": "Evoca un'illusione a tua immagine per distrarre i nemici.",
-		"flavor": "Cerca di non ammirarla troppo a lungo."
+		"flavor": "Cerca di non ammirarla troppo a lungo.",
+		"modtext": "Sblocca la voce Immagine speculare nel bestiario dopo il primo lancio."
 	},
 	"venom": {
 		"name": "Tossina"
@@ -6094,7 +6150,9 @@
 	"pestcontrol": {
 		"name": "Cantina che perde",
 		"log.name": "Parassiti eliminati",
-		"log.desc": "Il tuo maestro sarà contento di avere più spazio per il suo armamentario da mago. E hai trovato una scorta di vecchi materiali da lavoro che di sicuro nessuno rimpiangerà."
+		"log.desc": "Il tuo maestro sarà contento di avere più spazio per il suo armamentario da mago. E hai trovato una scorta di vecchi materiali da lavoro che di sicuro nessuno rimpiangerà.",
+		"start.name": "Disinfestazione",
+		"start.desc": "Dopo il rimprovero quotidiano, il tuo maestro accenna che i ratti in cantina sono diventati un problema. Qualcosa a proposito di spade corte rubate e barricate. Faresti meglio a scendere a occupartene."
 	},
 	"stonyhills": {
 		"name": "Colline pietrose"
@@ -6117,7 +6175,9 @@
 	},
 	"goblincamp": {
 		"name": "Accampamento goblin",
-		"desc": "Quelle creature fastidiose sono ovunque."
+		"desc": "Quelle creature fastidiose sono ovunque.",
+		"start.name": "Goblin, goblin!",
+		"start.desc": "Si vocifera di un accampamento di goblin nei dintorni. Da aspirante mago, la tradizione vuole che tu metta alla prova il tuo valore sulle loro vite."
 	},
 	"hauntedmanor": {
 		"name": "Villa infestata",
@@ -6143,7 +6203,9 @@
 	},
 	"aragogres": {
 		"name": "Caverna degli ogre",
-		"desc": "Un flagello per paesi e città."
+		"desc": "Un flagello per paesi e città.",
+		"start.name": "Caverna degli orchi",
+		"start.desc": "Scrutando le terre circostanti scopri una caverna colossale sulle alture di Arag."
 	},
 	"mtgorborung": {
 		"name": "Monte Gorborung",
@@ -6751,48 +6813,59 @@
 		"flavor": "Perché il Maestro chiede così tante tasse?",
 		"actdesc": "L'ultimo gradino della tortuosa scala dell'apprendistato.",
 		"log.name": "Neofita",
-		"log.desc": "Il tuo maestro ha deciso che sei pronto a fare il passo successivo sul sentiero della magia. Puoi persino trasferirti in soffitta, se dimostri di essertelo guadagnato."
+		"log.desc": "Il tuo maestro ha deciso che sei pronto a fare il passo successivo sul sentiero della magia. Puoi persino trasferirti in soffitta, se dimostri di essertelo guadagnato.",
+		"needtext": "Il maestro si rifiuta di insegnarti altro finché non ripulisci la Cantina che perde (in Avventure)."
 	},
 	"t_0": {
 		"name": "Livello 0 - Magia solitaria",
-		"desc": "Alcuni dicono che lo studio della magia non comincia davvero finché non finisce l'apprendistato. La gente dice tante cose."
+		"desc": "Alcuni dicono che lo studio della magia non comincia davvero finché non finisce l'apprendistato. La gente dice tante cose.",
+		"needtext": "Si ottiene con il prossimo avanzamento di classe."
 	},
 	"t_1": {
 		"name": "Livello 1 - Magia professionale",
-		"desc": "Ogni provincia ha la sua manciata di apprendisti fuggiaschi e Adepti falliti. Non è raro che ladri e ranger conoscano un incantesimo o due. Non sono nulla in confronto al talento di un vero professionista."
+		"desc": "Ogni provincia ha la sua manciata di apprendisti fuggiaschi e Adepti falliti. Non è raro che ladri e ranger conoscano un incantesimo o due. Non sono nulla in confronto al talento di un vero professionista.",
+		"needtext": "Si ottiene con il prossimo avanzamento di classe."
 	},
 	"t_2": {
 		"name": "Livello 2 - Ascendente arcano",
-		"desc": "La massa dei dilettanti dell'arcano non raggiunge mai tali vette."
+		"desc": "La massa dei dilettanti dell'arcano non raggiunge mai tali vette.",
+		"needtext": "Si ottiene con il prossimo avanzamento di classe."
 	},
 	"t_3": {
 		"name": "Livello 3 - Maestria magica",
-		"desc": "Sei un maestro nel tuo campo della magia."
+		"desc": "Sei un maestro nel tuo campo della magia.",
+		"needtext": "Si ottiene con il prossimo avanzamento di classe."
 	},
 	"t_4": {
 		"name": "Livello 4 - Stregoneria suprema",
-		"desc": "Nemmeno i maestri potrebbero sfidarti."
+		"desc": "Nemmeno i maestri potrebbero sfidarti.",
+		"needtext": "Si ottiene con il prossimo avanzamento di classe."
 	},
 	"t_5": {
 		"name": "Livello 5 - Magia dhrunica",
-		"desc": "Magia di un'epoca dimenticata."
+		"desc": "Magia di un'epoca dimenticata.",
+		"needtext": "Si ottiene con il prossimo avanzamento di classe."
 	},
 	"t_6": {
 		"name": "Livello 6 - Magia senza tempo",
-		"desc": "Le ere del mondo vanno e vengono; solo questa resiste."
+		"desc": "Le ere del mondo vanno e vengono; solo questa resiste.",
+		"needtext": "Si ottiene con il prossimo avanzamento di classe."
 	},
 	"t0unlocker": {
 		"name": "Mago laureando",
 		"desc": "Avendo costruito solide basi di conoscenza magica per specializzarti, c'è ben poco che il tuo maestro possa ancora insegnarti.",
-		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+		"extdesc": "Necessaria per il prossimo avanzamento di classe.",
+		"needtext": "Completa tutte e 4 le missioni del Livello 0."
 	},
 	"q_t0mustylibrary": {
 		"name": "Erudizione",
-		"desc": "Studiando tutti i testi più semplici del tuo maestro, hai afferrato a sufficienza i fondamenti della magia."
+		"desc": "Studiando tutti i testi più semplici del tuo maestro, hai afferrato a sufficienza i fondamenti della magia.",
+		"needtext": "Acquista Bottino della biblioteca 4 volte."
 	},
 	"q_t0mount": {
 		"name": "Cavaliere",
-		"desc": "I luoghi più interessanti sono troppo lontani per andarci a piedi: ti servirà l'aiuto del tuo fido destriero per spingerti oltre."
+		"desc": "I luoghi più interessanti sono troppo lontani per andarci a piedi: ti servirà l'aiuto del tuo fido destriero per spingerti oltre.",
+		"needtext": "Acquista una cavalcatura."
 	},
 	"q_t0arcanaaction": {
 		"name": "Nottambulo",
@@ -6800,16 +6873,19 @@
 	},
 	"q_t0spells": {
 		"name": "Incantatore",
-		"desc": "Finalmente puoi esprimere i frutti dei tuoi studi plasmando il mana in incantesimi per l'avventura."
+		"desc": "Finalmente puoi esprimere i frutti dei tuoi studi plasmando il mana in incantesimi per l'avventura.",
+		"needtext": "Prepara una lista di incantesimi memorizzando quelli imparati."
 	},
 	"t1unlocker": {
 		"name": "Competenza nel mana",
 		"desc": "Pur avendo appena finito gli studi, la tua sete di conoscenza non ha fine. Ora sei competente nell'uso della magia.",
-		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+		"extdesc": "Necessaria per il prossimo avanzamento di classe.",
+		"needtext": "Completa almeno 4 missioni del Livello 1."
 	},
 	"q_t1mana": {
 		"name": "Spettro energetico",
-		"desc": "Le varie magie prismatiche nascono dal mana grezzo che assume forme di fenomeni naturali. Incanalale tutte nel tuo corpo per far progredire la ricerca."
+		"desc": "Le varie magie prismatiche nascono dal mana grezzo che assume forme di fenomeni naturali. Incanalale tutte nel tuo corpo per far progredire la ricerca.",
+		"needtext": "Impara tutti i tipi di mana prismatico: il mana normale, i 4 elementali e le 4 forze primordiali. Dovrai acquistare potenziamenti che facciano da fonte per ogni tipo di mana per sbloccare le abilità corrispondenti."
 	},
 	"q_t1combat": {
 		"name": "Estirpa il brigantaggio",
@@ -6823,21 +6899,25 @@
 	},
 	"q_t1house": {
 		"name": "Casa dolce casa",
-		"desc": "Alloggiare in questa locanda squallida con le sue stanze troppo care è una necessità temporanea. Cerca altre dimore."
+		"desc": "Alloggiare in questa locanda squallida con le sue stanze troppo care è una necessità temporanea. Cerca altre dimore.",
+		"needtext": "Lascia la locanda per una casa più stabile."
 	},
 	"q_t1loom": {
 		"name": "Scrittoio incantato",
 		"desc": "Non è pratico scrivere a mano con fatica tutte queste centinaia di pergamene. Hai sentito dire che i maghi esperti affidano questo compito ai loro telai.",
-		"flavor": "Un approccio alla ricerca senza mani."
+		"flavor": "Un approccio alla ricerca senza mani.",
+		"needtext": "Impara ad automatizzare la produzione di pergamene. Serve l'abilità Tessitura."
 	},
 	"q_t1equip": {
 		"name": "Ben armato",
-		"desc": "Anche se bersagliare i nemici con raffiche arcane o usare equipaggiamento da allenamento sembra ancora funzionare, con un'arma vera la tua forza in combattimento potrebbe salire di livello."
+		"desc": "Anche se bersagliare i nemici con raffiche arcane o usare equipaggiamento da allenamento sembra ancora funzionare, con un'arma vera la tua forza in combattimento potrebbe salire di livello.",
+		"needtext": "Equipaggia un'arma non da allenamento creata da te."
 	},
 	"t2unlocker": {
 		"name": "Perizia arcana",
 		"desc": "Superando persino gran parte dei maghi professionisti, la tua abilità arcana è considerata straordinaria.",
-		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+		"extdesc": "Necessaria per il prossimo avanzamento di classe.",
+		"needtext": "Completa almeno 4 missioni del Livello 2."
 	},
 	"q_t2combat": {
 		"name": "Squarcio prismatico",
@@ -6846,29 +6926,35 @@
 	},
 	"q_t2explore": {
 		"name": "L'età dell'oro di Vesparia",
-		"desc": "I mercati brulicanti della capitale di Vesparia attirano il meglio e il peggio della società. È ora di fare il tuo ingresso nel quartiere commerciale di Reedburgh."
+		"desc": "I mercati brulicanti della capitale di Vesparia attirano il meglio e il peggio della società. È ora di fare il tuo ingresso nel quartiere commerciale di Reedburgh.",
+		"needtext": "Esplora i Mercati di Reedburgh. Per entrare ti serve il lasciapassare di Reedburgh, che richiede l'abilità Orientamento in città."
 	},
 	"q_t2enchanting": {
 		"name": "Taumaturgia",
-		"desc": "Uno degli usi principali della magia, l'incantamento è l'abilità più essenziale perché un mago possa progredire."
+		"desc": "Uno degli usi principali della magia, l'incantamento è l'abilità più essenziale perché un mago possa progredire.",
+		"needtext": "Impara l'abilità Incantamento e possiedi almeno una gemma di ciascuno dei 9 tipi prismatici."
 	},
 	"q_t2potion": {
 		"name": "Intrugli gorgoglianti",
-		"desc": "Filtri di ogni genere, usati di solito per potenziamenti duraturi o potenti effetti immediati. Utili a un mago che vuole ottimizzare."
+		"desc": "Filtri di ogni genere, usati di solito per potenziamenti duraturi o potenti effetti immediati. Utili a un mago che vuole ottimizzare.",
+		"needtext": "Prepara la tua prima pozione. L'abilità Pozioni richiede Alchimia."
 	},
 	"q_t2shopkeeping": {
 		"name": "Imprese mercantili",
-		"desc": "I tuoi esperimenti sembrano costare sempre più oro. Dovrai trovare modi per finanziare la ricerca."
+		"desc": "I tuoi esperimenti sembrano costare sempre più oro. Dovrai trovare modi per finanziare la ricerca.",
+		"needtext": "Impara il Commercio. Per sbloccarlo servono 1000 monete d'oro."
 	},
 	"q_t2morality": {
 		"name": "Inclinazione morale",
 		"desc": "Anche il carattere morale di un mago può influenzare profondamente le sue capacità magiche. Fai un altro passo lungo il sentiero che hai scelto.",
-		"flavor": "È stata questa strada a scegliere me."
+		"flavor": "È stata questa strada a scegliere me.",
+		"needtext": "Scegli la tua morale di Livello 1: Scrupoloso per il bene, Sinistro per il male, Equilibrato per la neutralità. Trovi altre informazioni nel glossario."
 	},
 	"t3unlocker": {
 		"name": "Mago eminente",
 		"desc": "Una capacità magica che i più possono solo sognare dopo una vita di studio. Ora sei tra i più talentuosi della tua generazione.",
-		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+		"extdesc": "Necessaria per il prossimo avanzamento di classe.",
+		"needtext": "Completa almeno 4 missioni del Livello 3."
 	},
 	"q_t3combat_spider": {
 		"name": "Ragnatele lacere",
@@ -6885,16 +6971,19 @@
 	"q_t3books": {
 		"name": "Scrittore fantasma",
 		"desc": "È comune che i maghi potenti vincolino spiriti minori a compiti umili. Questi spiriti incatenati aumentano molto la tua produzione di testi.",
-		"flavor": "Conoscenza da un'altra vita."
+		"flavor": "Conoscenza da un'altra vita.",
+		"needtext": "Possiedi 12 scribi invisibili."
 	},
 	"q_t3study": {
 		"name": "Gematria",
-		"desc": "Altri significati nascosti giacciono sotto la superficie di un testo magico: incanta i tuoi grimori per decifrare questi codici arcani."
+		"desc": "Altri significati nascosti giacciono sotto la superficie di un testo magico: incanta i tuoi grimori per decifrare questi codici arcani.",
+		"needtext": "Incanta il tuo studio personale."
 	},
 	"t4unlocker": {
 		"name": "Occultista esoterico",
 		"desc": "La tua potenza magica è ritenuta quasi disumana, oltre ciò che si crede possibile per un mortale.",
-		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+		"extdesc": "Necessaria per il prossimo avanzamento di classe.",
+		"needtext": "Completa almeno 4 missioni del Livello 4."
 	},
 	"q_t4books": {
 		"name": "Bibliofilo",
@@ -6911,15 +7000,18 @@
 	},
 	"q_t4chronomancy": {
 		"name": "Biforcazione temporale",
-		"desc": "Come un fiume si divide in ruscelli minori, hai diviso in due il tuo tempo e ora puoi compiere più azioni contemporaneamente."
+		"desc": "Come un fiume si divide in ruscelli minori, hai diviso in due il tuo tempo e ora puoi compiere più azioni contemporaneamente.",
+		"needtext": "Ottieni uno slot azione in più da Scissione temporale avendo Cronomanzia a 5."
 	},
 	"q_t4spellcraft": {
 		"name": "Costruzione di incantesimi",
-		"desc": "Per i maghi davvero capaci è considerato un rito di passaggio iniziare a creare incantesimi di propria invenzione."
+		"desc": "Per i maghi davvero capaci è considerato un rito di passaggio iniziare a creare incantesimi di propria invenzione.",
+		"needtext": "Impara Arte degli incantesimi."
 	},
 	"q_t4rune": {
 		"name": "Operai runici",
-		"desc": "Specializzati soltanto nella forgiatura di rune, chiedono un prezzo più che giusto per ogni pietra runica."
+		"desc": "Specializzati soltanto nella forgiatura di rune, chiedono un prezzo più che giusto per ogni pietra runica.",
+		"needtext": "Assumi un runista nanico o un incisore di rune scheletrico. Serve Sapienza runica."
 	},
 	"t5unlocker": {
 		"name": "Magia immemorabile",
@@ -6937,7 +7029,8 @@
 	},
 	"q_t5vivification": {
 		"name": "Resistenza infinita",
-		"desc": "Infondendo vitalità magica nei muscoli, ottieni una resistenza ben oltre i limiti umani."
+		"desc": "Infondendo vitalità magica nei muscoli, ottieni una resistenza ben oltre i limiti umani.",
+		"needtext": "Impara Vivificazione."
 	},
 	"q_t5frosted": {
 		"name": "Dimora ventilata",
@@ -6950,7 +7043,8 @@
 	"t6unlocker": {
 		"name": "Trascendenza eterna",
 		"desc": "Un potere insondabile, eppure dedichi questa eternità a ricerche ancora più profonde. Sei il più forte che un mago possa sperare di essere.",
-		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+		"extdesc": "Necessaria per il prossimo avanzamento di classe.",
+		"needtext": "Completa almeno 4 missioni del Livello 6."
 	},
 	"q_t6combat": {
 		"name": "Gloria cinerea",
@@ -6963,11 +7057,13 @@
 	"q_t6voidlore": {
 		"name": "Ricambia lo sguardo",
 		"desc": "Il vuoto chiama. Impara a plasmarlo in spazio positivo e negativo utile.",
-		"flavor": "Ha sbattuto le palpebre per primo."
+		"flavor": "Ha sbattuto le palpebre per primo.",
+		"needtext": "Impara Contemplazione dell'abisso."
 	},
 	"q_t6astrallore": {
 		"name": "Desiderio su una stella",
-		"desc": "Segreti arcani sono sparsi per i cieli, nascosti in bella vista."
+		"desc": "Segreti arcani sono sparsi per i cieli, nascosti in bella vista.",
+		"needtext": "Riesci a conservare 5 frammenti di stella. Serve Comunione astrale."
 	},
 	"q_t6werry": {
 		"name": "Dimensione tascabile",
@@ -7171,12 +7267,14 @@
 	"up_virtuequest": {
 		"name": "Il viaggio dell'eroe",
 		"desc": "Avendo sconfitto i grandi mali che affliggevano questa terra, i tuoi maghi sono spesso visti come personaggi del mito.",
-		"flavor": "I menestrelli cantano le tue lodi."
+		"flavor": "I menestrelli cantano le tue lodi.",
+		"needtext": "Diventa famoso per un totale di 1250 Racconti d'eroismo."
 	},
 	"up_evilquest": {
 		"name": "Regno del terrore",
 		"desc": "Avendo dominato ogni sfida di questa terra, i tuoi maghi governano come despoti incontrastati.",
-		"flavor": "La mano di ferro schiacciò la testa del tiranno, e ne prese il posto come tiranno"
+		"flavor": "La mano di ferro schiacciò la testa del tiranno, e ne prese il posto come tiranno",
+		"needtext": "Diventa famoso per un totale di 1250 Racconti di malvagità."
 	},
 	"gloss_questing": {
 		"name": "La grande impresa"
@@ -7192,12 +7290,14 @@
 	"graveyard_landscaping": {
 		"name": "Sistemazione del cimitero",
 		"desc": "Riprogetta molte zone del cimitero per renderle più rispettose verso i morti.",
-		"extdesc": "Gli spiriti non potranno più essere incatenati qui contro la loro volontà. Non che a un medium servano anime intrappolate."
+		"extdesc": "Gli spiriti non potranno più essere incatenati qui contro la loro volontà. Non che a un medium servano anime intrappolate.",
+		"needtext": "Devi essere un maestro degli spiriti."
 	},
 	"graveyard_soulkeeping": {
 		"name": "Vincolo delle anime del cimitero",
 		"desc": "Lega con la forza le anime dei morti all'area del cimitero.",
-		"extdesc": "Nessuno spirito perduto resterebbe qui di sua volontà. Ovviamente a un negromante non importa."
+		"extdesc": "Nessuno spirito perduto resterebbe qui di sua volontà. Ovviamente a un negromante non importa.",
+		"needtext": "Devi essere un maestro della negromanzia."
 	},
 	"graveyard_warding": {
 		"name": "Ricalibra le protezioni del cimitero",
@@ -7323,7 +7423,9 @@
 		"desc": "Un'idea ingegnosa della gilda dei sacchettai."
 	},
 	"sackguild": {
-		"name": "Gilda dei sacchettai"
+		"name": "Gilda dei sacchettai",
+		"start.name": "Pratiche di gilda",
+		"start.desc": "La tua costruzione non autorizzata di borse ha suscitato l'ira della Gilda dei sacchettai."
 	},
 	"rumpelstiltskin": {
 		"name": "Tremotino",
@@ -7374,7 +7476,8 @@
 		"desc": "Golem intrecciato evocato, pieno di sabbia pesante"
 	},
 	"mk_burlapgolem": {
-		"name": "Crea golem di iuta"
+		"name": "Crea golem di iuta",
+		"modtext": "Sblocca la voce Golem di iuta nel bestiario dopo il primo lancio."
 	},
 	"mon_mk_burlapgolem": {
 		"name": "Crea golem di iuta"
@@ -7908,36 +8011,43 @@
 	},
 	"engagement": {
 		"desc": "Ingaggia il nemico a distanza ravvicinata, sacrificando la difesa per l'attacco.",
-		"flavor": "In guardia!"
+		"flavor": "In guardia!",
+		"needtext": "L'arma equipaggiata deve essere uno stocco."
 	},
 	"disengage": {
 		"desc": "Salta via dal nemico, ripristinando le tue capacità difensive",
-		"flavor": "Adios!"
+		"flavor": "Adios!",
+		"needtext": "L'arma equipaggiata deve essere uno stocco."
 	},
 	"moulinet": {
 		"name": "Mulinello",
 		"desc": "Un taglio aggraziato che fa a pezzi i nemici.",
-		"flavor": "Una rivoluzione nel polso."
+		"flavor": "Una rivoluzione nel polso.",
+		"needtext": "L'arma equipaggiata deve essere uno stocco."
 	},
 	"duel_thrust": {
 		"name": "Affondo del duellante",
 		"desc": "Un colpo diretto all'avversario.",
-		"flavor": "Una mossa di base, ma incredibilmente efficace."
+		"flavor": "Una mossa di base, ma incredibilmente efficace.",
+		"needtext": "L'arma equipaggiata deve essere uno stocco."
 	},
 	"one_two": {
 		"name": "Uno-due",
 		"desc": "Una tecnica complessa che aggira per un attimo le difese dell'avversario.",
-		"flavor": "Una mossa raffinata, per un mago più civile."
+		"flavor": "Una mossa raffinata, per un mago più civile.",
+		"needtext": "L'arma equipaggiata deve essere uno stocco."
 	},
 	"colpo_fendente": {
 		"name": "Colpo fendente",
 		"desc": "Un fendente dall'alto, impreciso ma devastante.",
-		"flavor": "Una mossa brutale, per un mago meno civile."
+		"flavor": "Una mossa brutale, per un mago meno civile.",
+		"needtext": "L'arma equipaggiata deve essere uno stocco."
 	},
 	"imbroccata": {
 		"name": "Imbroccata",
 		"desc": "Un colpo al cuore. Va eseguito su un nemico ingaggiato.",
-		"flavor": "L'apice delle tecniche di stocco."
+		"flavor": "L'apice delle tecniche di stocco.",
+		"needtext": "L'arma equipaggiata deve essere uno stocco."
 	},
 	"ripostestance": {
 		"name": "Posizione di risposta",
@@ -7945,7 +8055,8 @@
 		"flavor": "Chiunque osi attaccarti sarà tinto di cremisi"
 	},
 	"ripostestance_dot": {
-		"name": "Posizione di risposta"
+		"name": "Posizione di risposta",
+		"conditiontext": "Devi usare uno stocco"
 	},
 	"duelingdmg": {
 		"name": "Potenza nel duello"
@@ -7971,7 +8082,8 @@
 	},
 	"templerenovation": {
 		"name": "Restauri del tempio",
-		"desc": "Amplia i terreni del tempio con spazio per persone affini"
+		"desc": "Amplia i terreni del tempio con spazio per persone affini",
+		"needtext": "Devi aver preso classi con l'etichetta 'Maestro della luce' almeno tante volte quante hai svolto questa attività. Il massimo resta 3."
 	},
 	"templealtar": {
 		"name": "Grande altare",
@@ -8006,7 +8118,8 @@
 	},
 	"heal2": {
 		"name": "Luce sigillante II",
-		"desc": "Cuciture di luce chiudono le tue ferite."
+		"desc": "Cuciture di luce chiudono le tue ferite.",
+		"needtext": "Non puoi essere sinistro."
 	},
 	"blindflash": {
 		"name": "Lampo accecante",
@@ -8024,13 +8137,16 @@
 		"desc": "Una cascata di luce chiude le ferite tue e dei tuoi alleati."
 	},
 	"callacolyte": {
-		"name": "Rinforzo: Accolito"
+		"name": "Rinforzo: Accolito",
+		"modtext": "Sblocca la voce Accolito nel bestiario dopo il primo lancio."
 	},
 	"callpaladin": {
-		"name": "Rinforzo: Paladino"
+		"name": "Rinforzo: Paladino",
+		"modtext": "Sblocca la voce Paladino nel bestiario dopo il primo lancio."
 	},
 	"calllightbearer": {
-		"name": "Rinforzo: Portatore di luce"
+		"name": "Rinforzo: Portatore di luce",
+		"modtext": "Sblocca la voce Portatore di luce nel bestiario dopo il primo lancio."
 	},
 	"paladincomp": {
 		"name": "Compagno paladino"
@@ -8615,10 +8731,12 @@
 	},
 	"darkfeast": {
 		"name": "Banchetto oscuro",
-		"desc": "Strappa la forza vitale a tutto ciò che hai intorno e consumala per recuperare la tua."
+		"desc": "Strappa la forza vitale a tutto ciò che hai intorno e consumala per recuperare la tua.",
+		"needtext": "Non puoi essere scrupoloso."
 	},
 	"lifedrain": {
-		"name": "Prosciuga vita"
+		"name": "Prosciuga vita",
+		"needtext": "Non puoi essere scrupoloso."
 	},
 	"lifedrain_dot": {
 		"name": "Prosciugamento vitale"
@@ -8808,7 +8926,8 @@
 	"education_lockpicks_complete": {
 		"name": "Gnosi: Culmine",
 		"desc": "I tuoi studi hanno dato i loro frutti, e ora puoi andare avanti.",
-		"extdesc": "Blocca l'intuizione del gran mago, la gnosi personale non verificata e i potenziamenti Supremazia non scelti, quando non ti servono più."
+		"extdesc": "Blocca l'intuizione del gran mago, la gnosi personale non verificata e i potenziamenti Supremazia non scelti, quando non ti servono più.",
+		"needtext": "Prima esaurisci la tua gnosi personale non verificata."
 	},
 	"res_education_lockpick": {
 		"name": "Gnosi personale non verificata"
@@ -8868,15 +8987,18 @@
 	},
 	"mayflowertea": {
 		"name": "Tè di fiori di maggio",
-		"desc": "Un tè profumato preparato con fiori di maggio raccolti la mattina di Beltane, che ti riempie di vitalità e protezione dai dispetti delle fate."
+		"desc": "Un tè profumato preparato con fiori di maggio raccolti la mattina di Beltane, che ti riempie di vitalità e protezione dai dispetti delle fate.",
+		"needtext": "Non si può preparare fuori stagione."
 	},
 	"fertilityelixir": {
 		"name": "Elisir della fertilità",
-		"desc": "Un elisir potente benedetto dai fuochi di Beltane e dal tocco dell'Antica Foresta, che potenzia la crescita e le capacità naturali."
+		"desc": "Un elisir potente benedetto dai fuochi di Beltane e dal tocco dell'Antica Foresta, che potenzia la crescita e le capacità naturali.",
+		"needtext": "Non si può preparare fuori stagione."
 	},
 	"beltane_grove_hall": {
 		"name": "Bosco appassito",
-		"desc": "Il bosco di Beltane è appassito col passare della stagione. I biancospini sono dormienti, i loro fiori svaniti da tempo, e i kell si sono ritirati dietro patti rinnovati."
+		"desc": "Il bosco di Beltane è appassito col passare della stagione. I biancospini sono dormienti, i loro fiori svaniti da tempo, e i kell si sono ritirati dietro patti rinnovati.",
+		"needtext": "Si può fare solo durante Beltane."
 	},
 	"nathanielshelter": {
 		"name": "Santuario di Nathaniel",
@@ -9001,19 +9123,23 @@
 	},
 	"mk_imp": {
 		"name": "Evoca imp",
-		"desc": "Evoca i servitori più deboli del tuo patrono perché muoiano per te."
+		"desc": "Evoca i servitori più deboli del tuo patrono perché muoiano per te.",
+		"modtext": "Sblocca la voce Diavoletto nel bestiario dopo il primo lancio."
 	},
 	"mk_quasit": {
 		"name": "Evoca quasit",
-		"desc": "Evoca uno dei servitori del tuo patrono perché muoia per te."
+		"desc": "Evoca uno dei servitori del tuo patrono perché muoia per te.",
+		"modtext": "Sblocca la voce Quasit nel bestiario dopo il primo lancio."
 	},
 	"mk_grimstalk": {
 		"name": "Evoca grimstalk",
-		"desc": "Evoca uno dei servitori del tuo patrono perché resista per te."
+		"desc": "Evoca uno dei servitori del tuo patrono perché resista per te.",
+		"modtext": "Sblocca la voce Grimstalk nel bestiario dopo il primo lancio."
 	},
 	"mk_demon": {
 		"name": "Evoca demone",
-		"desc": "Evoca uno dei servitori del tuo patrono perché combatta per te."
+		"desc": "Evoca uno dei servitori del tuo patrono perché combatta per te.",
+		"modtext": "Sblocca la voce Demone nel bestiario dopo il primo lancio."
 	},
 	"pentagram": {
 		"name": "Pentagramma demoniaco",
@@ -9148,11 +9274,13 @@
 	},
 	"soulflag3": {
 		"name": "Completa stendardo delle anime",
-		"desc": "Contenendo diecimila anime, è uno strumento potente."
+		"desc": "Contenendo diecimila anime, è uno strumento potente.",
+		"needtext": "Serve almeno 1 posto libero nell'inventario."
 	},
 	"soulflagreacquire": {
 		"name": "Ritessi stendardo delle anime",
-		"desc": "Anche se è ridotto a brandelli, può essere restaurato."
+		"desc": "Anche se è ridotto a brandelli, può essere restaurato.",
+		"needtext": "Serve almeno 1 posto libero nell'inventario."
 	},
 	"shianpagoda": {
 		"name": "Pagoda elegante",
@@ -9170,7 +9298,8 @@
 		"desc": "Metodi per creare stendardi e altro, ma non li renderanno più economici."
 	},
 	"throw_swords": {
-		"name": "Arte perduta della spada: spade volanti"
+		"name": "Arte perduta della spada: spade volanti",
+		"modtext": "Sblocca la voce Lama magica nel bestiario dopo il primo lancio."
 	},
 	"giantkilling": {
 		"name": "Arte perduta della spada: ammazzagiganti"
@@ -9264,59 +9393,71 @@
 	},
 	"mk_blade": {
 		"name": "Evoca lama",
-		"desc": "In combattimento, evoca una lama magica che combatta per te."
+		"desc": "In combattimento, evoca una lama magica che combatta per te.",
+		"modtext": "Sblocca la voce Lama magica nel bestiario dopo il primo lancio."
 	},
 	"blade_buff": {
 		"name": "Lame affilate"
 	},
 	"tide_blows": {
 		"name": "Colpi di marea",
-		"desc": "Abbatti un gruppo di nemici con la potenza dell'oceano."
+		"desc": "Abbatti un gruppo di nemici con la potenza dell'oceano.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"mana_slash": {
 		"name": "Fendente arcano",
-		"desc": "Infondi mana nella lama per aumentare la tua potenza."
+		"desc": "Infondi mana nella lama per aumentare la tua potenza.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"whirl_slices": {
 		"name": "Fendenti a turbine",
 		"desc": "Fendi l'aria per colpire più nemici.",
-		"flavor": "Girare su se stessi è un buon trucco"
+		"flavor": "Girare su se stessi è un buon trucco",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"spirit_strike": {
 		"name": "Colpo spirituale",
-		"desc": "Aggancia i nemici e attaccali con precisione."
+		"desc": "Aggancia i nemici e attaccali con precisione.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"blind_sword": {
 		"name": "Lama accecante",
-		"desc": "Rifletti il sole sulla lama per accecare i nemici."
+		"desc": "Rifletti il sole sulla lama per accecare i nemici.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"poison_blade": {
 		"name": "Lama avvelenata",
-		"desc": "Lascia ai nemici qualcosa per ricordarsi della tua spada."
+		"desc": "Lascia ai nemici qualcosa per ricordarsi della tua spada.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"drain_slash": {
 		"name": "Fendente prosciugante",
-		"desc": "Succhia la forza vitale del nemico attraverso la lama."
+		"desc": "Succhia la forza vitale del nemico attraverso la lama.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"flameslash": {
 		"name": "Fendente di fiamma",
-		"desc": "Lancia getti di fuoco contro i nemici con la spada."
+		"desc": "Lancia getti di fuoco contro i nemici con la spada.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"earth_slash": {
 		"name": "Fendente valanga",
 		"desc": "Un colpo possente che smuove la terra stessa in tua difesa.",
-		"flavor": "Rimodella il campo di battaglia con un solo colpo di lama."
+		"flavor": "Rimodella il campo di battaglia con un solo colpo di lama.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"earthsword_buff": {
 		"name": "Pelle di valanga"
 	},
 	"cut_time": {
 		"name": "Taglia il tempo",
-		"desc": "Prenditi una pausa dal flusso del tempo."
+		"desc": "Prenditi una pausa dal flusso del tempo.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"blood_slice": {
 		"name": "Fetta di vita",
-		"desc": "Usa il tuo sangue per potenziare un colpo."
+		"desc": "Usa il tuo sangue per potenziare un colpo.",
+		"needtext": "L'arma equipaggiata deve essere una spada."
 	},
 	"geomancer": {
 		"desc": "Signore delle rocce.",
@@ -9356,16 +9497,19 @@
 	},
 	"hammer_evade_down": {
 		"name": "Trappola di sabbie mobili",
-		"desc": "Aggiungi una miscela di mana d'acqua e di terra a un colpo di martello per sprofondare il nemico in una trappola istantanea di sabbie mobili."
+		"desc": "Aggiungi una miscela di mana d'acqua e di terra a un colpo di martello per sprofondare il nemico in una trappola istantanea di sabbie mobili.",
+		"needtext": "L'arma equipaggiata deve essere un martello."
 	},
 	"hammer_heave": {
 		"name": "Martellata possente",
 		"desc": "Un pesante colpo dall'alto, come se colpissi un pezzo di forgia estremamente ostinato.",
-		"extdesc": "Il danno cresce con la quantità di forgiatura completata, fino al 175% della base."
+		"extdesc": "Il danno cresce con la quantità di forgiatura completata, fino al 175% della base.",
+		"needtext": "L'arma equipaggiata deve essere un martello."
 	},
 	"hammer_wirl": {
 		"name": "Combo di martello",
-		"desc": "Rafforza il colpo di martello con una raffica di vento, per permettere colpi rapidi successivi."
+		"desc": "Rafforza il colpo di martello con una raffica di vento, per permettere colpi rapidi successivi.",
+		"needtext": "L'arma equipaggiata deve essere un martello."
 	},
 	"deepshell": {
 		"name": "Guscio d'acciaio del nucleo",
@@ -9387,12 +9531,14 @@
 	"remakehammer": {
 		"name": "Richiama martello",
 		"desc": "L'hai forgiato una volta, evocane un altro.",
-		"verb": "Richiamando"
+		"verb": "Richiamando",
+		"needtext": "Serve almeno 1 posto libero nell'inventario."
 	},
 	"maketitanhammer": {
 		"name": "Martello del titano",
 		"desc": "I poteri della creazione e della distruzione, stretti nel tuo pugno.",
-		"verb": "Creando un capolavoro"
+		"verb": "Creando un capolavoro",
+		"needtext": "Serve almeno 1 posto libero nell'inventario."
 	},
 	"titanlearn5": {
 		"name": "Geomanzia: Trascendenza"
@@ -9501,7 +9647,8 @@
 	},
 	"attune_werry_complete": {
 		"name": "Werry: Personalizzato",
-		"desc": "Il tuo piano personale ha accolto tutta l'energia che può sostenere."
+		"desc": "Il tuo piano personale ha accolto tutta l'energia che può sostenere.",
+		"needtext": "Prima sintonizza completamente il tuo werry."
 	},
 	"werry_habitation": {
 		"name": "Abitabilità del werry",
@@ -9586,7 +9733,8 @@
 	"debttrickery": {
 		"name": "Inganni del debitore",
 		"desc": "Soldi veloci e mani ancora più veloci fanno sparire il debito più in fretta.",
-		"flavor": "Nomi falsi, pensieri falsi, qualsiasi cosa serva per sfuggire al debito."
+		"flavor": "Nomi falsi, pensieri falsi, qualsiasi cosa serva per sfuggire al debito.",
+		"warnMsg": "Con questo potenziamento caleranno più in fretta sia il debito sia l'oro speso per estinguerlo."
 	},
 	"debtgeomancy": {
 		"name": "Catene incantate",
@@ -9603,7 +9751,8 @@
 	},
 	"debtvirtuous": {
 		"name": "Credibilità virtuosa",
-		"desc": "Quando la gente si fida di te, i pagamenti del debito possono rallentare un po'"
+		"desc": "Quando la gente si fida di te, i pagamenti del debito possono rallentare un po'",
+		"needtext": "Servono 50 di virtù più della malvagità."
 	},
 	"curselendgold": {
 		"name": "Oro maledetto",
@@ -9624,19 +9773,23 @@
 	},
 	"debtrevelation2": {
 		"name": "Epifania del debitore",
-		"desc": "L'immaginazione prende sostanza."
+		"desc": "L'immaginazione prende sostanza.",
+		"needtext": "Servono almeno 2500 di debito."
 	},
 	"debtrevelation3": {
 		"name": "Illuminazione del debitore",
-		"desc": "Un mondo capovolto si rivela dall'altra parte del nulla."
+		"desc": "Un mondo capovolto si rivela dall'altra parte del nulla.",
+		"needtext": "Servono almeno 5000 di debito."
 	},
 	"ashdebtrevelation1": {
 		"name": "Verità cinerea",
-		"desc": "Tra i registri carbonizzati, comprendi la vera banalità dei beni materiali."
+		"desc": "Tra i registri carbonizzati, comprendi la vera banalità dei beni materiali.",
+		"needtext": "Devi aver ampliato i registri contabili almeno 50 volte."
 	},
 	"ashdebtrevelation2": {
 		"name": "Beatitudine cinerea",
-		"desc": "Ti liberi dalle catene dell'esistenza materiale distruggendo ogni traccia di te."
+		"desc": "Ti liberi dalle catene dell'esistenza materiale distruggendo ogni traccia di te.",
+		"needtext": "Devi aver ampliato i registri contabili almeno 100 volte."
 	},
 	"debttransmuter": {
 		"name": "Trasmutatore di debiti",
@@ -9647,7 +9800,8 @@
 	},
 	"mk_loan_shark": {
 		"name": "Evoca strozzino",
-		"desc": "Evoca uno strozzino che rintracci i tuoi debitori. Completo e tessera del circolo inclusi."
+		"desc": "Evoca uno strozzino che rintracci i tuoi debitori. Completo e tessera del circolo inclusi.",
+		"modtext": "Sblocca la voce Strozzino nel bestiario dopo il primo lancio."
 	},
 	"mon_pilfer_gold": {
 		"name": "Sgraffigna"
@@ -9700,7 +9854,8 @@
 	"legs_tome": {
 		"name": "Manuale delle gambe",
 		"desc": "Tutto questo allenamento ha messo le tue gambe in forma smagliante. Scopri come metterle al lavoro.",
-		"flavor": "Tutto questo scrivere è un buon defaticamento per le gambe doloranti."
+		"flavor": "Tutto questo scrivere è un buon defaticamento per le gambe doloranti.",
+		"needtext": "Devi possedere un arredo per le gambe."
 	},
 	"sworddmg": {
 		"name": "Potenza con la spada"
@@ -9716,82 +9871,99 @@
 	},
 	"blunt_simple": {
 		"name": "Colpo semplice",
-		"desc": "Usa il tuo addestramento per colpire un nemico."
+		"desc": "Usa il tuo addestramento per colpire un nemico.",
+		"needtext": "L'arma equipaggiata deve essere contundente."
 	},
 	"pierce_simple": {
 		"name": "Affondo semplice",
-		"desc": "Usa il tuo addestramento per affondare contro un nemico."
+		"desc": "Usa il tuo addestramento per affondare contro un nemico.",
+		"needtext": "L'arma equipaggiata deve essere perforante."
 	},
 	"slash_simple": {
 		"name": "Fendente semplice",
-		"desc": "Usa il tuo addestramento per menare un fendente a un nemico."
+		"desc": "Usa il tuo addestramento per menare un fendente a un nemico.",
+		"needtext": "L'arma equipaggiata deve essere tagliente."
 	},
 	"defense_stance": {
 		"name": "Posizione protettiva",
-		"desc": "Aumenta la difesa per un tempo limitato."
+		"desc": "Aumenta la difesa per un tempo limitato.",
+		"needtext": "L'arma equipaggiata deve essere un'arma marziale."
 	},
 	"mana_martial": {
 		"name": "Attacco infuso",
 		"desc": "Carica l'arma di mana prima di attaccare.",
-		"flavor": "Magia e un'arma: infligge danni magici."
+		"flavor": "Magia e un'arma: infligge danni magici.",
+		"needtext": "L'arma equipaggiata deve essere un'arma marziale."
 	},
 	"mana_double": {
 		"name": "Combo caricata",
 		"desc": "Infondi mana nell'arma, poi colpisci due volte.",
-		"flavor": "Preparali, poi abbattili."
+		"flavor": "Preparali, poi abbattili.",
+		"needtext": "L'arma equipaggiata deve essere un'arma marziale."
 	},
 	"pommel_strike": {
 		"name": "Colpo di pomolo",
 		"desc": "Usa il pomolo dell'arma per stordire un nemico.",
-		"flavor": "Infliggi 9 danni, pesca una carta."
+		"flavor": "Infliggi 9 danni, pesca una carta.",
+		"needtext": "L'arma equipaggiata deve essere un'arma marziale."
 	},
 	"disarm_martial": {
 		"name": "Colpo disarmante",
 		"desc": "Togli l'arma dalle mani dell'avversario.",
-		"flavor": "Ehi, dov'è finita la tua spada?"
+		"flavor": "Ehi, dov'è finita la tua spada?",
+		"needtext": "L'arma equipaggiata deve essere un'arma marziale."
 	},
 	"pierce_bleed": {
 		"name": "Ferita da taglio",
 		"desc": "Mira agli organi vitali per lasciare il segno.",
-		"flavor": "I buchi nell'armatura di solito sono una pessima idea."
+		"flavor": "I buchi nell'armatura di solito sono una pessima idea.",
+		"needtext": "L'arma equipaggiata deve essere un'arma marziale."
 	},
 	"pierce_thrust": {
 		"name": "Affondo preciso",
 		"desc": "Metti un po' di forza nei tuoi affondi.",
-		"flavor": "Non solo un colpetto gentile."
+		"flavor": "Non solo un colpetto gentile.",
+		"needtext": "L'arma equipaggiata deve essere perforante."
 	},
 	"pierce_armor": {
 		"name": "Perforatore d'armatura",
 		"desc": "Lascia un buco nell'armatura del nemico.",
-		"flavor": "A volte i buchi nell'armatura sono un'ottima idea."
+		"flavor": "A volte i buchi nell'armatura sono un'ottima idea.",
+		"needtext": "L'arma equipaggiata deve essere perforante."
 	},
 	"blunt_heavy": {
 		"name": "Schianto pesante",
 		"desc": "Un colpo fragoroso che infligge danni impressionanti.",
-		"flavor": "Domattina lascerà un livido."
+		"flavor": "Domattina lascerà un livido.",
+		"needtext": "L'arma equipaggiata deve essere contundente."
 	},
 	"blunt_crush": {
 		"name": "Colpo frantumante",
 		"desc": "Un colpo pensato per frantumare l'armatura e ciò che c'è dietro.",
-		"flavor": "Così l'armaiolo del posto non resta senza lavoro."
+		"flavor": "Così l'armaiolo del posto non resta senza lavoro.",
+		"needtext": "L'arma equipaggiata deve essere contundente."
 	},
 	"slash_twohand": {
 		"name": "Fendente a due mani",
 		"desc": "Usa la tua forza per sferrare un colpo potente.",
-		"flavor": "Una lama affilata passa come nel burro."
+		"flavor": "Una lama affilata passa come nel burro.",
+		"needtext": "L'arma equipaggiata deve essere tagliente."
 	},
 	"slash_weaken": {
 		"name": "Fendente indebolente",
 		"desc": "Mira a tendini e articolazioni per indebolire gli attacchi del nemico.",
-		"flavor": "Tagliali alle ginocchia, o ai gomiti, o a qualunque cosa abbiano."
+		"flavor": "Tagliali alle ginocchia, o ai gomiti, o a qualunque cosa abbiano.",
+		"needtext": "L'arma equipaggiata deve essere tagliente."
 	},
 	"pumpcider": {
 		"name": "Sidro di zucca andato a male",
-		"flavor": "Un tempo era una bevanda rinfrescante, ora è solo una bottiglia di marciume."
+		"flavor": "Un tempo era una bevanda rinfrescante, ora è solo una bottiglia di marciume.",
+		"needtext": "Non si può preparare fuori stagione."
 	},
 	"bubblebrew": {
 		"name": "Intruglio un tempo frizzante",
-		"flavor": "Sgasato e insapore."
+		"flavor": "Sgasato e insapore.",
+		"needtext": "Non si può preparare fuori stagione."
 	},
 	"enc_blackcat": {
 		"name": "Gatto nero",
@@ -9930,7 +10102,8 @@
 	"firelore2": {
 		"name": "Maestria del fuoco",
 		"desc": "Una maestria del fuoco.",
-		"flavor": "Il secco è buono, il vento è meglio."
+		"flavor": "Il secco è buono, il vento è meglio.",
+		"flavor2": "Ottimo in combattimento, pessimo per le scartoffie."
 	},
 	"firedart": {
 		"name": "Dardo di fuoco"
@@ -9975,7 +10148,8 @@
 		"name": "Riempi la cantina",
 		"desc": "Riempi quasi tutta la cantina di materiali infiammabili, rocce e metalli.",
 		"flavor": "Cosa mai potrebbe andare storto?",
-		"extdesc": "Avvia una serie di attività che costruiscono potenziamenti unici della casa per la piromanzia."
+		"extdesc": "Avvia una serie di attività che costruiscono potenziamenti unici della casa per la piromanzia.",
+		"needtext": "10 di spazio libero"
 	},
 	"lakeoflavaconstruction2": {
 		"name": "Metti in sicurezza la cantina",
@@ -10083,32 +10257,41 @@
 	"domain_farm": {
 		"name": "Dominio: Fattorie",
 		"desc": "Porta i contadini vicini sotto la tua influenza in cambio della tua protezione.",
-		"flavor": "O 'protezione'. Fa lo stesso."
+		"flavor": "O 'protezione'. Fa lo stesso.",
+		"warnMsg": "Se non proteggi il tuo dominio, la sua produzione ne risentirà."
 	},
 	"domain_village": {
 		"name": "Dominio: Villaggio",
 		"desc": "Incoraggia i contadini a riunirsi e fondare un villaggio vicino a casa tua.",
-		"flavor": "O 'incoraggia'. Fa lo stesso."
+		"flavor": "O 'incoraggia'. Fa lo stesso.",
+		"warnMsg": "Ampliare il dominio può attirare nemici nuovi e più temibili."
 	},
 	"domain_guild_scribe": {
 		"name": "Dominio: Sala degli scribi",
 		"desc": "Finanzia una sala degli scribi che copi testi arcani per la tua biblioteca. Può attirare ladri astuti.",
-		"flavor": "O 'finanzia'... aspetta, non ha senso."
+		"flavor": "O 'finanzia'... aspetta, non ha senso.",
+		"needtext": "Il tuo dominio può sostenere solo due gilde.",
+		"warnMsg": "Ampliare il dominio può attirare nemici nuovi e più temibili."
 	},
 	"domain_guild_artisan": {
 		"name": "Dominio: Quartiere degli artigiani",
 		"desc": "Riunisci lavoratori di metallo, stoffa e cuoio sotto la tua egida. Può attirare bestie infuriate.",
-		"flavor": "O 'riunisci'... aspetta, cosa?"
+		"flavor": "O 'riunisci'... aspetta, cosa?",
+		"needtext": "Il tuo dominio può sostenere solo due gilde.",
+		"warnMsg": "Ampliare il dominio può attirare nemici nuovi e più temibili."
 	},
 	"domain_guild_alchemist": {
 		"name": "Dominio: Laboratori degli alchimisti",
 		"desc": "Addestra un gruppo di alchimisti che ti forniscano materiali utili e diano servizi preziosi ai cittadini. Può attirare fate curiose.",
-		"flavor": "Cosa vorrebbe mai dire qui 'addestra' detto in tono minaccioso?"
+		"flavor": "Cosa vorrebbe mai dire qui 'addestra' detto in tono minaccioso?",
+		"needtext": "Il tuo dominio può sostenere solo due gilde.",
+		"warnMsg": "Ampliare il dominio può attirare nemici nuovi e più temibili."
 	},
 	"domain_city": {
 		"name": "Dominio: Città",
 		"desc": "Sotto la tua protezione è sorta una città fiorente.",
-		"flavor": "O 'protezione'. No, aspetta, l'ho già usata. 'Fiorente'? 'Sotto'? Mmm..."
+		"flavor": "O 'protezione'. No, aspetta, l'ho già usata. 'Fiorente'? 'Sotto'? Mmm...",
+		"warnMsg": "Ampliare il dominio può attirare nemici nuovi e più temibili."
 	},
 	"domain_wall": {
 		"name": "Dominio: Mura di pietra",
@@ -10332,7 +10515,8 @@
 	},
 	"soultorrent": {
 		"name": "Torrente di anime",
-		"desc": "Uno sciame di anime molesta e confonde i nemici."
+		"desc": "Uno sciame di anime molesta e confonde i nemici.",
+		"needtext": "Ti servono almeno 15 anime perdute."
 	},
 	"lostsoulpossess": {
 		"name": "Molestia spirituale",
@@ -10401,7 +10585,8 @@
 	"domain_wanderingspirits": {
 		"name": "Dominio: Sentinelle spettrali",
 		"desc": "Il tuo dominio ha cominciato ad attirare spiriti erranti. Vedi se riesci a farli lavorare per te aiutando le gilde e molestando gli intrusi.",
-		"flavor": "Spaventi frequenti e imprevedibili sono duri per il morale."
+		"flavor": "Spaventi frequenti e imprevedibili sono duri per il morale.",
+		"needtext": "Devi possedere un cimitero."
 	},
 	"up_ghostwriterbuff1": {
 		"name": "Gestione dei medium",
@@ -10549,15 +10734,18 @@
 	},
 	"mk_treants": {
 		"name": "Evoca treant",
-		"desc": "Evoca treant dai dintorni. Con un po' di fortuna, potrebbero arrivarne di più."
+		"desc": "Evoca treant dai dintorni. Con un po' di fortuna, potrebbero arrivarne di più.",
+		"modtext": "Sblocca nel bestiario le voci dei treant pino del gelo, cactus, legno di ferro e manzanilla dopo il primo lancio."
 	},
 	"mk_shrooms": {
 		"name": "Evoca funghi",
-		"desc": "Evoca funghi dai dintorni. Con un po' di fortuna, potrebbero arrivarne di più."
+		"desc": "Evoca funghi dai dintorni. Con un po' di fortuna, potrebbero arrivarne di più.",
+		"modtext": "Sblocca nel bestiario le voci delle colonie di amanite, agarici e psilocibe dopo il primo lancio."
 	},
 	"mk_antswarms": {
 		"name": "Evoca sciami di formiche",
-		"desc": "Evoca una legione infinita di formiche brulicanti."
+		"desc": "Evoca una legione infinita di formiche brulicanti.",
+		"modtext": "Sblocca la voce Sciame di formiche proiettile nel bestiario dopo il primo lancio."
 	},
 	"ANTS!!!": {
 		"name": "FORMICHE!!!"
@@ -10613,7 +10801,8 @@
 		"name": "Nutri il germoglio",
 		"desc": "Nutri il germoglio di idrasil perché possa diventare qualcosa di più grande.",
 		"verb": "nutrendo",
-		"extdesc": "Questo bloccherà per sempre il germoglio di idrasil e lo sostituirà con una casa migliore."
+		"extdesc": "Questo bloccherà per sempre il germoglio di idrasil e lo sostituirà con una casa migliore.",
+		"needtext": "Trasferisciti almeno una volta nel germoglio di idrasil."
 	},
 	"idrasilgrow2": {
 		"name": "Nutri l'alberello",
@@ -10784,7 +10973,8 @@
 	"soul_acquisition": {
 		"name": "Marchio vincola-anime",
 		"desc": "Incidi nella carne di un nemico una serie di rune intrappola-anime, per impedire alla sua anima di sfuggirti",
-		"flavor": "Sarà inciso sulla tua anima!"
+		"flavor": "Sarà inciso sulla tua anima!",
+		"needtext": "Non puoi essere scrupoloso."
 	},
 	"soul_acquisition_dot": {
 		"name": "Marchio vincola-anime"
@@ -10805,12 +10995,14 @@
 	"mk_skeleton": {
 		"name": "Rianima scheletro",
 		"desc": "Infondi un mucchio d'ossa in una pedina temporanea.",
-		"extdesc": "Evocazione instabile: perde salute col tempo senza altre infusioni di energia mortale."
+		"extdesc": "Evocazione instabile: perde salute col tempo senza altre infusioni di energia mortale.",
+		"modtext": "Sblocca la voce Scheletro nel bestiario dopo il primo lancio."
 	},
 	"mk_zombie": {
 		"name": "Rianima zombie",
 		"desc": "Il cadavere può essere facilmente rianimato in un alleato senza cervello ma resistente.",
-		"extdesc": "Evocazione instabile: perde salute col tempo senza altre infusioni di energia mortale."
+		"extdesc": "Evocazione instabile: perde salute col tempo senza altre infusioni di energia mortale.",
+		"modtext": "Sblocca la voce Zombi nel bestiario dopo il primo lancio."
 	},
 	"mk_bonegolem": {
 		"name": "Anima golem d'ossa",
@@ -10818,7 +11010,8 @@
 	},
 	"mk_spectre": {
 		"name": "Scatena spettro",
-		"desc": "Libera un'anima vendicativa sul campo di battaglia."
+		"desc": "Libera un'anima vendicativa sul campo di battaglia.",
+		"modtext": "Sblocca la voce Spettro nel bestiario dopo il primo lancio."
 	},
 	"mk_lich": {
 		"name": "Invoca lich minore",
@@ -10829,10 +11022,12 @@
 		"desc": "Squarcia il velo della morte per evocare una manifestazione della Morte stessa"
 	},
 	"healundead": {
-		"name": "Cerchio della non vita"
+		"name": "Cerchio della non vita",
+		"needtext": "Non puoi essere scrupoloso."
 	},
 	"healshade": {
-		"name": "Nutrimento necrotico"
+		"name": "Nutrimento necrotico",
+		"needtext": "Non puoi essere scrupoloso."
 	},
 	"bolsterundead": {
 		"name": "Rafforza non morti",
@@ -10842,11 +11037,13 @@
 		"name": "Rianima non morti",
 		"desc": "Una volta posseduti dal potere della non vita, i resti dei tuoi servitori possono tornare in azione con un pizzico di energia in più.",
 		"flavor": "Avevi un solo compito: restare non morto. Era chiedere troppo?",
-		"extdesc": "E qualche osso di ricambio."
+		"extdesc": "E qualche osso di ricambio.",
+		"needtext": "Non puoi essere incorruttibile."
 	},
 	"reviveshade": {
 		"name": "Richiama ombra",
-		"desc": "Un'ombra già legata a te può essere riportata dal Piano della Morte con mezzi molto più semplici."
+		"desc": "Un'ombra già legata a te può essere riportata dal Piano della Morte con mezzi molto più semplici.",
+		"needtext": "Non puoi essere incorruttibile."
 	},
 	"vivisectionlab": {
 		"name": "Laboratorio di vivisezione",
@@ -11065,7 +11262,8 @@
 	},
 	"tentacle_storm": {
 		"name": "Tempesta di tentacoli",
-		"desc": "Ricorda al mondo il terrore del kraken che hai ucciso."
+		"desc": "Ricorda al mondo il terrore del kraken che hai ucciso.",
+		"needtext": "La cavalcatura equipaggiata deve essere il kraken domato."
 	},
 	"water_barrierheal": {
 		"name": "Protezione delle acque",
@@ -11085,15 +11283,18 @@
 	},
 	"better_hightide": {
 		"name": "Marea più alta",
-		"desc": "Inonda il campo di battaglia."
+		"desc": "Inonda il campo di battaglia.",
+		"needtext": "Per lanciare questo incantesimo devi avere attivo Senso dell'acqua."
 	},
 	"better_forceten": {
 		"name": "Forza undici",
 		"desc": "La tempesta prima della quiete.",
-		"flavor": "Forza senza forma."
+		"flavor": "Forza senza forma.",
+		"needtext": "Per lanciare questo incantesimo devi avere attivo Senso dell'acqua."
 	},
 	"suffocate": {
-		"desc": "Condensa una bolla d'acqua intorno al viso del nemico."
+		"desc": "Condensa una bolla d'acqua intorno al viso del nemico.",
+		"needtext": "Per lanciare questo incantesimo devi avere attivo Senso dell'acqua."
 	},
 	"holdingbreath": {
 		"name": "Trattenendo il respiro"
@@ -11101,7 +11302,8 @@
 	"mk_whale": {
 		"name": "Evoca balena",
 		"desc": "In combattimento, fai cadere una balena sul campo di battaglia perché combatta per te.",
-		"flavor": "E wow! Ehi! Cos'è questa cosa che mi viene incontro all'improvviso così veloce?"
+		"flavor": "E wow! Ehi! Cos'è questa cosa che mi viene incontro all'improvviso così veloce?",
+		"modtext": "Sblocca la voce Balena nel bestiario dopo il primo lancio."
 	},
 	"flashfreeze": {
 		"name": "Congelamento istantaneo",
@@ -11143,11 +11345,13 @@
 	},
 	"restore_seagod_shaft": {
 		"name": "Restaura l'asta del tridente",
-		"desc": "Restaura il corpo del tridente trovato nel tempio sommerso dopo aver ucciso il kraken."
+		"desc": "Restaura il corpo del tridente trovato nel tempio sommerso dopo aver ucciso il kraken.",
+		"needtext": "Non devi avere già l'asta restaurata o il tridente completo."
 	},
 	"create_seagod_tines": {
 		"name": "Ricrea i rebbi del tridente",
-		"desc": "Ricrea i rebbi del tridente divino trovato nella tana del kraken."
+		"desc": "Ricrea i rebbi del tridente divino trovato nella tana del kraken.",
+		"needtext": "Non devi avere già i rebbi o il tridente completo."
 	},
 	"leviathanlearn5": {
 		"name": "Acquamanzia: Trascendenza"
@@ -11211,15 +11415,18 @@
 	},
 	"veldrantraces": {
 		"name": "Tracce di Veldran",
-		"desc": "Passando per Arazor, senti il richiamo della magia dell'acqua da una riva vicina."
+		"desc": "Passando per Arazor, senti il richiamo della magia dell'acqua da una riva vicina.",
+		"needtext": "Esplora i vecchi magazzini che hai trovato vicino al molo in rovina."
 	},
 	"veldransfall": {
 		"name": "Caduta di Veldran",
-		"desc": "Nelle scorte dell'aspirante unificatore scopri che la sua flotta fu abbattuta dall'ira del mare. Potrebbe essere l'ispirazione che ti serve."
+		"desc": "Nelle scorte dell'aspirante unificatore scopri che la sua flotta fu abbattuta dall'ira del mare. Potrebbe essere l'ispirazione che ti serve.",
+		"needtext": "Esplora il relitto e vedi dove ti porta. Magari continua a esplorare finché non trovi del bottino, ma è un extra."
 	},
 	"conquertheseas": {
 		"name": "Domina le onde",
-		"desc": "Dove Veldran ha fallito, tu conquisterai. Sconfiggi il leviatano che distrusse la sua flotta e ottieni il potere che cercava per consolidare la sua legittimità."
+		"desc": "Dove Veldran ha fallito, tu conquisterai. Sconfiggi il leviatano che distrusse la sua flotta e ottieni il potere che cercava per consolidare la sua legittimità.",
+		"needtext": "Sconfiggi il kraken."
 	},
 	"kraken_clash": {
 		"name": "Tana del kraken",
@@ -11410,13 +11617,15 @@
 		"name": "Senza forma",
 		"desc": "Abbandona del tutto la presunzione mortale di una 'vera forma'. Indossa mille forme, e sii tutte e nessuna.",
 		"flavor": "Eppure tutte, alla fine, sono te.",
-		"verb": "diventando"
+		"verb": "diventando",
+		"needtext": "Devi esserti allungato fino ai tuoi limiti quattro volte."
 	},
 	"strangefruits": {
 		"name": "Dominio: Frutti strani",
 		"desc": "Produci piante curiose che fanno crescere sostanze utili dalla tua stessa carne.",
 		"flavor": "I contadini ci si abitueranno col tempo.",
-		"verb": "estrudendo"
+		"verb": "estrudendo",
+		"needtext": "Devi aver ceduto abbastanza carne da imparare tecniche più avanzate."
 	},
 	"dragonnest": {
 		"name": "Nido di drago",
@@ -11537,7 +11746,8 @@
 	},
 	"claw_simple": {
 		"name": "Balzo del mutaforma",
-		"desc": "Scagliati con la tua carne malleabile."
+		"desc": "Scagliati con la tua carne malleabile.",
+		"needtext": "Devi avere un'arma naturale equipaggiata."
 	},
 	"claw_aoe": {
 		"name": "Furia proteiforme",
@@ -11805,25 +12015,29 @@
 	},
 	"pot_icecreamevil": {
 		"name": "Gelato sciolto",
-		"desc": "Non più un dolce rinfrescante, questa poltiglia non ha alcun uso pratico"
+		"desc": "Non più un dolce rinfrescante, questa poltiglia non ha alcun uso pratico",
+		"needtext": "Si può fare solo in inverno."
 	},
 	"icecream": {
 		"name": "Gelato scaduto"
 	},
 	"pot_icecream": {
 		"name": "Gelato sciolto",
-		"desc": "Non più un dolce rinfrescante, questa poltiglia non ha alcun uso pratico"
+		"desc": "Non più un dolce rinfrescante, questa poltiglia non ha alcun uso pratico",
+		"needtext": "Si può fare solo in inverno."
 	},
 	"icedmg": {
 		"name": "Potenza del ghiaccio"
 	},
 	"fazbit_restoration": {
 		"name": "Restauro del laboratorio di fazbit",
-		"desc": "Questo posto un tempo dev'essere stato fonte di grande gioia per la gente di tutto il regno. Ripararlo sarebbe un'impresa straordinaria... quando la stagione lo permetterà."
+		"desc": "Questo posto un tempo dev'essere stato fonte di grande gioia per la gente di tutto il regno. Ripararlo sarebbe un'impresa straordinaria... quando la stagione lo permetterà.",
+		"needtext": "Si può fare solo in inverno."
 	},
 	"fazbit_restoration2": {
 		"name": "Laboratorio invernale sigillato di fazbit",
-		"desc": "Dorme, in attesa della prossima volta che servirà."
+		"desc": "Dorme, in attesa della prossima volta che servirà.",
+		"needtext": "Si può fare solo in inverno."
 	},
 	"fazbitjolliness": {
 		"name": "Allegria di fazbit",
@@ -12179,13 +12393,15 @@
 		"name": "Brucia codice",
 		"desc": "Serve un serio sforzo per accendere questa condensazione di sapere.",
 		"flavor": "Ti fa pensare a cos'altro potrebbe bruciare.",
-		"verb": "\"Raccogliendo\" sapere"
+		"verb": "\"Raccogliendo\" sapere",
+		"needtext": "Più di 50 di Rogo"
 	},
 	"makescorchedcodices": {
 		"name": "Assorbi codice ardente",
 		"desc": "Ascolta a fondo e senti i segreti sussurrati dal fuoco.",
 		"flavor": "Fuoco del Libro, qual è la tua saggezza?",
-		"verb": "\"Estraendo\" sapere"
+		"verb": "\"Estraendo\" sapere",
+		"needtext": "Meno di 50 di Rogo"
 	},
 	"lavafishing": {
 		"name": "Pesca nella lava",
@@ -12202,19 +12418,22 @@
 		"name": "Accendi gemme di fuoco",
 		"desc": "Brucia via tutte le impurità dalle gemme di fuoco.",
 		"flavor": "Ti fa pensare a cos'altro potrebbe accendersi.",
-		"verb": "Accendendo gemme"
+		"verb": "Accendendo gemme",
+		"needtext": "Più di 75 di Rogo"
 	},
 	"makeblazinggems": {
 		"name": "Intensifica gemma ardente",
 		"desc": "Brucia via anche i fuochi inferiori dalle gemme ardenti.",
 		"flavor": "Ti fa pensare a cos'altro potrebbe immolarsi.",
-		"verb": "Arroventando gemme"
+		"verb": "Arroventando gemme",
+		"needtext": "Più di 75 di Vampa"
 	},
 	"makeinfernalgems": {
 		"name": "Soffoca gemma fiammeggiante",
 		"desc": "Raggiunta la temperatura critica, le gemme sono pronte all'uso non appena incanali via lo strato esterno di fiamma.",
 		"flavor": "Ti fa pensare a cos'altro dovrebbe smettere di bruciare.",
-		"verb": "Soffocando gemme"
+		"verb": "Soffocando gemme",
+		"needtext": "Più di 75 di Inferno"
 	},
 	"craftfireruneinferno": {
 		"name": "Comanda la fiamma (Runa)",
@@ -12223,7 +12442,8 @@
 	"makeefreetschain": {
 		"name": "Catena dell'efreet",
 		"desc": "Dai forma fisica alle fiamme che vivono in te. Falle sottomettere alla tua abilità.",
-		"verb": "Creando un capolavoro"
+		"verb": "Creando un capolavoro",
+		"needtext": "Serve almeno 1 posto libero nell'inventario."
 	},
 	"remakeefreetschain": {
 		"name": "Richiama la catena dell'efreet",
@@ -12236,7 +12456,8 @@
 	"scorchstart": {
 		"name": "Scatena il fuoco",
 		"desc": "Il buon senso non ti limiterà più. Lascia che il tuo rogo arda sempre più luminoso!",
-		"flavor": "Una goccia del tuo sangue infuocato dovrebbe bastare. O magari due..."
+		"flavor": "Una goccia del tuo sangue infuocato dovrebbe bastare. O magari due...",
+		"needtext": "5 livelli di Anatomia"
 	},
 	"scorchlimit1": {
 		"name": "Vampa: Controllala!",
@@ -12250,7 +12471,8 @@
 	"infernostart": {
 		"name": "Scatena di nuovo il fuoco",
 		"desc": "Con la tua conoscenza più profonda sei pronto ad alimentare di nuovo la fiamma.",
-		"flavor": "Quanto ossigeno inutilizzato ti scorre dentro."
+		"flavor": "Quanto ossigeno inutilizzato ti scorre dentro.",
+		"needtext": "10 livelli di Anatomia"
 	},
 	"changekindling": {
 		"name": "Tratta con la fiamma",
@@ -12945,7 +13167,8 @@
 	"seancebuff_warrior": {
 		"name": "Incanala l'anima del guerriero",
 		"desc": "Diventa tutt'uno con l'anima di un guerriero caduto, ottenendo la sua forza e resistenza.",
-		"flavor": "Il suo più grande rimpianto fu non aver vinto la guerra dentro di sé."
+		"flavor": "Il suo più grande rimpianto fu non aver vinto la guerra dentro di sé.",
+		"needtext": "Un'anima perduta"
 	},
 	"seancebuff_warrior2": {
 		"name": "Eco dello spirito del guerriero",
@@ -12955,7 +13178,8 @@
 	"seancebuff_thief": {
 		"name": "Incanala l'anima del ladro",
 		"desc": "Diventa tutt'uno con l'anima di un ladro caduto, ottenendo la sua fortuna e prontezza.",
-		"flavor": "Il suo più grande rimpianto fu non sapere quando smettere."
+		"flavor": "Il suo più grande rimpianto fu non sapere quando smettere.",
+		"needtext": "Un'anima perduta"
 	},
 	"seancebuff2_thief": {
 		"name": "Eco dello spirito del ladro",
@@ -12965,7 +13189,8 @@
 	"seancebuff_mage": {
 		"name": "Incanala l'anima della maga",
 		"desc": "Diventa tutt'uno con l'anima di una maga caduta, ottenendo la sua conoscenza e potenza magica.",
-		"flavor": "Il suo più grande rimpianto fu lasciarsi consumare dal suo scopo."
+		"flavor": "Il suo più grande rimpianto fu lasciarsi consumare dal suo scopo.",
+		"needtext": "Un'anima perduta"
 	},
 	"seancebuff2_mage": {
 		"name": "Eco dello spirito della maga",
@@ -13037,17 +13262,20 @@
 	"warriorghost_quest": {
 		"name": "L'ultimo desiderio di un guerriero",
 		"desc": "Il guerriero si sentiva costretto a combattere fino all'ultimo respiro, solo per vedere uno dei cattivi più violenti della storia consegnato alla giustizia. Un giorno potresti concedergli quella pace.",
-		"extdesc": "Potrebbero servire altre esplorazioni e preparativi per trovare questo diabolico stregone e assaltare il suo covo."
+		"extdesc": "Potrebbero servire altre esplorazioni e preparativi per trovare questo diabolico stregone e assaltare il suo covo.",
+		"needtext": "Entra nella fortezza carbonizzata e uccidi l'Arcistregone che vi si trova."
 	},
 	"thiefghost_quest": {
 		"name": "L'ultimo desiderio di un ladro",
 		"desc": "Il talento del ladro nel trovare e prendere le cose lo tirò fuori dalla povertà, ma ormai lo aveva preso il bisogno di sempre più ricchezze. Forse deve vedere com'è davvero una ricchezza inimmaginabile.",
-		"extdesc": "Potresti dover iniziare a rivendere o liquidare parte della tua collezione."
+		"extdesc": "Potresti dover iniziare a rivendere o liquidare parte della tua collezione.",
+		"needtext": "Ottieni Splendore e ricchezze."
 	},
 	"mageghost_quest": {
 		"name": "L'ultimo desiderio di una maga",
 		"desc": "La maga ha passato tutta la vita cercando di imparare tutto, e anche se ora hai tutto il tempo che ti serve, resta impaziente per i tuoi risultati. Quale volume impossibile di conoscenza potrebbe mai soddisfarla?",
-		"extdesc": "Un portale verso altri piani potrebbe essere la chiave per informazioni illimitate."
+		"extdesc": "Un portale verso altri piani potrebbe essere la chiave per informazioni illimitate.",
+		"needtext": "Accumula una vasta biblioteca di almeno 200 tomi."
 	},
 	"evt_warriorghost_start": {
 		"name": "Un senso di rimpianto",
@@ -13246,103 +13474,128 @@
 	},
 	"throne_sunbeams1": {
 		"name": "Raggi di sole",
-		"desc": "La luce del sole si impiglia nella polvere dell'antica sala. Qui non c'è niente."
+		"desc": "La luce del sole si impiglia nella polvere dell'antica sala. Qui non c'è niente.",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_sunbeams2": {
 		"name": "Raggi di sole",
-		"desc": "Qualcosa è diverso. Il sole ha meno colore, meno calore. Davvero qui non c'è niente?"
+		"desc": "Qualcosa è diverso. Il sole ha meno colore, meno calore. Davvero qui non c'è niente?",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_carvings1": {
 		"name": "Incisioni antiche",
-		"desc": "Un tempo qui c'era scritto qualcosa, ma i lunghi anni hanno lasciato enormi lacune nel testo."
+		"desc": "Un tempo qui c'era scritto qualcosa, ma i lunghi anni hanno lasciato enormi lacune nel testo.",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_carvings2": {
 		"name": "Incisioni antiche",
-		"desc": "Il testo è segnato da grandi lacune. Allora perché senti che le lacune sono più interessanti dei caratteri?"
+		"desc": "Il testo è segnato da grandi lacune. Allora perché senti che le lacune sono più interessanti dei caratteri?",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_carvings3": {
 		"name": "Incisioni antiche",
-		"desc": "Non leggere ciò che è scritto. Leggi ciò che non lo è. Imparerai molto di più."
+		"desc": "Non leggere ciò che è scritto. Leggi ciò che non lo è. Imparerai molto di più.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_whispers1": {
 		"name": "Sussurri antichi",
-		"desc": "In questa sala non si parla da secoli. Allora cos'è quel suono al limite dell'udito?"
+		"desc": "In questa sala non si parla da secoli. Allora cos'è quel suono al limite dell'udito?",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_whispers2": {
 		"name": "Sussurri antichi",
-		"desc": "Ascolta il silenzio. Ascolta i suoi echi. Senti le parole che non sono mai state dette."
+		"desc": "Ascolta il silenzio. Ascolta i suoi echi. Senti le parole che non sono mai state dette.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_chair1": {
 		"name": "Il trono",
-		"desc": "Il trono è vuoto. Nessuno ti osserva dall'alto. Eppure attira lo sguardo."
+		"desc": "Il trono è vuoto. Nessuno ti osserva dall'alto. Eppure attira lo sguardo.",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_chair2": {
 		"name": "Il trono",
-		"desc": "Il trono è vuoto. Ma è vuoto come una ciotola, o come il cielo?"
+		"desc": "Il trono è vuoto. Ma è vuoto come una ciotola, o come il cielo?",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_chair3": {
 		"name": "Il trono",
-		"desc": "Sul trono c'è uno spazio. Ti chiama a riempirlo."
+		"desc": "Sul trono c'è uno spazio. Ti chiama a riempirlo.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_shadow1": {
 		"name": "Ombre silenziose",
-		"desc": "Nulla si muove nelle ombre. Questo posto è abbandonato da così tanto che nemmeno i ratti ci vengono."
+		"desc": "Nulla si muove nelle ombre. Questo posto è abbandonato da così tanto che nemmeno i ratti ci vengono.",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_shadow2": {
 		"name": "Ombre silenziose",
-		"desc": "Il nulla si contorce nelle ombre. Questo luogo un tempo ospitava un'assenza così grande che persino i suoi echi hanno potere."
+		"desc": "Il nulla si contorce nelle ombre. Questo luogo un tempo ospitava un'assenza così grande che persino i suoi echi hanno potere.",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_shadow3": {
 		"name": "Ombre silenziose",
-		"desc": "Il nulla si muove nel nulla. Tutta l'esistenza è solo epicicli di assenza. Qui puoi capirlo."
+		"desc": "Il nulla si muove nel nulla. Tutta l'esistenza è solo epicicli di assenza. Qui puoi capirlo.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_doorway1": {
 		"name": "Arco aperto",
-		"desc": "In questa sala non ci sono porte. Ogni ingresso è aperto. Un tempo doveva risuonare di vita."
+		"desc": "In questa sala non ci sono porte. Ogni ingresso è aperto. Un tempo doveva risuonare di vita.",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_doorway2": {
 		"name": "Arco aperto",
-		"desc": "Qui negli archi non ci sono porte. Altrove potrebbe essere accogliente. Cosa significa qui?"
+		"desc": "Qui negli archi non ci sono porte. Altrove potrebbe essere accogliente. Cosa significa qui?",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_doorway3": {
 		"name": "Arco aperto",
-		"desc": "Qui non ci sono porte. La domanda, allora, è come aprirle."
+		"desc": "Qui non ci sono porte. La domanda, allora, è come aprirle.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_attendants": {
 		"name": "Servitori riuniti",
-		"desc": "I servitori non sono qui. Passa tra loro. Scopri cosa significava appartenere a questo luogo."
+		"desc": "I servitori non sono qui. Passa tra loro. Scopri cosa significava appartenere a questo luogo.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_chill1": {
 		"name": "Un brivido nell'aria",
-		"desc": "Come se qualcuno avesse camminato sulla tua tomba."
+		"desc": "Come se qualcuno avesse camminato sulla tua tomba.",
+		"needtext": "I tuoi occhi devono essere quasi del tutto liberi dalla contaminazione del vuoto."
 	},
 	"throne_chill2": {
 		"name": "Un brivido nell'aria",
-		"desc": "Né il freddo né il caldo possono durare in questo luogo. Tutte le cose devono finire."
+		"desc": "Né il freddo né il caldo possono durare in questo luogo. Tutte le cose devono finire.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_darkness1": {
 		"name": "L'oscurità sopra",
-		"desc": "Poca luce arriva al grande soffitto a volta che sai dovrebbe esserci. È come stare sotto una notte senza stelle."
+		"desc": "Poca luce arriva al grande soffitto a volta che sai dovrebbe esserci. È come stare sotto una notte senza stelle.",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_darkness2": {
 		"name": "L'oscurità sopra",
-		"desc": "Da fuori la sala ha dimensioni finite. Da dentro potresti credere a un'oscurità infinita."
+		"desc": "Da fuori la sala ha dimensioni finite. Da dentro potresti credere a un'oscurità infinita.",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_darkness3": {
 		"name": "L'oscurità sopra",
-		"desc": "Non c'è soffitto. Come potrebbe mai esserci stato un soffitto? C'è solo oscurità. E in qualche modo, dentro, stelle."
+		"desc": "Non c'è soffitto. Come potrebbe mai esserci stato un soffitto? C'è solo oscurità. E in qualche modo, dentro, stelle.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_chains1": {
 		"name": "Esitazione",
-		"desc": "Potresti semplicemente andartene. Niente ti trattiene qui. Ci sono cose peggiori dell'ignoranza."
+		"desc": "Potresti semplicemente andartene. Niente ti trattiene qui. Ci sono cose peggiori dell'ignoranza.",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_chains2": {
 		"name": "Esitazione",
-		"desc": "Questo posto ha una presa su di te, anche se non capisci bene come. Forse sarebbe meglio andarsene adesso."
+		"desc": "Questo posto ha una presa su di te, anche se non capisci bene come. Forse sarebbe meglio andarsene adesso.",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_chains3": {
 		"name": "Esitazione",
-		"desc": "Sei legato a questo luogo. Ti è entrato nelle ossa. Perché non ti sei ancora arreso?"
+		"desc": "Sei legato a questo luogo. Ti è entrato nelle ossa. Perché non ti sei ancora arreso?",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_chains4": {
 		"name": "Accettazione",
@@ -13350,39 +13603,48 @@
 	},
 	"throne_echoes1": {
 		"name": "Passi che echeggiano",
-		"desc": "Ogni rumore in questo luogo echeggia, come se il silenzio desiderasse essere riempito."
+		"desc": "Ogni rumore in questo luogo echeggia, come se il silenzio desiderasse essere riempito.",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_echoes2": {
 		"name": "Passi che echeggiano",
-		"desc": "Ogni passo su queste pietre echeggia, come se il silenzio disapprovasse di essere disturbato."
+		"desc": "Ogni passo su queste pietre echeggia, come se il silenzio disapprovasse di essere disturbato.",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_echoes3": {
 		"name": "Passi che echeggiano",
-		"desc": "Ogni eco non fa che evidenziare il silenzio prima e dopo. Il silenzio tornerà sempre."
+		"desc": "Ogni eco non fa che evidenziare il silenzio prima e dopo. Il silenzio tornerà sempre.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_cut1": {
 		"name": "Un dolore improvviso",
-		"desc": "Ahi! Ti sei tagliato la mano su qualcosa di affilato!"
+		"desc": "Ahi! Ti sei tagliato la mano su qualcosa di affilato!",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_cut2": {
 		"name": "Un dolore improvviso",
-		"desc": "È come se l'oscurità avesse i denti. Ma è ridicolo."
+		"desc": "È come se l'oscurità avesse i denti. Ma è ridicolo.",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_cut3": {
 		"name": "Un dolore improvviso",
-		"desc": "Camminare in questa sala ha un prezzo. A volte va pagato col sangue."
+		"desc": "Camminare in questa sala ha un prezzo. A volte va pagato col sangue.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_distract1": {
 		"name": "Un attimo di distrazione",
-		"desc": "A cosa stavi pensando?"
+		"desc": "A cosa stavi pensando?",
+		"needtext": "I tuoi occhi devono essere liberi dalla contaminazione del vuoto."
 	},
 	"throne_distract2": {
 		"name": "Un attimo di distrazione",
-		"desc": "Continui a perdere il filo..."
+		"desc": "Continui a perdere il filo...",
+		"needtext": "Devi spingerti in profondità, ma non troppo."
 	},
 	"throne_distract3": {
 		"name": "Un attimo di distrazione",
-		"desc": "Non pensare. Non provarci. Ascolta e basta."
+		"desc": "Non pensare. Non provarci. Ascolta e basta.",
+		"needtext": "Certe verità si vedono solo alla luce di un cielo senza stelle."
 	},
 	"throne_boss": {
 		"name": "Qui, alla fine delle cose",
@@ -13390,7 +13652,9 @@
 	},
 	"emptythrone_clash": {
 		"name": "Il Monarca assente",
-		"desc": "Nessun re siede sul trono vuoto. Nessuna antica regina abita quella sala terribile. Uccidere una divinità è già abbastanza difficile; come uccidi ciò che non c'è nemmeno?"
+		"desc": "Nessun re siede sul trono vuoto. Nessuna antica regina abita quella sala terribile. Uccidere una divinità è già abbastanza difficile; come uccidi ciò che non c'è nemmeno?",
+		"start.name": "Scontro sbloccato: Il Monarca assente",
+		"start.desc": "Ora ti è chiaro che il potere di questo luogo serve già un padrone, e che quel padrone è troppo pericoloso per lasciarlo in vita. Se 'in vita' è il termine giusto..."
 	},
 	"emptythrone_monster": {
 		"name": "Il Trono vuoto",
@@ -13443,35 +13707,41 @@
 	"voidclean3": {
 		"name": "Espurga il vuoto",
 		"desc": "Scortica via l'assenza dall'anima.",
-		"flavor": "Sarebbe molto più facile arrendersi."
+		"flavor": "Sarebbe molto più facile arrendersi.",
+		"needtext": "Servono almeno 50 di contaminazione del vuoto."
 	},
 	"voidcleanemergency": {
 		"name": "Espelli il vuoto",
 		"desc": "È troppo. Riesci a malapena a stare in piedi, tanto il vuoto ti ha indebolito. Scaccialo, a qualunque costo.",
-		"extdesc": "Per un po' starai troppo male per viaggiare, mentre ti riprendi da questa procedura."
+		"extdesc": "Per un po' starai troppo male per viaggiare, mentre ti riprendi da questa procedura.",
+		"needtext": "Questa misura estrema è adatta solo quando la contaminazione del vuoto ha consumato del tutto la tua stamina."
 	},
 	"voidcleanemergency_dot": {
 		"name": "Malattia del vuoto"
 	},
 	"voidcleansecrets": {
 		"name": "Ricorda",
-		"desc": "Riprenditi la conoscenza che il vuoto ti ha tolto."
+		"desc": "Riprenditi la conoscenza che il vuoto ti ha tolto.",
+		"needtext": "Servono Intuizioni del vuoto."
 	},
 	"voidcleansecretsemergency": {
 		"name": "Ricorda!",
-		"desc": "Cedi al vuoto un intero tomo di segreti. Forse allora ti lascerà andare."
+		"desc": "Cedi al vuoto un intero tomo di segreti. Forse allora ti lascerà andare.",
+		"needtext": "Servono Intuizioni del vuoto."
 	},
 	"starbath": {
 		"name": "Bagno di luce stellare",
 		"desc": "Le stelle abitano il vuoto, ma non ne sono consumate. Puoi catturare un po' di quella resistenza, per un po'.",
-		"extdesc": "La luce delle stelle potrebbe anche rivelare nuovi segreti al trono vuoto, quando il vuoto è più pesante."
+		"extdesc": "La luce delle stelle potrebbe anche rivelare nuovi segreti al trono vuoto, quando il vuoto è più pesante.",
+		"needtext": "Non dovresti esporti troppo. L'energia astrale può essere pericolosa quanto il vuoto."
 	},
 	"starbath_dot": {
 		"name": "Luce stellare residua"
 	},
 	"voidaudience": {
 		"name": "Ottieni un'udienza",
-		"desc": "Ora sai che il potere qui ha una volontà, di un certo tipo. Ma servirà molto impegno per parlare con quella volontà, anche solo per poco."
+		"desc": "Ora sai che il potere qui ha una volontà, di un certo tipo. Ma servirà molto impegno per parlare con quella volontà, anche solo per poco.",
+		"needtext": "Luce stellare residua"
 	},
 	"eatvoid": {
 		"name": "Scatena il vuoto",
@@ -13512,16 +13782,19 @@
 	},
 	"voidstruggle": {
 		"name": "Respingi il vuoto",
-		"desc": "Non tollererai la cosa che abita, o non abita, il trono vuoto. La combatterai fino alla fine."
+		"desc": "Non tollererai la cosa che abita, o non abita, il trono vuoto. La combatterai fino alla fine.",
+		"warnMsg": "Resterai come sei."
 	},
 	"voidsurrender": {
 		"name": "Accogli il vuoto",
 		"desc": ". . .",
-		"extdesc": "Rinuncerai a gran parte del tuo potere attuale. Ma cosa potrebbe riempire il vuoto?"
+		"extdesc": "Rinuncerai a gran parte del tuo potere attuale. Ma cosa potrebbe riempire il vuoto?",
+		"warnMsg": "Non sarai mai più lo stesso."
 	},
 	"voidintegration": {
 		"name": "Integrazione del vuoto",
-		"desc": "Diventa più simile al nulla. Rendi il nulla più simile a te."
+		"desc": "Diventa più simile al nulla. Rendi il nulla più simile a te.",
+		"needtext": "Devi avere tanti livelli di Saturazione del vuoto quante volte hai preso questo potenziamento."
 	},
 	"claimthrone": {
 		"name": "Rivendica il Trono vuoto",
@@ -13531,7 +13804,8 @@
 	"emptythrone_festival": {
 		"name": "Festa del Trono spezzato",
 		"desc": "Il potere del trono vuoto è spezzato. Chi è sotto la tua guida tira un sospiro di sollievo, anche senza sapere perché. Forse potresti incoraggiarli a festeggiare.",
-		"flavor": "Forse potresti finanziare anche le decorazioni. Commissionare una statua di te stesso sarebbe esagerato? La risposta cambia se l'impresa l'hai fatta davvero tu?"
+		"flavor": "Forse potresti finanziare anche le decorazioni. Commissionare una statua di te stesso sarebbe esagerato? La risposta cambia se l'impresa l'hai fatta davvero tu?",
+		"needtext": "Il tuo dominio deve essere felice al massimo."
 	},
 	"emptythrone_treasures": {
 		"name": "Tributo alla Corona assente",
@@ -13539,7 +13813,8 @@
 	},
 	"voidlore2": {
 		"name": "Saturazione del vuoto",
-		"desc": "La grande arte dell'assenza."
+		"desc": "La grande arte dell'assenza.",
+		"needtext": "Devi aver preso Integrazione del vuoto più volte dei tuoi livelli di Saturazione del vuoto."
 	},
 	"evt_tainted_pity": {
 		"name": "La pietà di un arconte",
@@ -13700,7 +13975,8 @@
 	},
 	"finesorting": {
 		"name": "Smistamento raffinato",
-		"desc": "Permette di usare parti di precisione per migliorare la capacità di smistamento."
+		"desc": "Permette di usare parti di precisione per migliorare la capacità di smistamento.",
+		"needtext": "Crea almeno una parte di precisione per iniziare."
 	},
 	"clockworkexpansion": {
 		"name": "Ampliamento a orologeria",
@@ -13818,44 +14094,56 @@
 	},
 	"mk_puppet": {
 		"name": "Costruisci burattino d'attacco",
-		"desc": "Evoca un burattino temporaneo che ti aiuti in combattimento"
+		"desc": "Evoca un burattino temporaneo che ti aiuti in combattimento",
+		"modtext": "Sblocca la voce Burattino aggressore nel bestiario dopo il primo lancio."
 	},
 	"mk_puppet_perm": {
 		"name": "Anima burattino d'attacco",
-		"desc": "Crea un burattino d'attacco stabile."
+		"desc": "Crea un burattino d'attacco stabile.",
+		"modtext": "Sblocca la voce Burattino aggressore nel bestiario dopo il primo lancio."
 	},
 	"mk_charger": {
 		"name": "Costruisci mecha-carica",
-		"desc": "Evoca una macchina temporanea che ti aiuti in combattimento."
+		"desc": "Evoca una macchina temporanea che ti aiuti in combattimento.",
+		"modtext": "Sblocca la voce Mecha-carica nel bestiario dopo il primo lancio."
 	},
 	"mk_charger_perm": {
-		"name": "Assembla mecha-carica"
+		"name": "Assembla mecha-carica",
+		"modtext": "Sblocca la voce Mecha-carica nel bestiario dopo il primo lancio."
 	},
 	"mk_autoslayer": {
 		"name": "Costruisci autosterminatore",
-		"desc": "Evoca un automa temporaneo che ti aiuti in combattimento"
+		"desc": "Evoca un automa temporaneo che ti aiuti in combattimento",
+		"modtext": "Sblocca la voce Autosterminatore nel bestiario dopo il primo lancio."
 	},
 	"mk_autoslayer_perm": {
-		"name": "Plasma autosterminatore"
+		"name": "Plasma autosterminatore",
+		"modtext": "Sblocca la voce Autosterminatore nel bestiario dopo il primo lancio."
 	},
 	"mk_puppetdef": {
 		"name": "Anima baluardo",
-		"desc": "Un burattino robusto si mette barcollando tra te e il pericolo."
+		"desc": "Un burattino robusto si mette barcollando tra te e il pericolo.",
+		"modtext": "Sblocca la voce Burattino baluardo nel bestiario dopo il primo lancio."
 	},
 	"mk_mender": {
-		"name": "Assembla mecha-riparatore"
+		"name": "Assembla mecha-riparatore",
+		"modtext": "Sblocca la voce Mecha-riparatore nel bestiario dopo il primo lancio."
 	},
 	"mk_autocaster": {
-		"name": "Plasma autoincantatore"
+		"name": "Plasma autoincantatore",
+		"modtext": "Sblocca la voce Autoincantatore nel bestiario dopo il primo lancio."
 	},
 	"mk_clockcrow": {
-		"name": "Assembla corvo meccanico"
+		"name": "Assembla corvo meccanico",
+		"modtext": "Sblocca la voce Corvo meccanico nel bestiario dopo il primo lancio."
 	},
 	"mk_clockservant": {
-		"name": "Assembla servitore automa"
+		"name": "Assembla servitore automa",
+		"modtext": "Sblocca la voce Servitore automa nel bestiario dopo il primo lancio."
 	},
 	"mk_clockknight": {
-		"name": "Assembla cavaliere d'ottone"
+		"name": "Assembla cavaliere d'ottone",
+		"modtext": "Sblocca la voce Cavaliere d'ottone nel bestiario dopo il primo lancio."
 	},
 	"mon_mk_clockcrow": {
 		"name": "Assembla corvo meccanico"
@@ -14138,5 +14426,11 @@
 	"machina_hallscrapprint": {
 		"name": "Manuale di smontaggio",
 		"desc": "Un manuale sui metodi per smontare le macchine. Però non dice niente su come rimontarle."
+	},
+	"campfire": {
+		"needtext": "Devi vivere all'aperto."
+	},
+	"smite": {
+		"needtext": "L'arma equipaggiata deve essere contundente."
 	}
 }
