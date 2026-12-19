@@ -2596,5 +2596,1998 @@
 		"desc": "Studia come creare un'armatura che ti protegga da chi cerca di sopprimere la tua magia.",
 		"flavor": "Creando abiti in cui ogni filo è raffinato perché risuoni con la tua magia, puoi fare a meno delle formule cantate per diffondere il tuo potere e, cosa più importante, raggiungere l'apice dello stile da mago.",
 		"extdesc": "Sblocca l'armatura di stoffa da esperto."
+	},
+	"crafting": {
+		"name": "Artigianato",
+		"desc": "Un'abilità assolutamente vitale per un mago: creare oggetti arcani."
+	},
+	"lore": {
+		"name": "Sapienza magica",
+		"desc": "Per un mago niente è più importante della profondità del suo sapere.",
+		"verb": "leggendo testi di sapienza"
+	},
+	"spellcraft": {
+		"name": "Arte degli incantesimi",
+		"desc": "Saper costruire incantesimi più grandi da quelli minori è ciò che distingue un praticante da un maestro.",
+		"verb": "studiando incantesimi"
+	},
+	"concentrate": {
+		"name": "Concentrazione",
+		"desc": "Mantieni mente e nervi saldi sotto pressione.",
+		"verb": "concentrandosi"
+	},
+	"composure": {
+		"name": "Compostezza",
+		"desc": "Resta impassibile sotto sforzo."
+	},
+	"trickery": {
+		"name": "Inganno",
+		"flavor": "Un gioco di prestigio abbastanza avanzato è indistinguibile dalla magia.",
+		"verb": "tramando"
+	},
+	"conjuration": {
+		"name": "Evocazione",
+		"flavor": "Chi sa da dove vengono le cose? Appaiono e basta.",
+		"verb": "evocando"
+	},
+	"runelore": {
+		"name": "Sapienza runica",
+		"desc": "Studia le antiche rune dhruniche.",
+		"verb": "traducendo",
+		"extdesc": "Si dice che pietre runiche così antiche siano ancora nascoste a Eryl Eyot."
+	},
+	"animals": {
+		"name": "Cura degli animali",
+		"flavor": "Bada ai conigli. O ai cavalli.",
+		"verb": "badando agli animali"
+	},
+	"magicbeasts": {
+		"name": "Bestie magiche"
+	},
+	"charms": {
+		"name": "Amuleti"
+	},
+	"herbalism": {
+		"name": "Erboristeria",
+		"verb": "raccogliendo erbe"
+	},
+	"weaving": {
+		"name": "Tessitura"
+	},
+	"languages": {
+		"name": "Lingue",
+		"desc": "Libri e pergamene sono scritti in molte lingue oscure. Imparane il più possibile.",
+		"verb": "studiando lingue"
+	},
+	"history": {
+		"name": "Storia del mondo",
+		"desc": "Conoscere ciò che è stato rivela ciò che è ancora possibile.",
+		"verb": "studiando la storia"
+	},
+	"anatomy": {
+		"name": "Anatomia",
+		"desc": "Lo studio della forma fisica.",
+		"verb": "studiando anatomia"
+	},
+	"vivification": {
+		"name": "Vivificazione"
+	},
+	"summoning": {
+		"name": "Evocazione di creature"
+	},
+	"divination": {
+		"name": "Divinazione",
+		"desc": "L'arte di predire il futuro."
+	},
+	"lightlore": {
+		"name": "Lumenologia",
+		"desc": "Lo studio della luce pura.",
+		"flavor": "La luce fantastica.",
+		"verb": "studiando la luce"
+	},
+	"shadowlore": {
+		"name": "Umbramanzia",
+		"desc": "Lo studio dell'ombra più profonda.",
+		"flavor": "Ciao, vecchia amica.",
+		"verb": "studiando l'oscurità"
+	},
+	"spiritlore": {
+		"name": "Comunione con gli spiriti",
+		"desc": "Vedere l'invisibile.",
+		"verb": "comunicando con gli spiriti"
+	},
+	"firelore": {
+		"name": "Piromanzia",
+		"desc": "L'indagine del fuoco.",
+		"flavor": "Andrà tutto bene.",
+		"verb": "studiando il fuoco"
+	},
+	"earthlore": {
+		"name": "Geomanzia",
+		"desc": "Lo studio della terra.",
+		"verb": "studiando la terra"
+	},
+	"waterlore": {
+		"name": "Acquamanzia",
+		"desc": "Lo studio dell'acqua.",
+		"verb": "studiando l'acqua"
+	},
+	"airlore": {
+		"name": "Aeromanzia",
+		"desc": "Lo studio dell'aria.",
+		"verb": "studiando l'aria"
+	},
+	"naturelore": {
+		"name": "Studi della natura",
+		"verb": "osservando la natura"
+	},
+	"airlore2": {
+		"name": "Padronanza dell'aria",
+		"desc": "Padronanza dell'aria."
+	},
+	"hammerlore": {
+		"name": "Abilità col martello",
+		"desc": "L'incudine o il cranio, non fa differenza."
+	},
+	"lightlore2": {
+		"name": "Padronanza della luce",
+		"desc": "Padronanza della luce."
+	},
+	"potions": {
+		"name": "Pozioni"
+	},
+	"enchanting": {
+		"name": "Incantamento",
+		"desc": "Infondi proprietà magiche in gemme e oggetti comuni."
+	},
+	"alchemy": {
+		"name": "Alchimia"
+	},
+	"astronomy": {
+		"name": "Astronomia",
+		"desc": "Impara dalle stelle e dai cieli."
+	},
+	"mysticism": {
+		"name": "Misticismo",
+		"desc": "La capacità di percepire il flusso e riflusso delle energie arcane."
+	},
+	"planeslore": {
+		"name": "Sapienza dei piani",
+		"desc": "Più lontano delle stelle e più vicino della punta delle tue dita.",
+		"flavor": "Non esiste una distanza di sicurezza."
+	},
+	"astrallore": {
+		"name": "Comunione astrale",
+		"desc": "Tutti possono vedere le stelle. Pochi sanno leggerle."
+	},
+	"voidlore": {
+		"name": "Contemplazione dell'abisso",
+		"desc": "L'assenza di ogni cosa.",
+		"flavor": "Cosa potrebbe andare storto?"
+	},
+	"chronomancy": {
+		"name": "Cronomanzia",
+		"desc": "Dev'esserci un modo...",
+		"flavor": "Troppo da fare, così poco tempo."
+	},
+	"scrying": {
+		"name": "Chiaroveggenza"
+	},
+	"heallore": {
+		"name": "Ringiovanimento",
+		"desc": "Una rivelazione della magia della vita."
+	},
+	"chaoslore": {
+		"name": "Imposizione",
+		"desc": "Manipola i principi profondi della realtà con vari gradi di sottigliezza.",
+		"flavor": "I maghi fanno giochi di prestigio. Io strangolo i cieli."
+	},
+	"evt_intro": {
+		"name": "Prologo",
+		"desc": "Un trovatello sfaccendato senza alcuna prospettiva..."
+	},
+	"evt_waif_failsafe": {
+		"name": "Ricordi",
+		"desc": "Provi un breve lampo di nostalgia per i giorni nella stalla. Era tutto molto più semplice... e puzzava di stalla, a pensarci bene. La vita adesso è migliore."
+	},
+	"evt_scroll": {
+		"name": "Una pergamena logora",
+		"desc": "Compri una strana pergamena da un venditore ambulante. Se solo riuscissi a decifrare quei simboli misteriosi."
+	},
+	"evt_helper": {
+		"name": "Promozione",
+		"desc": "In cambio dei tuoi nuovi servigi, il maestro ti concede un piccolo assegno per gli studi. Il ruolo richiede, naturalmente, qualche spesa iniziale..."
+	},
+	"evt_early_combat": {
+		"name": "I limiti di un popolano",
+		"desc": "Ti sei spinto più lontano dalla civiltà di quanto oserebbe la maggior parte della gente comune. Ti servirà la magia per sopravvivere in luoghi ancora più pericolosi."
+	},
+	"evt_rangers": {
+		"name": "Ficcanaso insolenti",
+		"desc": "Venuti a sapere delle tue malefatte, i ranger di Ettinmarch tramano la tua rovina. Un assalto ai loro accampamenti dovrebbe schiacciare la loro presunzione."
+	},
+	"evt_cabal": {
+		"name": "Cospiratori infami",
+		"desc": "Saputo delle tue virtù, una cricca di sacerdoti ossuriti trama la tua distruzione. Recati ai Tumuli fetidi e sventa i loro piani."
+	},
+	"tier0": {
+		"name": "Livello 0 - Magia solitaria",
+		"desc": "Qualcuno dice che lo studio della magia comincia davvero solo quando finisce l'apprendistato. La gente dice tante cose."
+	},
+	"tier1": {
+		"name": "Livello 1 - Magia professionale",
+		"desc": "Ogni provincia ha la sua manciata di apprendisti fuggiti e di Adepti falliti. Non è raro che ladri e ranger conoscano un incantesimo o due. Non sono niente in confronto al talento di un vero professionista."
+	},
+	"tier2": {
+		"name": "Livello 2 - Arcano in ascesa",
+		"desc": "La massa dei dilettanti dell'arcano non arriva mai a tanto."
+	},
+	"tier3": {
+		"name": "Livello 3 - Maestria magica",
+		"desc": "Sei un maestro nel tuo campo della magia."
+	},
+	"tier4": {
+		"name": "Livello 4 - Stregoneria suprema",
+		"desc": "Nemmeno i maestri potrebbero sfidarti."
+	},
+	"tier5": {
+		"name": "Livello 5 - Magia dhrunica",
+		"desc": "Magia di un'epoca dimenticata."
+	},
+	"tier6": {
+		"name": "Livello 6 - Magia senza tempo",
+		"desc": "Le ere del mondo vanno e vengono; solo questa resiste."
+	},
+	"tier7": {
+		"name": "Pilastro dhrunico",
+		"desc": "Una fondamenta del mondo."
+	},
+	"secretfire": {
+		"name": "Servitore del fuoco segreto"
+	},
+	"decent": {
+		"name": "Rispettabile",
+		"desc": "Stai diventando un incantatore per bene."
+	},
+	"respectable": {
+		"name": "Stimato",
+		"desc": "Sei diventato un personaggio stimato nel mondo della magia."
+	},
+	"good": {
+		"name": "Virtuoso",
+		"desc": "Le tue azioni hanno dimostrato che sei un mago virtuoso."
+	},
+	"immoral": {
+		"name": "Immorale",
+		"desc": "Hai mosso i primi passi sulla via del male. Ottima cosa."
+	},
+	"wicked": {
+		"name": "Malvagio",
+		"desc": "Le tue malefatte ti hanno messo con decisione sulla via del male. Ancora qualche passo e non si torna più indietro."
+	},
+	"evil": {
+		"name": "Vile",
+		"desc": "Libero da patetiche idee di giusto e di morale, le arti oscure ti si aprono davanti."
+	},
+	"good3_trickster": {
+		"name": "Un ladro redento",
+		"desc": "Un ex mascalzone sa meglio di chiunque come pensa un mascalzone."
+	},
+	"evt_movingout": {
+		"name": "Trasloco",
+		"desc": "Ora che hai un posto tutto tuo, hai finalmente lo spazio giusto per tutti gli esperimenti e gli attrezzi che le tue ricerche richiedono."
+	},
+	"enchantedgrant": {
+		"name": "Crollo dello studio",
+		"desc": "Un rombo preoccupante dal tuo studio incantato è seguito subito da un collasso dimensionale localizzato. Ora sembra che tu abbia un solo studio. Almeno sembra meglio di prima."
+	},
+	"evt_remove_dwarves": {
+		"name": "Dimissioni naniche",
+		"desc": "Indignati dalle tue malefatte, i nani se ne vanno dalla tua bottega giurando di non tornare mai più."
+	},
+	"evt_return_dwarves": {
+		"name": "Ritorno dei nani",
+		"desc": "Dopo tante faticose prove del tuo pentimento, i nani accettano finalmente di tornare al lavoro"
+	},
+	"evt_remove_skeletons": {
+		"name": "Disgregazione scheletrica",
+		"desc": "Allontanandoti dal male, usare gli intagliatori di rune morti come manodopera non ti sembra più accettabile."
+	},
+	"evt_return_skeletons": {
+		"name": "Servitù scheletrica",
+		"desc": "Senza più scrupoli, gli intagliatori di rune scheletrici riprendono il loro posto nelle tue botteghe."
+	},
+	"alcove": {
+		"name": "Nicchia",
+		"desc": "Un angolino sotto le scale della casa del tuo maestro.",
+		"flavor": "Addio fienile."
+	},
+	"atticbedroom": {
+		"name": "Camera in soffitta",
+		"desc": "Vedendo i tuoi progressi, il maestro ti offre a malincuore un po' di spazio in soffitta.",
+		"flavor": "Non montarti la testa."
+	},
+	"innroom": {
+		"name": "Stanza alla locanda",
+		"desc": "Una stanza in affitto in una locanda del posto",
+		"log.name": "Stanza in affitto",
+		"log.desc": "Ora vivi in una locanda del posto, e perdi preziose monete per pagare l'affitto."
+	},
+	"hut": {
+		"name": "Capanna",
+		"desc": "Una piccola capanna ai margini di un villaggio."
+	},
+	"camp": {
+		"name": "Accampamento",
+		"desc": "Un accampamento nelle terre selvagge e i suoi dintorni."
+	},
+	"wagon": {
+		"name": "Carro da stagnino",
+		"desc": "Un carro su ruote per una vita da nomade. Ora con asino."
+	},
+	"cottage": {
+		"name": "Villino",
+		"desc": "Accogliente e pittoresco."
+	},
+	"house": {
+		"name": "Casa",
+		"desc": "Una casa modesta in una piccola città."
+	},
+	"shop": {
+		"name": "Bottega",
+		"desc": "Una piccola bottega in una città animata."
+	},
+	"inn": {
+		"name": "Locanda",
+		"desc": "Una locanda tranquilla per ospitare viandanti."
+	},
+	"lodge": {
+		"name": "Rifugio",
+		"desc": "Un rifugio rustico nei boschi."
+	},
+	"gabledhouse": {
+		"name": "Villa a timpani",
+		"desc": "Una casa spaziosa con molte finestre a timpano."
+	},
+	"halftimber": {
+		"name": "Casa a graticcio",
+		"desc": "Una grande casa dallo stile rustico."
+	},
+	"cave": {
+		"name": "Grotta",
+		"desc": "Un'abitazione primitiva, adatta a certi campi di studio. Ad altri meno."
+	},
+	"pavilion": {
+		"name": "Padiglione",
+		"desc": "Un'elegante struttura aperta in un ampio campo."
+	},
+	"hauntedmanse": {
+		"name": "Dimora infestata",
+		"desc": "Le leggende su questa villa parlano di fantasmi e orrori."
+	},
+	"ancientruins": {
+		"name": "Rovine antiche",
+		"desc": "Una fortezza sconnessa di pietre crollate. In ogni angolo si trovano antichi motivi."
+	},
+	"lighthouse": {
+		"name": "Faro",
+		"desc": "Una torre illuminata sulla riva dell'oceano."
+	},
+	"cataract": {
+		"name": "Cateratta",
+		"desc": "Una profonda cavità nascosta dietro una grande cascata.",
+		"flavor": "Ancora più spazio, ancora più cascata. Che freschezza!"
+	},
+	"citadel": {
+		"name": "Cittadella",
+		"desc": "Una roccaforte che ti difende dalle meschine forze del mondo."
+	},
+	"temple": {
+		"name": "Tempio",
+		"desc": "Santuario di meditazione e solitudine."
+	},
+	"palace": {
+		"name": "Palazzo",
+		"desc": "Una tenuta lussuosa e immensa per portare avanti gli studi e ospitare i tuoi pari con il massimo comfort.",
+		"flavor": "Chi ha detto che più soldi portano più problemi?"
+	},
+	"castle": {
+		"name": "Castello",
+		"desc": "Una fortezza vasta e pratica, per l'utilizzatore di magia con dei nemici. O dei bersagli."
+	},
+	"cove": {
+		"name": "Insenatura",
+		"desc": "Un'insenatura nascosta."
+	},
+	"cavern": {
+		"name": "Caverna",
+		"desc": "Un'ampia caverna spalancata, nelle profondità della terra."
+	},
+	"grove": {
+		"name": "Boschetto incantato",
+		"desc": "Un boschetto incantato."
+	},
+	"facemuseum": {
+		"name": "Museo dei volti",
+		"desc": "Un archivio di innumerevoli travestimenti per far avanzare le tue ricerche."
+	},
+	"home_collective": {
+		"name": "Comunità",
+		"desc": "Un raduno di amanti della natura nelle terre selvagge."
+	},
+	"home_caravan": {
+		"name": "Carovana",
+		"desc": "Un'intera carovana di carri uniti per sicurezza e comodità."
+	},
+	"home_emporium": {
+		"name": "Emporio",
+		"desc": "Un monumento al commercio in una metropoli animata.",
+		"flavor": "Se non lo vendi, non esiste."
+	},
+	"home_waterfall": {
+		"name": "Cascata",
+		"desc": "Rilassati sotto una cascata.",
+		"flavor": "C'è sempre spazio dietro una cascata. Ora le tue cose vivono lì."
+	},
+	"ruinedpalace": {
+		"name": "Palazzo ammuffito",
+		"desc": "Una tenuta un tempo lussuosa e immensa, con gran parte delle comodità in rovina. Comunque molto più comoda della maggior parte delle case."
+	},
+	"ruinedcastle": {
+		"name": "Castello cadente",
+		"desc": "Una fortezza un tempo vasta e pratica, abbattuta dall'usura del tempo. C'è ancora posto per i mercenari."
+	},
+	"smchest": {
+		"name": "Piccolo forziere",
+		"desc": "Un piccolo forziere di legno."
+	},
+	"ironchest": {
+		"name": "Forziere di ferro",
+		"desc": "Forziere del tesoro."
+	},
+	"ornatechest": {
+		"name": "Forziere decorato",
+		"desc": "Forziere del tesoro."
+	},
+	"cot": {
+		"name": "Branda",
+		"desc": "Appena meglio che dormire per terra."
+	},
+	"woodbed": {
+		"name": "Letto di legno",
+		"desc": "Un piccolo letto di legno."
+	},
+	"fourposter": {
+		"name": "Letto a baldacchino",
+		"desc": "Letto a quattro colonne."
+	},
+	"luxbedroom": {
+		"name": "Camera di lusso",
+		"desc": "Biancheria lussuosa, temperatura perfetta, correnti di mana da assorbire mentre dormi.",
+		"flavor": "E le più fini lenzuola di seta, naturalmente."
+	},
+	"loungeroom": {
+		"name": "Salotto",
+		"desc": "Gestito dai professionisti più esperti nel campo dello svago, qui si possono passare giorni senza accorgersene.",
+		"flavor": "Un po' più a sinistra, per favore",
+		"extdesc": "Aumenta di molto i benefici del riposo, al costo di un po' d'oro"
+	},
+	"otherworldlysuite": {
+		"name": "Suite ultraterrena",
+		"desc": "Situata nel piano dello svago, garantisce un relax senza pari.",
+		"flavor": "Camera e bagno, nell'aldilà"
+	},
+	"fiveposter": {
+		"name": "Letto a cinque colonne",
+		"desc": "A forma di pentagramma, ti dà intuizioni ultraterrene mentre dormi."
+	},
+	"cache": {
+		"name": "Nascondiglio sepolto",
+		"desc": "Un tesoro sepolto nel terreno, protetto da un incantesimo."
+	},
+	"vault": {
+		"name": "Caveau",
+		"desc": "Un posto sicuro per il tesoro."
+	},
+	"treasureroom": {
+		"name": "Stanza del tesoro",
+		"desc": "Una grande stanza per i tesori accumulati."
+	},
+	"smcage": {
+		"name": "Gabbia arrugginita",
+		"desc": "Una gabbia angusta per piccole cavie.",
+		"flavor": "Non sembra molto confortevole."
+	},
+	"vivarium": {
+		"name": "Vivario",
+		"desc": "Una teca di vetro per piccoli rettili, serpenti e rane."
+	},
+	"writingdesk": {
+		"name": "Scrivania",
+		"desc": "Una scrivania per lavorare e scrivere."
+	},
+	"crafttable": {
+		"name": "Banco da lavoro",
+		"desc": "Un ampio tavolo per i lavori di artigianato."
+	},
+	"enchanttable": {
+		"name": "Tavolo da incantamento",
+		"desc": "Un tavolo runico per gli incantamenti."
+	},
+	"creepingvine": {
+		"name": "Rampicante",
+		"desc": "Una pianta che cresce in fretta."
+	},
+	"pedestal": {
+		"name": "Leggio",
+		"desc": "Un leggio per leggere tomi magici. Migliora le abitudini di studio."
+	},
+	"furn_gemcraft": {
+		"name": "Camere di infusione",
+		"desc": "Attiva le camere di infusione: infondere gemme diventa un'azione continua."
+	},
+	"furn_scrollcraft": {
+		"name": "Scriptorium incantato",
+		"desc": "Attiva lo scriptorium incantato: scrivere pergamene diventa un'azione continua."
+	},
+	"furn_codexcraft": {
+		"name": "Legatoria",
+		"desc": "Attiva la legatoria: rilegare codici diventa un'azione continua."
+	},
+	"spinwheel": {
+		"name": "Filatoio",
+		"desc": "Facilita i lavori di tessitura."
+	},
+	"scrollrack": {
+		"name": "Portapergamene",
+		"desc": "Scaffali a graticcio per riporre le pergamene."
+	},
+	"bookshelf": {
+		"name": "Mensola",
+		"desc": "Una mensola per i tuoi libri."
+	},
+	"bookcase": {
+		"name": "Libreria",
+		"desc": "Una libreria grezza ma robusta."
+	},
+	"scriptorium": {
+		"name": "Scriptorium",
+		"desc": "Una nicchia dedicata alle pergamene."
+	},
+	"latticewindow": {
+		"name": "Finestra a graticcio",
+		"desc": "Un'elegante apertura a graticcio che fa entrare aria e luce."
+	},
+	"cloudchamber": {
+		"name": "Camera a nebbia",
+		"desc": "Una camera di vapori vorticanti per lo studio."
+	},
+	"brasscandelabra": {
+		"name": "Candelabro d'ottone",
+		"desc": "Portacandele."
+	},
+	"bonfire": {
+		"name": "Falò",
+		"desc": "Una pira ardente per praticare la piromanzia.",
+		"flavor": "Attento a dove lo metti."
+	},
+	"clepsydra": {
+		"name": "Clessidra ad acqua",
+		"desc": "Una misura rudimentale del tempo.",
+		"flavor": "Ciò che è andato è andato."
+	},
+	"fireplace": {
+		"name": "Camino",
+		"desc": "Un posto accogliente per cucinare e preparare pozioni."
+	},
+	"grotesque": {
+		"name": "Grottesca",
+		"desc": "Una statua di pietra cupa e deforme."
+	},
+	"gargoyle": {
+		"name": "Gargoyle",
+		"desc": "Una fontana sgorga dalla bocca del demone di pietra."
+	},
+	"fountain": {
+		"name": "Fontana",
+		"desc": "Fontana d'acqua."
+	},
+	"smstables": {
+		"name": "Stalle"
+	},
+	"elemsiphon": {
+		"name": "Sifone elementale",
+		"desc": "Un apparato di cristallo che trasforma in mana le energie elementali."
+	},
+	"elemflux": {
+		"name": "Flusso elementale",
+		"desc": "Le gemme assorbono mana puro e lo disperdono in forme elementali."
+	},
+	"cairn": {
+		"name": "Tumulo di pietre",
+		"desc": "Un mucchio di pietre mistico."
+	},
+	"reliquary": {
+		"name": "Reliquiario",
+		"desc": "Una stanza sicura per antiche fonti di magia."
+	},
+	"spiritroom": {
+		"name": "Psicomanteo",
+		"desc": "Una stanza in penombra con uno specchio che riflette solo oscurità."
+	},
+	"wellofsouls": {
+		"name": "Pozzo delle anime",
+		"desc": "Qui passano le anime, e spesso si lasciano dietro essenza cristallizzata."
+	},
+	"darkshrine": {
+		"name": "Santuario oscuro",
+		"desc": "Un santuario al MALE.",
+		"flavor": "Zhakul Ihnaac."
+	},
+	"armory": {
+		"name": "Armeria",
+		"desc": "Un deposito di armi."
+	},
+	"leggery": {
+		"name": "Calzoleria",
+		"desc": "Un angolino per curare scarpe e stivali."
+	},
+	"weaponrack": {
+		"name": "Rastrelliera",
+		"desc": "Tiene l'equipaggiamento che non usi."
+	},
+	"archive": {
+		"name": "Archivio arcano",
+		"desc": "Un buon archivio fa le ricerche al posto tuo."
+	},
+	"shrine": {
+		"name": "Santuario",
+		"desc": "Un santuario alle forze divine."
+	},
+	"bloodfountain": {
+		"name": "Fontana di sangue",
+		"desc": "Fontana di sangue."
+	},
+	"portaalchemica": {
+		"name": "Porta alchemica",
+		"desc": "Un monumento inciso con rune alchemiche."
+	},
+	"studyroom": {
+		"name": "Studio personale",
+		"desc": "Un posto per leggere e fare ricerca."
+	},
+	"orrery": {
+		"name": "Planetario",
+		"desc": "Un vasto modello meccanico dell'esistenza."
+	},
+	"garden": {
+		"name": "Giardino",
+		"desc": "Un piccolo giardino accanto a casa."
+	},
+	"gemimbue_mana_furn": {
+		"name": "Alambicco arcano",
+		"desc": "Un complesso processo alchemico fa gocciolare energia arcana sulle gemme."
+	},
+	"gemimbue_blood_furn": {
+		"name": "Alambicco vitale",
+		"desc": "Cattura la tua essenza vitale e la condensa in una gemma."
+	},
+	"gemimbue_nature_furn": {
+		"name": "Alambicco verdeggiante",
+		"desc": "Riproduce il processo naturale della crescita, imprimendone le energie in una gemma."
+	},
+	"starweb": {
+		"name": "Rete stellare",
+		"desc": "Ogni giorno cadono dal cielo granelli di stelle. Basta raccoglierli."
+	},
+	"starwell": {
+		"name": "Pozzo stellare",
+		"desc": "Pozze di luce si addensano dolcemente nella vasca."
+	},
+	"runechest": {
+		"name": "Forziere delle rune",
+		"desc": "Una cassa intagliata nell'idrasil per custodire le rune più potenti.",
+		"flavor": "Ora anche con scomparti laterali per le rune elementali!"
+	},
+	"latticefence": {
+		"name": "Recinto a graticcio",
+		"desc": "Un recinto a graticcio per far crescere i rampicanti."
+	},
+	"pond": {
+		"name": "Stagno",
+		"desc": "Stagno.",
+		"flavor": "Perfetto per il bagno annuale, se sei schizzinoso."
+	},
+	"sandgarden": {
+		"name": "Giardino di sabbia",
+		"desc": "Rocce e sabbia formano motivi dal disegno intricato."
+	},
+	"banquethall": {
+		"name": "Sala dei banchetti",
+		"desc": "Una grande sala per intrattenere ospiti e postulanti."
+	},
+	"bottomlesspit": {
+		"name": "Pozzo senza fondo",
+		"desc": "Un buco infinito nel terreno."
+	},
+	"potroom": {
+		"name": "Stanza delle pozioni",
+		"desc": "Una stanza per preparare e distillare pozioni."
+	},
+	"workshop": {
+		"name": "Laboratorio",
+		"desc": "Uno spazio adatto a creare e incantare oggetti."
+	},
+	"library": {
+		"name": "Biblioteca",
+		"desc": "La parte più importante della roccaforte di un vero mago."
+	},
+	"lexyrinth": {
+		"name": "Lessirinto",
+		"desc": "Tutte le biblioteche nascondono porte segrete verso le sue sale. Aprirle è la parte difficile.",
+		"flavor": "I suoi scaffali si estendono oltre lo sguardo."
+	},
+	"ziggurat": {
+		"name": "Ziggurat",
+		"desc": "Un grande tumulo di terra dedicato alle pratiche occulte."
+	},
+	"bindcircle": {
+		"name": "Cerchio di vincolo",
+		"desc": "Un cerchio magico per vincolare le entità evocate."
+	},
+	"bonsaitree": {
+		"name": "Bonsai",
+		"desc": "Un alberello curato nei minimi dettagli."
+	},
+	"medicalfacility": {
+		"name": "Infermeria",
+		"desc": "Uno spazio per curare malati e feriti."
+	},
+	"cleansingfire": {
+		"name": "Fuoco purificatore",
+		"desc": "Una fiamma sempre accesa, senza fumo né cenere."
+	},
+	"glassdome": {
+		"name": "Cupola di vetro colorato",
+		"desc": "Motivi di luce intricati e una brezza leggera attraversano i suoi disegni elaborati."
+	},
+	"runepress": {
+		"name": "Torchio runico",
+		"desc": "Una tecnologia troppo nuova perché una gilda ne abbia il monopolio! Perfetta per quelle rune fastidiose."
+	},
+	"runeworkshop": {
+		"name": "Laboratorio runico a ciclo chiuso",
+		"desc": "Progettato per riusare energie arcane che altrimenti andrebbero disperse, rende più efficiente la creazione di rune."
+	},
+	"scrollloom": {
+		"name": "Telaio da pergamene",
+		"desc": "Ti è venuta l'ispirazione e hai ideato un telaio più elaborato, incantato per tessere inchiostro e carta invece del filo."
+	},
+	"codexloom": {
+		"name": "Telaio da codici",
+		"desc": "Più grande del telaio da pergamene, ma più semplice: deve solo cucire insieme le pergamene."
+	},
+	"tomeloom": {
+		"name": "Telaio da tomi",
+		"desc": "Il più intricato finora. Le navette sbattono mentre rilega i codici in tomi."
+	},
+	"goldportal": {
+		"name": "Portale dell'oro",
+		"desc": "Gli interessi sull'oro, mandati in tempi dimenticati"
+	},
+	"display_room": {
+		"name": "Sala espositiva",
+		"desc": "Una grande stanza per soprammobili e cianfrusaglie."
+	},
+	"vat": {
+		"name": "Vasca",
+		"desc": "Fa crescere corpi da materie prime."
+	},
+	"apprentice": {
+		"name": "Apprendista",
+		"desc": "Apprendista di un mago importante.",
+		"actname": "Apprendistato",
+		"actdesc": "Diventa apprendista.",
+		"log.name": "Apprendista",
+		"log.desc": "Pagata una piccola somma, sei diventato apprendista di un mago del posto."
+	},
+	"job_smith": {
+		"name": "Fabbro",
+		"flavor": "È normale sentire ancora il martello che rimbomba nel braccio quando mi sveglio il giorno dopo?",
+		"actdesc": "Forgia equipaggiamento che il tuo maestro incanterà."
+	},
+	"falconer": {
+		"name": "Falconiere",
+		"flavor": "Il lato positivo è che le bende quasi compensano i buchi nel guanto.",
+		"actdesc": "Bada ai gufi e ai falchi del tuo maestro."
+	},
+	"herbalist": {
+		"name": "Erborista",
+		"flavor": "Pollice verde? Ho quasi sempre le mani tutte verdi...",
+		"actdesc": "Raccogli erbe per le pozioni e l'alchimia del tuo maestro."
+	},
+	"scribe": {
+		"name": "Scrivano",
+		"flavor": "Quando ho un po' di soldi compro libri, e se ne avanzano compro cibo e vestiti.",
+		"actdesc": "Diventa lo scrivano personale del tuo maestro."
+	},
+	"adept": {
+		"name": "Adepto",
+		"desc": "Con il maestro alle spalle, parti da solo per il mondo. Faresti meglio a trovare un nuovo posto dove stare.",
+		"actname": "Concludi l'apprendistato",
+		"actdesc": "Riscatta la libertà dal tuo apprendistato. Diventerai un praticante indipendente della magia."
+	},
+	"darkadept": {
+		"name": "Adepto oscuro",
+		"desc": "Il tuo maestro giace morto. Ora comincia il tuo viaggio verso il vero potere. Meglio andarsene prima che la gente cominci a fare domande...",
+		"flavor": "Risparmia un sacco di soldi con il potere del male.",
+		"actname": "Uccidi il maestro",
+		"actdesc": "Uccidi il tuo maestro nel sonno.",
+		"log.name": "Maestro ucciso",
+		"log.desc": "Il tuo maestro era uno sciocco. Un rapido omicidio nel buio ha messo fine alle sue richieste meschine e ti lascia libero di perseguire i tuoi disegni più grandi."
+	},
+	"redadept": {
+		"name": "Adepto rosso",
+		"desc": "Parti per un viaggio che migliori le tue capacità in combattimento.",
+		"flavor": "Il pericolo è solo una scusa per i deboli."
+	},
+	"blueadept": {
+		"name": "Adepto blu",
+		"desc": "Dedicati a mettere ordine nel mondo."
+	},
+	"savant": {
+		"name": "Sapiente mistico",
+		"desc": "Non ti servono questi tomi aridi e vecchi libri ammuffiti.",
+		"actname": "Rinuncia agli studi"
+	},
+	"trickster": {
+		"name": "Imbroglione arcano",
+		"desc": "Usa la magia per l'inganno e la beffa.",
+		"actname": "Via dell'inganno"
+	},
+	"madcap": {
+		"name": "Matto mistico",
+		"desc": "Un debole per il caos."
+	},
+	"jester": {
+		"name": "Giullare",
+		"desc": "Eleva gli scherzi a nuove vette di arte e magia.",
+		"actname": "Burla infinita"
+	},
+	"battlemage": {
+		"name": "Mago da battaglia",
+		"actdesc": "Segui la via della battaglia."
+	},
+	"summoner": {
+		"name": "Evocatore",
+		"desc": "Da solo o in compagnia, un evocatore non è mai senza un esercito.",
+		"flavor": "Piacere; spero tu conosca già il mio..."
+	},
+	"alchemist": {
+		"name": "Alchimista",
+		"desc": "Un alchimista usa la conoscenza magica per creare meraviglie."
+	},
+	"enchanter": {
+		"name": "Incantatore",
+		"desc": "Un maestro di amuleti e incantamenti."
+	},
+	"windmage": {
+		"name": "Mago del vento",
+		"desc": "Camminare sul vento.",
+		"flavor": "Sta arrivando una tempesta.",
+		"actdesc": "Un mago specializzato nella manipolazione dell'aria e nell'intuizione."
+	},
+	"stormcaller": {
+		"name": "Evocatempeste",
+		"desc": "Imbriglia la violenza delle forze naturali.",
+		"flavor": "Io sono la tempesta."
+	},
+	"elementalist": {
+		"name": "Elementalista",
+		"desc": "Maestro delle forze elementali."
+	},
+	"sorcerer": {
+		"name": "Stregone",
+		"desc": "Chi brandisce il puro potere magico."
+	},
+	"highelemental": {
+		"name": "Alto elementalista",
+		"desc": "Signore degli elementi."
+	},
+	"oracle": {
+		"name": "Oracolo",
+		"desc": "Fortuna e sfortuna sono solo espressioni di causa ed effetto."
+	},
+	"seer": {
+		"name": "Veggente",
+		"desc": "Leggi l'ambiente, leggi la persona, divina il suo futuro."
+	},
+	"doomsayer": {
+		"name": "Profeta di sventura",
+		"desc": "Araldo della rovina.",
+		"flavor": "Tu lo chiami impero, ma nel crepuscolo vedo solo mucchi di pietre crollate."
+	},
+	"destined": {
+		"name": "Predestinato",
+		"desc": "Un artefice di miracoli"
+	},
+	"heresiarch": {
+		"name": "Eresiarca",
+		"desc": "Arriva una resa dei conti.",
+		"flavor": "Attende nel tempo."
+	},
+	"astralseer": {
+		"name": "Veggente astrale",
+		"desc": "Le stelle sono un libro aperto, per chi sa leggerle.",
+		"flavor": "Nella luce lontana degli astri, il mondo mortale sembra così... meschino."
+	},
+	"c_avatar": {
+		"name": "Avatar",
+		"desc": "Un'incarnazione delle forze elementali pure.",
+		"flavor": "\"Sono il diluvio e la tempesta, il vento che sussurra e l'inferno.\""
+	},
+	"conjurer": {
+		"name": "Illusionista",
+		"desc": "Un maestro nello spostare velocemente le cose da un posto all'altro.",
+		"flavor": "Non possono davvero 'apparire e basta'..."
+	},
+	"evt_hall": {
+		"name": "Sala del mago",
+		"desc": "Attraverso le ere, i maghi si riuniscono in sale nascoste per scambiarsi sapere e accrescere i propri poteri."
+	},
+	"gloss_hall": {
+		"name": "Sala del mago"
+	},
+	"gloss_hall_upgrades": {
+		"name": "Potenziamenti potenti della sala"
+	},
+	"gloss_prestige": {
+		"name": "Prestigio"
+	},
+	"gloss_dimensionalexploration": {
+		"name": "Esplorazione dimensionale"
+	},
+	"greatwing": {
+		"name": "Grande ala",
+		"desc": "Una nuova ala della Grande Sala dove i maghi possono alloggiare comodamente."
+	},
+	"starchamber": {
+		"name": "Camera stellare",
+		"desc": "Un'ampia camera per osservare i cieli."
+	},
+	"expandhall": {
+		"name": "Sale ampliate"
+	},
+	"spellspire": {
+		"name": "Guglia magica",
+		"desc": "Un condotto per l'energia magica."
+	},
+	"dreamchamber": {
+		"name": "Camera dei sogni",
+		"desc": "Un antico manufatto di prima che l'arte dell'oniromanzia andasse perduta. Permette di controllare i sogni... e viceversa.",
+		"flavor": "In un certo tempo e luogo, anche i sogni erano reali."
+	},
+	"puppet_enhancedlabs": {
+		"name": "Laboratori potenziati",
+		"desc": "Assistenti meccanici e sistemi di consegna automatici."
+	},
+	"hall_time_1": {
+		"name": "Biforcazione del tempo",
+		"desc": "Costringe le linee temporali di tutti i membri della sala a divergere, senza procedure complicate.",
+		"extdesc": "Dà un tempo diviso gratuito a tutti i maghi che non ne hanno ancora uno, a prescindere dai normali requisiti."
+	},
+	"hall_time_2": {
+		"name": "Coltello del tempo",
+		"desc": "Ritaglia un po' più di tempo nella giornata."
+	},
+	"hall_time_3": {
+		"name": "Spiedo del tempo",
+		"desc": "Forando questa linea temporale senescente, fai trapelare potenziale nella prossima."
+	},
+	"magicstables": {
+		"name": "Stalle magiche",
+		"desc": "Stalle dedicate alle cavalcature della sala. Utili per riconoscere chi ha talento per la magia."
+	},
+	"arcanacollectors": {
+		"name": "Collettori di arcana",
+		"desc": "Strutture specializzate dove i maghi novizi si esercitano ad assorbire arcana."
+	},
+	"classrooms": {
+		"name": "Aule",
+		"desc": "Aule dedicate per studiare e trasmettere la conoscenza in modo efficiente."
+	},
+	"hall_tomeinsight": {
+		"name": "Tomo dell'intuizione",
+		"desc": "Un raro trattato sulla natura dell'apprendimento."
+	},
+	"hall_books_basic": {
+		"name": "Manuali di elementalismo",
+		"desc": "Una serie di manuali per facilitare lo studio degli elementi."
+	},
+	"hall_dimensionalnexus": {
+		"name": "Nesso dimensionale",
+		"desc": "Una versione più avanzata del nesso dhrunico, che permette di esplorare più a fondo i piani."
+	},
+	"hall_dimensionalexploration": {
+		"name": "Esplorazione dimensionale",
+		"desc": "Attraversare di persona le immense distanze tra i piani è un'impresa rischiosa e costosa. Usa invece una sonda per studiarli."
+	},
+	"hall_probing_mastery1": {
+		"name": "Primi risultati dell'esplorazione dimensionale",
+		"desc": "Piani ben noti: Fuoco, Oscurità, Vuoto. La maggior parte dei maghi considererebbe queste informazioni elementari, ma rilevamenti completi restano preziosi."
+	},
+	"hall_probing_mastery2": {
+		"name": "Altri risultati dell'esplorazione dimensionale",
+		"desc": "Piani poco noti: Ciò-che-esiste, Zoloedro, Piano del Disgusto. Ostili all'esistenza delle creature di Dhrune: puoi dormire sonni tranquilli, perché nemmeno i loro abitanti potrebbero esistere su Dhrune."
+	},
+	"hall_probing_mastery3": {
+		"name": "Ultimi risultati dell'esplorazione dimensionale",
+		"desc": "Piani finora sconosciuti. A questo punto le leggi che li governano sono in gran parte incomprensibili per un abitante di Dhrune. Esplorare oltre non darà molte intuizioni pratiche."
+	},
+	"hall_probematerials": {
+		"name": "Materiali per la sonda dimensionale",
+		"desc": "Materiali preparati come si deve per far avanzare il sondaggio dimensionale."
+	},
+	"hall_probedepth": {
+		"name": "Dimensioni esplorate"
+	},
+	"hallPoints": {
+		"name": "Prestigio"
+	},
+	"prestige": {
+		"name": "Prestigio della sala"
+	},
+	"pillarfire": {
+		"name": "Pilastro di fiamma"
+	},
+	"magicgems": {
+		"name": "Gemme magiche"
+	},
+	"gemimbue": {
+		"name": "Infondi gemma"
+	},
+	"manas": {
+		"name": "Energie di mana"
+	},
+	"fundamentalgems": {
+		"name": "Gemme fondamentali"
+	},
+	"prismaticgems": {
+		"name": "Gemme prismatiche"
+	},
+	"elementalgems": {
+		"name": "Gemme elementali"
+	},
+	"primalgems": {
+		"name": "Gemme primordiali"
+	},
+	"fundamentalrunes": {
+		"name": "Rune fondamentali"
+	},
+	"prismaticrunes": {
+		"name": "Rune prismatiche"
+	},
+	"elementalrunes": {
+		"name": "Rune elementali"
+	},
+	"primalrunes": {
+		"name": "Rune primordiali"
+	},
+	"t_nospellcraft": {
+		"name": "Non modificabile con l'arte degli incantesimi"
+	},
+	"t_nomemorize": {
+		"name": "Non memorizzabile"
+	},
+	"t_rest": {
+		"name": "Riposo"
+	},
+	"t_restmod": {
+		"name": "Concentrazione sullo svago"
+	},
+	"manadot": {
+		"name": "Mana"
+	},
+	"stamdot": {
+		"name": "Sorgente"
+	},
+	"whirlingstep": {
+		"name": "Passo vorticoso"
+	},
+	"toughskin": {
+		"name": "Pelle dura"
+	},
+	"lightregen": {
+		"name": "Luce pulsante"
+	},
+	"strike": {
+		"name": "Colpo potenziato"
+	},
+	"bloodbuff": {
+		"name": "Sprezzante"
+	},
+	"t_animalcompanion": {
+		"name": "Compagno animale"
+	},
+	"t_extremegood": {
+		"name": "Atti virtuosi"
+	},
+	"t_extremeevil": {
+		"name": "Atti vili"
+	},
+	"t_goodact": {
+		"name": "Buone azioni"
+	},
+	"t_evilact": {
+		"name": "Cattive azioni"
+	},
+	"t_graveyard_remodel": {
+		"name": "Ristrutturazione del cimitero"
+	},
+	"t_healspell": {
+		"name": "Incantesimo di recupero"
+	},
+	"t_furn_portal": {
+		"name": "Portale di casa"
+	},
+	"t_furn_researchable": {
+		"name": "Oggetto di ricerca"
+	},
+	"t_infusion": {
+		"name": "Infusione"
+	},
+	"t_glossary_entry": {
+		"name": "Voce del glossario"
+	},
+	"t_gloss_tasks": {
+		"name": "Attività"
+	},
+	"t_gloss_stats": {
+		"name": "Statistiche"
+	},
+	"t_gloss_school": {
+		"name": "Scuola di magia"
+	},
+	"t_gloss_animation": {
+		"name": "Animazione"
+	},
+	"t_gloss_crafting": {
+		"name": "Creazione"
+	},
+	"t_gloss_minions": {
+		"name": "Servitori"
+	},
+	"t_gloss_skill": {
+		"name": "Abilità"
+	},
+	"t_gloss_resource": {
+		"name": "Risorsa"
+	},
+	"t_gloss_hall": {
+		"name": "Sala"
+	},
+	"t_gloss_player": {
+		"name": "Giocatore"
+	},
+	"t_gloss_action": {
+		"name": "Azione"
+	},
+	"t_gloss_enchant": {
+		"name": "Incantamento"
+	},
+	"t_gloss_combat": {
+		"name": "Combattimento"
+	},
+	"t_gloss_exploration": {
+		"name": "Esplorazione"
+	},
+	"t_gloss_chaos": {
+		"name": "Caos"
+	},
+	"t_gloss_equipment": {
+		"name": "Equipaggiamento"
+	},
+	"t_summon": {
+		"name": "Evocazione"
+	},
+	"t_healthpot": {
+		"name": "Pozione di salute"
+	},
+	"t_manapot": {
+		"name": "Pozione di mana"
+	},
+	"t_stampot": {
+		"name": "Pozione di stamina"
+	},
+	"t_combatpot": {
+		"name": "Pozione da combattimento"
+	},
+	"t_explodypot": {
+		"name": "Pozione esplosiva"
+	},
+	"t_statuspot": {
+		"name": "Pozione di recupero stati"
+	},
+	"t_coating": {
+		"name": "Rivestimento"
+	},
+	"t_oneiropot": {
+		"name": "Pozione onirica"
+	},
+	"t_speeddown": {
+		"name": "Riduzione della velocità"
+	},
+	"t_tohitdown": {
+		"name": "Riduzione della precisione"
+	},
+	"t_tohitup": {
+		"name": "Aumento della precisione"
+	},
+	"t_speedup": {
+		"name": "Aumento della velocità"
+	},
+	"t_craftwork": {
+		"name": "Lavoro artigianale"
+	},
+	"t_languagework": {
+		"name": "Giochi di parole"
+	},
+	"t_enchantment": {
+		"name": "Incantamento"
+	},
+	"t_stambuff": {
+		"name": "Potenziamento della stamina"
+	},
+	"t_dodgebuff": {
+		"name": "Potenziamento della schivata"
+	},
+	"t_manabuff": {
+		"name": "Potenziamento del mana"
+	},
+	"t_regenbuff": {
+		"name": "Potenziamento della rigenerazione"
+	},
+	"t_defbuff": {
+		"name": "Potenziamento della difesa"
+	},
+	"t_speedbuff": {
+		"name": "Potenziamento della velocità"
+	},
+	"t_accuracybuff": {
+		"name": "Potenziamento della precisione"
+	},
+	"t_immunitybuff": {
+		"name": "Potenziamento dell'immunità"
+	},
+	"t_waterhealbuff": {
+		"name": "Potenziamento di ripristino d'acqua"
+	},
+	"t_waterheal": {
+		"name": "Fiume risanatore"
+	},
+	"t_naturehealbuff": {
+		"name": "Potenziamento di cura naturale"
+	},
+	"t_natureheal": {
+		"name": "Fioritura della vita"
+	},
+	"t_obscurebuff": {
+		"name": "Potenziamento di occultamento"
+	},
+	"t_etherealbuff": {
+		"name": "Potenziamento etereo"
+	},
+	"t_silencespell": {
+		"name": "Incantesimo di silenzio"
+	},
+	"t_confusespell": {
+		"name": "Incantesimo di confusione"
+	},
+	"t_resist_debuff": {
+		"name": "Indebolimento delle resistenze"
+	},
+	"t_actionexpansion": {
+		"name": "Potenziamento avanzato delle azioni extra"
+	},
+	"t_bulk_sale_task": {
+		"name": "Vendita all'ingrosso"
+	},
+	"t_chaosclass": {
+		"name": "Maestro del caos"
+	},
+	"t_lightclass": {
+		"name": "Maestro della luce"
+	},
+	"t_mobilehome": {
+		"name": "Casa mobile"
+	},
+	"t_underground": {
+		"name": "Sotterraneo"
+	},
+	"t_natureclass": {
+		"name": "Maestro della natura"
+	},
+	"t_earthclass": {
+		"name": "Maestro della terra"
+	},
+	"t_waterclass": {
+		"name": "Maestro dell'acqua"
+	},
+	"t_airclass": {
+		"name": "Maestro dell'aria"
+	},
+	"t_fireclass": {
+		"name": "Maestro del fuoco"
+	},
+	"t_elementalclass": {
+		"name": "Maestro degli elementi"
+	},
+	"t_divinationclass": {
+		"name": "Maestro della divinazione"
+	},
+	"t_manaclass": {
+		"name": "Maestro dell'arcano"
+	},
+	"t_knowledgeclass": {
+		"name": "Maestro della conoscenza"
+	},
+	"t_shadowclass": {
+		"name": "Maestro dell'ombra"
+	},
+	"t_demonclass": {
+		"name": "Maestro della demonologia"
+	},
+	"t_necroclass": {
+		"name": "Maestro della negromanzia"
+	},
+	"t_spiritclass": {
+		"name": "Maestro degli spiriti"
+	},
+	"t_swordclass": {
+		"name": "Maestro di spada"
+	},
+	"t_duelingclass": {
+		"name": "Maestro di duello"
+	},
+	"t_hammerclass": {
+		"name": "Maestro del martello"
+	},
+	"t_spearclass": {
+		"name": "Maestro della lancia"
+	},
+	"t_bloodclass": {
+		"name": "Maestro del sangue"
+	},
+	"t_summonclass": {
+		"name": "Maestro dell'evocazione"
+	},
+	"t_minionclass": {
+		"name": "Maestro dei servitori"
+	},
+	"t_potionclass": {
+		"name": "Maestro delle pozioni"
+	},
+	"t_craftingclass": {
+		"name": "Maestro artigiano"
+	},
+	"t_enchantingclass": {
+		"name": "Maestro degli incantamenti"
+	},
+	"t_mechaclass": {
+		"name": "Maestro della meccanica"
+	},
+	"t_body_preparation": {
+		"name": "Preparazione del corpo"
+	},
+	"t_omendot": {
+		"name": "Presagio"
+	},
+	"t_fortunedot": {
+		"name": "Fortuna"
+	},
+	"t_misfortunedot": {
+		"name": "Sfortuna"
+	},
+	"t_prophecydot": {
+		"name": "Profezia"
+	},
+	"t_poison": {
+		"name": "Veleno"
+	},
+	"t_venom": {
+		"name": "Tossina"
+	},
+	"t_brand": {
+		"name": "Marchio"
+	},
+	"t_birthsign": {
+		"name": "Segni di nascita"
+	},
+	"t_school": {
+		"name": "Scuola di magia"
+	},
+	"t_locale": {
+		"name": "Luogo"
+	},
+	"t_dungeon": {
+		"name": "Dungeon"
+	},
+	"t_clash": {
+		"name": "Scontro"
+	},
+	"t_craftedbag": {
+		"name": "Sacco illecito"
+	},
+	"site_of_learning": {
+		"name": "Luogo di studio"
+	},
+	"loot_equip_gen": {
+		"name": "Generatore di bottino"
+	},
+	"t_bookfurn": {
+		"name": "Arredo da libri"
+	},
+	"t_heist_act": {
+		"name": "Grande furto"
+	},
+	"t_stance": {
+		"name": "Posizione di combattimento"
+	},
+	"t_shade_spell": {
+		"name": "Ombra"
+	},
+	"t_undead_spell": {
+		"name": "Non morto"
+	},
+	"t_ventspell": {
+		"name": "Incantesimo di sfogo"
+	},
+	"t_class": {
+		"name": "Classe"
+	},
+	"t_basicclass": {
+		"name": "Classe base"
+	},
+	"t_advancedclass": {
+		"name": "Classe avanzata"
+	},
+	"t_expertclass": {
+		"name": "Classe da esperto"
+	},
+	"t0quest": {
+		"name": "Missione di livello 0"
+	},
+	"t1quest": {
+		"name": "Missione di livello 1"
+	},
+	"t2quest": {
+		"name": "Missione di livello 2"
+	},
+	"t3quest": {
+		"name": "Missione di livello 3"
+	},
+	"t4quest": {
+		"name": "Missione di livello 4"
+	},
+	"t5quest": {
+		"name": "Missione di livello 5"
+	},
+	"t6quest": {
+		"name": "Missione di livello 6"
+	},
+	"t_advancedquest": {
+		"name": "Missione avanzata"
+	},
+	"t_expertquest": {
+		"name": "Missione da esperto"
+	},
+	"t_spell": {
+		"name": "Incantesimo"
+	},
+	"hall": {
+		"name": "Sala"
+	},
+	"t_permanent_transformation": {
+		"name": "Trasformazione permanente"
+	},
+	"t_summon_beast": {
+		"name": "Fauna evocata"
+	},
+	"t_bodyplan": {
+		"name": "Configurazione corporea"
+	},
+	"t_fauna_spell": {
+		"name": "Incantesimo di fauna"
+	},
+	"t_shopkeeper_assistant": {
+		"name": "Assistente di bottega"
+	},
+	"t_waterbreathing": {
+		"name": "Respirare sott'acqua"
+	},
+	"t_apprenticehome": {
+		"name": "Alloggio da apprendista"
+	},
+	"t_basicfurn": {
+		"name": "Arredo di base"
+	},
+	"t_section": {
+		"name": "Sezione"
+	},
+	"t_basicsource": {
+		"name": "Oggetto di indagine"
+	},
+	"t_material": {
+		"name": "Materiale da creazione"
+	},
+	"t_weapon": {
+		"name": "Arma"
+	},
+	"t_armor": {
+		"name": "Armatura"
+	},
+	"t_starterarea": {
+		"name": "Zona iniziale"
+	},
+	"t_trickerypranks": {
+		"name": "Scherzi astuti"
+	},
+	"t_home": {
+		"name": "Casa"
+	},
+	"t_furniture": {
+		"name": "Arredo"
+	},
+	"t_floodgate": {
+		"name": "Svolta"
+	},
+	"t_orb": {
+		"name": "Sfera"
+	},
+	"t_book": {
+		"name": "Manoscritto"
+	},
+	"skill": {
+		"name": "Abilità"
+	},
+	"t_adaptation": {
+		"name": "Adattamento"
+	},
+	"t_construction": {
+		"name": "Attività di costruzione"
+	},
+	"t_barrier_upgrade": {
+		"name": "Potenziamento della barriera"
+	},
+	"pot_remedy": {
+		"name": "Rimedio",
+		"desc": "Cura la maggior parte dei malanni comuni e rende chi lo beve più resistente."
+	},
+	"pot_midas": {
+		"name": "Tintura occhio d'oro",
+		"desc": "Ti dà per un po' un fiuto impeccabile per gli oggetti di valore."
+	},
+	"pot_metallicizer": {
+		"name": "Metallo liquido",
+		"desc": "Una fiaschetta furtiva di metallo freddo eppure liquido. Si lega facilmente ai materiali organici rinforzandoli. Usare con cautela."
+	},
+	"metallicize": {
+		"name": "Materiali rinforzati"
+	},
+	"pot_workhorse": {
+		"name": "Tonico da cavallo da tiro",
+		"desc": "Inventato per sopperire alla mancanza di manodopera, si è rivelato così assuefacente da creare più problemi di quanti ne risolva."
+	},
+	"workhorse": {
+		"name": "Forza da cavallo"
+	},
+	"pot_invisibility": {
+		"name": "Fiala di invisibilità",
+		"desc": "Sembra non contenere proprio niente."
+	},
+	"pot_invisibility_effect": {
+		"name": "Invisibilità"
+	},
+	"pot_bottled_starlight": {
+		"name": "Luce di stelle in bottiglia",
+		"desc": "Un intruglio bizzarro che profuma di carota, sa di lampone e sembra olio."
+	},
+	"pot_bottled_starlight_effect": {
+		"name": "Vista notturna"
+	},
+	"pot_weavers_balm": {
+		"name": "Balsamo del tessitore",
+		"desc": "Una crema fatta di fibre già tessute che aiuta a guidare quelle ancora da tessere."
+	},
+	"pot_weavers_balm_effect": {
+		"name": "Balsamo da tessitura"
+	},
+	"pot_dream_weaver_fibers": {
+		"name": "Fibre del tessitore di sogni",
+		"desc": "Fibre incantate di arazzi, infuse di erbe e spezie e applicate intorno agli occhi per aiutare a tessere i sogni."
+	},
+	"pot_dream_weaver_fibers_effect": {
+		"name": "Fibre sonnolente"
+	},
+	"pot_breath1": {
+		"name": "Porzione di respiro acquatico",
+		"desc": "Insolitamente, si prepara cuocendo erbe speciali in un brownie."
+	},
+	"pot_mana1": {
+		"name": "Sorso di mana"
+	},
+	"pot_mana2": {
+		"name": "Pozzo di mana"
+	},
+	"pot_mana3": {
+		"name": "Fiume di mana"
+	},
+	"pot_elemental1": {
+		"name": "Ditale di elementi"
+	},
+	"pot_elemental2": {
+		"name": "Coppa di elementi"
+	},
+	"pot_elemental3": {
+		"name": "Brocca di elementi"
+	},
+	"pot_primal1": {
+		"name": "Sussurro primordiale"
+	},
+	"pot_primal2": {
+		"name": "Eco primordiale"
+	},
+	"pot_primal3": {
+		"name": "Riverbero primordiale"
+	},
+	"pot_manadot": {
+		"name": "Flebo di mana",
+		"desc": "Il mana puro iniettato nelle vene di un mago permette di lanciare incantesimi più a lungo."
+	},
+	"manadrip": {
+		"name": "Flebo di mana"
+	},
+	"pot_stamdot": {
+		"name": "Pozione della tenacia del toro",
+		"desc": "Questa pozione rossastra dà a chi la beve una scarica di energia, a spese della salute."
+	},
+	"tenacity": {
+		"name": "Tenacia del toro"
+	},
+	"pot_manaburn": {
+		"name": "Pozione di bruciamana",
+		"desc": "Espelle con violenza tutto il mana dal corpo per un po'."
+	},
+	"manaburn": {
+		"name": "Bruciamana"
+	},
+	"pot_cparalysis": {
+		"name": "Tintura di scioltezza",
+		"desc": "Elimina la maggior parte degli impedimenti insidiosi al movimento."
+	},
+	"pot_csilence": {
+		"name": "Fiaschetta dell'eco",
+		"desc": "Amplifica anche i suoni molto attutiti."
+	},
+	"pot_csilence2": {
+		"name": "Fiaschetta dell'eco amplificata",
+		"desc": "Una formula raffinata protegge la tua voce per un po' dopo l'uso."
+	},
+	"pot_csilence_dot": {
+		"name": "Eco"
+	},
+	"pot_heal1": {
+		"name": "Crema risanatrice"
+	},
+	"pot_heal2": {
+		"name": "Pomata risanatrice"
+	},
+	"pot_heal3": {
+		"name": "Unguento risanatore"
+	},
+	"pot_healdream": {
+		"name": "Onirodistillato di integrità",
+		"desc": "Distillato dai sogni che fai su te stesso."
+	},
+	"pot_manadream": {
+		"name": "Onirodistillato di energia",
+		"desc": "Distillato dai tuoi sogni di potere."
+	},
+	"pot_stam1": {
+		"name": "Sorso di stamina"
+	},
+	"pot_stam2": {
+		"name": "Pozione della stamina del mostro",
+		"flavor": "Magnum."
+	},
+	"pot_sp": {
+		"name": "Filtro di lucidità",
+		"desc": "L'abilità di un maestro in forma liquida."
+	},
+	"pot_explodium": {
+		"name": "Intruglio instabile",
+		"desc": "Tenerlo in mano sembra pericoloso. Non tenerlo, ancora di più."
+	},
+	"pot_corrosion": {
+		"name": "Miscela corrosiva",
+		"desc": "Acidissima, tende a ridurre in poltiglia anche i materiali più duri."
+	},
+	"pot_sticky": {
+		"name": "Colla avvolgente",
+		"desc": "Si solidifica in fretta a contatto con l'aria."
+	},
+	"pot_smoke": {
+		"name": "Bomba fumogena",
+		"desc": "Solo chi ha il dono della vista vera potrebbe vedere attraverso il fumo denso di questa meraviglia alchemica."
+	},
+	"pot_ignition": {
+		"name": "Pozione di fiamma",
+		"desc": "Lanciala contro un nemico e guardalo trasformarsi in una palla di fuoco."
+	},
+	"pot_frost": {
+		"name": "Pozione del gelo eterno",
+		"desc": "Più esattamente una serie di pozioni, pensate per far perdere calore in fretta al bersaglio."
+	},
+	"pot_adamant": {
+		"name": "Balsamo adamantino"
+	},
+	"dot_adamantskin": {
+		"name": "Guscio adamantino"
+	},
+	"hestiabrew": {
+		"name": "Birra fatta in casa di Hestia"
+	},
+	"pot_truestrike": {
+		"name": "Colpo infallibile"
+	},
+	"pot_serenity": {
+		"name": "Serenità"
+	},
+	"pot_godspeed": {
+		"name": "Velocità divina"
+	},
+	"pot_godsblood": {
+		"name": "Sangue divino"
+	},
+	"pot_weaponmeld": {
+		"name": "Balsamo di fusione con l'arma",
+		"desc": "Applicato a un'arma, permette a chi la impugna di sfruttare al massimo le proprie abilità."
+	},
+	"pot_perfection": {
+		"name": "Fiaschetta della perfezione",
+		"desc": "Rimodella il tuo corpo per renderlo un pochino più ideale."
+	},
+	"pot_mule": {
+		"name": "Formula del mulo da soma",
+		"desc": "Rende chi la usa più vigoroso col tempo.",
+		"flavor": "Una forma potente di un additivo usato per allevare bestiame eccezionalmente sano."
+	},
+	"pot_bigbrain": {
+		"name": "Bolla di espansione mentale",
+		"desc": "Espande la capacità della tua mente di contenere conoscenza.",
+		"flavor": "È il momento del cervellone."
+	},
+	"pot_attunement": {
+		"name": "Fiala di sintonia",
+		"desc": "Ti rende più in sintonia con gli elementi del mondo. Dannosa per il corpo."
+	},
+	"pot_tarandfeathers": {
+		"name": "Pozione di catrame e piume",
+		"desc": "Catrame in bottiglia, perfetto per rendere qualcuno infiammabile.",
+		"flavor": "Un giorno dovrai davvero inventare le piume liquide."
+	},
+	"nettle": {
+		"name": "Ortica"
+	},
+	"sulphur": {
+		"name": "Zolfo",
+		"desc": "Principio del fuoco."
+	},
+	"mercury": {
+		"name": "Mercurio",
+		"desc": "Principio del metallo."
+	},
+	"kingsfoil": {
+		"name": "Foglia di re"
+	},
+	"grimwort": {
+		"name": "Erba tetra",
+		"desc": "Una pianta morbosa che fiorisce solo in cripte e cimiteri."
+	},
+	"manabell": {
+		"name": "Campanula di mana",
+		"desc": "I maghi cercano i suoi bulbi debolmente luminosi negli stagni lungo le linee di forza."
+	},
+	"foxfire": {
+		"name": "Fuoco fatuo",
+		"desc": "Si trova di notte nelle foreste profonde, luminoso su radici e tronchi."
+	},
+	"vikaroot": {
+		"name": "Radice di vika",
+		"desc": "Le sue radici scendono così a fondo che nessuno ne ha mai trovato l'origine.",
+		"flavor": "I druidi sostengono che tutte le radici di vika siano un'unica grande pianta, radicata al centro del mondo."
+	},
+	"bloodgrass": {
+		"name": "Erba di sangue",
+		"desc": "Il sangue tratto dalle sue foglie affilate è tutto il nutrimento di cui ha bisogno."
+	},
+	"firethistle": {
+		"name": "Cardo di fuoco",
+		"flavor": "Brucia."
+	},
+	"goldfel": {
+		"name": "Orofiele"
+	},
+	"marigold": {
+		"name": "Calendula",
+		"desc": "Un fiore primaverile luminoso e allegro."
+	},
+	"lavender": {
+		"name": "Lavanda",
+		"flavor": "Nessuno sa davvero a cosa serva la lavanda."
+	},
+	"oleander": {
+		"name": "Oleandro",
+		"desc": "Un fiore così delicato per un veleno così mortale."
+	},
+	"crocodiletears": {
+		"name": "Lacrime di coccodrillo",
+		"desc": "Lacrime senza rimorso."
+	},
+	"eyeofnewt": {
+		"name": "Occhio di tritone"
+	},
+	"karnivexcrown": {
+		"name": "Corona di Karnivex",
+		"desc": "La vanità di Karnivex non conosceva limiti."
+	},
+	"veldranearring": {
+		"name": "Orecchino di Veldran",
+		"desc": "Una piccola pietra blu con venature bianche."
+	},
+	"ecdysiastwrap": {
+		"name": "Bende dell'Ecdisiasta",
+		"desc": "Desilla premiava i suoi servitori con capi d'abbigliamento.",
+		"flavor": "I premi, però, erano concessi con parsimonia."
+	},
+	"lillitscord": {
+		"name": "Cordone di Lillit",
+		"desc": "Lillit era nota per la sua presenza rasserenante."
+	},
+	"botanistgloves": {
+		"name": "Guanti del botanico"
+	},
+	"jazidscompass": {
+		"name": "Bussola di Jazid",
+		"desc": "Ciò che ti guida può portare a te.",
+		"flavor": "Jazid ritrova sempre la sua bussola."
+	},
+	"patronring1": {
+		"name": "Anello del patrono",
+		"desc": "Un ninnolo donato ai maghi coinvolti negli affari del mondo."
+	},
+	"icedagg": {
+		"name": "Pugnale di ghiaccio"
+	},
+	"tenwickstick": {
+		"name": "Bastone da passeggio di Tenwick"
+	},
+	"jesterhat": {
+		"name": "Berretto da giullare",
+		"desc": "Un berretto dai colori vivaci che tintinna allegramente mentre cammini."
+	},
+	"jestershirt": {
+		"name": "Tunica da giullare",
+		"desc": "Una tunica dai colori vivaci con una fantasia che fa girare gli occhi."
+	},
+	"jesterpants": {
+		"name": "Calzoni da giullare",
+		"desc": "Calzoni dai colori vivaci per ingannare l'occhio."
+	},
+	"jestershoes": {
+		"name": "Stivali da giullare",
+		"desc": "Scarpe a punta dai colori vivaci per confondere i tuoi passi."
+	},
+	"fishysword": {
+		"name": "Pesce spada",
+		"desc": "Un'arma troppo inaspettata per difendersi.",
+		"flavor": "È sempre il pesce spada."
+	},
+	"fishyspear": {
+		"name": "Luccio",
+		"desc": "Un'arma troppo inaspettata per difendersi.",
+		"flavor": "Eh? A qualcuno piacciono, ma per i miei gusti sanno troppo di fango."
+	},
+	"fishyhammer": {
+		"name": "Squalo martello",
+		"desc": "Un'arma troppo inaspettata per difendersi.",
+		"flavor": "Per quando fai fatica a inchiodare i nemici."
+	},
+	"fishyrapier": {
+		"name": "Pesce ago",
+		"desc": "Un'arma troppo inaspettata per difendersi.",
+		"flavor": "In guardia? No, in acqua."
+	},
+	"cave_jade": {
+		"name": "Giada arcana",
+		"desc": "Un raro pezzo di giada infuso di magia della terra."
+	},
+	"cave_lapislazuli": {
+		"name": "Lapislazzuli arcano",
+		"desc": "Un raro pezzo di lapislazzuli infuso di magia dell'acqua."
+	},
+	"cave_spore": {
+		"name": "Spora di fungo essiccata",
+		"desc": "Una spora debolmente luminosa che pulsa di energia naturale."
+	},
+	"cave_whistler": {
+		"name": "Frammento di roccia fischiante",
+		"desc": "Una roccia che lascia passare un po' d'aria, producendo un suono musicale."
+	},
+	"cave_obsidian": {
+		"name": "Ossidiana sulfurea",
+		"desc": "Una scheggia di ossidiana con dello zolfo dentro. È ancora calda al tatto e puzza di zolfo."
+	},
+	"vinewater_jar": {
+		"name": "Fascia di viticci d'acqua",
+		"desc": "Una fascia con viticci d'acqua spinosi chiusi in vasetti di acqua infusa di mana: frustano chiunque provi a farti del male."
+	},
+	"mustylibrary": {
+		"name": "Biblioteca ammuffita",
+		"desc": "Un buon apprendista passa tutto il tempo libero in biblioteca. Dopo le faccende, s'intende."
+	},
+	"loc_spring": {
+		"name": "Fonte di Lillit",
+		"desc": "La tradizione parla di una fonte dalle acque incantate. Indagare potrebbe essere rivelatore."
+	},
+	"eryleyot": {
+		"name": "Eryl Eyot",
+		"desc": "La piccola e tranquilla isola è abitata da un vecchio eremita di nome Thyffr."
+	},
+	"loc_treffil": {
+		"name": "Esplora il bosco di Treffil",
+		"desc": "Il bosco più profondo ha molte cose interessanti per lo studioso di magia. Gli spiriti del luogo tengono lontani i piantagrane."
+	},
+	"stonyhills_cavern_entrance": {
+		"name": "Speleologia sulle Colline pietrose",
+		"desc": "Infilati nelle tante piccole grotte e nelle fessure scomodamente strette sparse per le Colline pietrose.",
+		"flavor": "Quei buchi non sono stati fatti apposta, ma ti attirano lo stesso"
+	},
+	"pidwigcove": {
+		"name": "Baia di Pidwig",
+		"desc": "Il mezzo goblin Pidwig naviga le acque della sua baia da centinaia di anni. In tutto questo tempo ha raccolto una miriade di manufatti interessanti."
+	},
+	"rithel": {
+		"name": "Rithel",
+		"desc": "Questo minuscolo avamposto al centro di Thangmor è sopravvissuto persino ai pilastri."
+	},
+	"ruinedcrypt": {
+		"name": "Cripta in rovina",
+		"desc": "Un'antica cripta di pietra cadente."
+	},
+	"fazbitshop": {
+		"name": "Bottega di Fazbit",
+		"desc": "Potresti passare un secolo nella bottega perduta di Fazbit senza esaurirne le creazioni."
+	},
+	"genezereth": {
+		"name": "Genezereth",
+		"desc": "Un'antica biblioteca sul ponte che attraversa la gola di Markhul.",
+		"flavor": "La terza delle Quattro Chiuse di Dhrune."
+	},
+	"loc_orrem": {
+		"name": "Sabbie di Orrem",
+		"desc": "Solo un piccolo posto di scambio segna il confine delle città perdute di Orrem. Le pietre consumate che spuntano dalla sabbia più in là parlano di monumenti di proporzioni inimmaginabili."
+	},
+	"loc_ettinmoors": {
+		"name": "Brughiere di Ettin"
+	},
+	"loc_menagerie": {
+		"name": "Il serraglio perduto",
+		"desc": "Sotto il più alto degli idrasil prospera un grande serraglio, sotto un secondo cielo.",
+		"flavor": "Il suo creatore e il suo scopo sono ignoti alla storia. Forse dentro esistono tutte le creature."
+	},
+	"loc_tenwick": {
+		"name": "Peregrinazione",
+		"desc": "Il sentiero di Tenwick fa il giro delle zone notevoli di Dhrune. A piedi ci vuole quasi un anno per completarlo."
 	}
 }
