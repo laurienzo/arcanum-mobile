@@ -1,11 +1,15 @@
 <script>
 import Profile from "modules/profile";
 import LoginStatus from "@/ui/components/loginStatus.vue";
+import { LANG, setLang } from "@/i18n";
 
 export default {
 	computed: {
 		hasHall() {
 			return Profile.hasHall();
+		},
+		otherLang() {
+			return LANG === "it" ? "EN" : "IT";
 		},
 		VERSION() {
 			return __VERSION;
@@ -18,6 +22,11 @@ export default {
 		login: LoginStatus,
 	},
 	methods: {
+		switchLang() {
+			this.dispatch("save");
+			setLang(LANG === "it" ? "en" : "it");
+			setTimeout(() => window.location.reload(), 300);
+		},
 		fileSelect(e) {
 			e.stopPropagation();
 			e.preventDefault();
@@ -75,6 +84,7 @@ export default {
 			<a class="item" href="https://discord.gg/bCABC96" target="_blank">Discord</a>
 			<a class="item" href="https://www.reddit.com/r/wizrobe/" target="_blank">Reddit</a>
 			<span class="vers item">{{ VERSION }}</span>
+			<button type="button" class="text-button item lang-btn" @click="switchLang">{{ otherLang }}</button>
 			<button type="button" class="text-button item" @click="$emit('open-settings')">&#9881;</button>
 		</span>
 	</div>

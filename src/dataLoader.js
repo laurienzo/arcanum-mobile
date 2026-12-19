@@ -26,6 +26,7 @@ import GEvent from "@/items/gevent";
 import Player from "@/chars/player";
 
 import Loader from "@/util/jsonLoader";
+import { loadOverlay, translateData } from "@/i18n";
 import GClass from "@/items/gclass";
 import Module from "@/modules/module";
 import {
@@ -64,9 +65,12 @@ const ModFiles = "modules";
  * @param {string} [dir=DataDir]
  * @returns {Promise.<string,object>}
  */
-export const loadFiles = (fileList, dir = DataDir) => {
+export const loadFiles = async (fileList, dir = DataDir) => {
+	await loadOverlay(DataDir);
 	const loader = new Loader(dir, fileList);
-	return loader.load();
+	const res = await loader.load();
+	if (res) for (const p in res) translateData(res[p]);
+	return res;
 };
 
 /**

@@ -1,0 +1,130 @@
+{
+	"sect_main": {
+		"name": "Principale"
+	},
+	"sect_skills": {
+		"name": "Abilità"
+	},
+	"sect_home": {
+		"name": "Casa"
+	},
+	"sect_raid": {
+		"name": "Avventura"
+	},
+	"sect_player": {
+		"name": "Giocatore"
+	},
+	"sect_spells": {
+		"name": "Incantesimi"
+	},
+	"sect_scraft": {
+		"name": "Creazione incantesimi"
+	},
+	"sect_equip": {
+		"name": "Equipaggiamento"
+	},
+	"sect_bestiary": {
+		"name": "Bestiario"
+	},
+	"sect_travelogue": {
+		"name": "Diario di viaggio"
+	},
+	"sect_potions": {
+		"name": "Pozioni"
+	},
+	"sect_minions": {
+		"name": "Servitori"
+	},
+	"sect_furniture": {
+		"name": "Arredamento"
+	},
+	"sect_converters": {
+		"name": "Convertitori"
+	},
+	"sect_glossary": {
+		"name": "Glossario"
+	},
+	"sect_settings_main": {
+		"name": "Generali"
+	},
+	"sect_settings_extra": {
+		"name": "Statistiche extra"
+	},
+	"sect_domain": {
+		"name": "Dominio"
+	},
+	"sect_loot": {
+		"name": "Bottino"
+	},
+	"sect_craft": {
+		"name": "Creazione"
+	},
+	"sect_enchant": {
+		"name": "Incantamento"
+	},
+	"level": {
+		"name": "livello"
+	},
+	"exp": {
+		"name": "esperienza"
+	},
+	"stamina": {
+		"name": "stamina"
+	},
+	"hp": {
+		"name": "vita",
+		"desc": "La forza vitale del mago."
+	},
+	"barrier": {
+		"name": "barriera",
+		"desc": "La protezione di base del mago contro i danni."
+	},
+	"defense": {
+		"name": "difesa"
+	},
+	"dodge": {
+		"name": "schivata"
+	},
+	"tohit": {
+		"name": "precisione"
+	},
+	"speed": {
+		"name": "velocità",
+		"desc": "Velocità di movimento."
+	},
+	"chainhit": {
+		"name": "Attacchi extra"
+	},
+	"chaincast": {
+		"name": "Lanci extra"
+	},
+	"breath": {
+		"name": "respiro"
+	},
+	"fame": {
+		"name": "notorietà",
+		"desc": "La tua reputazione nel mondo."
+	},
+	"virtue": {
+		"name": "virtù",
+		"desc": "Inclinazione al bene."
+	},
+	"evilamt": {
+		"name": "malvagità",
+		"desc": "Inclinazione al male."
+	},
+	"dist": {
+		"name": "distanza",
+		"desc": "Distanza massima di viaggio."
+	},
+	"luck": {
+		"name": "fortuna",
+		"desc": "Affinità con la buona sorte."
+	},
+	"stat_thorns": {
+		"name": "spine"
+	},
+	"stat_reflect": {
+		"name": "riflesso del danno"
+	}
+}

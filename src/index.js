@@ -1,4 +1,5 @@
 import { createApp, h } from "vue";
+import "@/i18n";
 import Game from "@/game";
 import Events from "@/events";
 import Profile from "modules/profile";

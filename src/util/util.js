@@ -457,6 +457,11 @@ export function instantiateObj(obj, options) {
 }
 
 String.prototype.toTitleCase = function () {
+	// in italiano solo la prima lettera maiuscola
+	if (typeof document !== "undefined" && document.documentElement.lang === "it") {
+		const t = this.trim();
+		return t.charAt(0).toUpperCase() + t.slice(1);
+	}
 	return this.trim()
 		.toLowerCase()
 		.replace(/\b\w\S*/g, match => {

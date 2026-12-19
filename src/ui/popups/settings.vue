@@ -1,5 +1,6 @@
 <script>
 import Settings from "modules/settings";
+import { LANG, setLang } from "@/i18n";
 import { centerX } from "@/ui/popups/popups";
 import tasks from "ui/sections/tasks.vue";
 import resources from "ui/panes/resources.vue";
@@ -50,6 +51,12 @@ export default {
 	},
 
 	methods: {
+		changeLang(v) {
+			if (v === LANG) return;
+			this.dispatch("save");
+			setLang(v);
+			setTimeout(() => window.location.reload(), 300);
+		},
 		clear() {},
 
 		close() {
@@ -59,6 +66,9 @@ export default {
 	},
 
 	computed: {
+		lang() {
+			return LANG;
+		},
 		menuItems() {
 			return Game.state.sections.filter(it => it.parent === "settings");
 		},
@@ -162,6 +172,13 @@ export default {
 	<div :class="['settings', 'popup']">
 		<vue-menu class="game-mid" :items="menuItems" v-model="psection">
 			<template #sect_settings_main>
+				<div>
+					<label :for="elmId('lang')">Language</label>
+					<select :id="elmId('lang')" :value="lang" @change="changeLang($event.target.value)">
+						<option value="it">Italiano</option>
+						<option value="en">English</option>
+					</select>
+				</div>
 				<div>
 					<label :for="elmId('dark-mode')">Dark Mode</label>
 					<input type="checkbox" :id="elmId('dark-mode')" v-model="darkMode" />
