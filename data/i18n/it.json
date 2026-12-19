@@ -6814,7 +6814,7 @@
 		"actdesc": "L'ultimo gradino della tortuosa scala dell'apprendistato.",
 		"log.name": "Neofita",
 		"log.desc": "Il tuo maestro ha deciso che sei pronto a fare il passo successivo sul sentiero della magia. Puoi persino trasferirti in soffitta, se dimostri di essertelo guadagnato.",
-		"needtext": "Il maestro si rifiuta di insegnarti altro finché non ripulisci la Cantina che perde (in Avventure)."
+		"needtext": "Il maestro si rifiuta di insegnarti altro finché non ripulisci la Cantina che perde (scheda Avventura)."
 	},
 	"t_0": {
 		"name": "Livello 0 - Magia solitaria",
