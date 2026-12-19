@@ -143,6 +143,28 @@ nav.mob-tabs {
 		border-radius: 8px;
 		box-shadow: 0 4px 18px #0005;
 	}
+	.item-popup::after {
+		content: "Tap outside to close · hold any action to see its details";
+		display: block;
+		margin-top: 0.6em;
+		padding-top: 0.4em;
+		border-top: 1px solid var(--separator-color);
+		font-size: 0.8em;
+		opacity: 0.65;
+		text-align: center;
+	}
+	html:lang(it) .item-popup::after {
+		content: "Tocca fuori per chiudere · tieni premuta un'azione per vederne i dettagli";
+	}
+	/* niente menu di sistema o selezione del testo con la pressione lunga */
+	button,
+	.task-btn,
+	.menu-items,
+	.item-name {
+		-webkit-touch-callout: none;
+		-webkit-user-select: none;
+		user-select: none;
+	}
 
 	div.popup {
 		position: fixed !important;
@@ -179,8 +201,10 @@ nav.mob-tabs {
 		background: #dba65922;
 	}
 	nav.mob-tabs button.info-tog {
-		flex: 0 0 4.5em;
+		flex: 0 0 5.2em;
 		border-left: 1px solid var(--separator-color);
+		color: #7fb0ff;
+		font-weight: bold;
 	}
 	nav.mob-tabs button.info-tog.active {
 		background: #3a7bd5;

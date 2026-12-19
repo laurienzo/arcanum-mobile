@@ -9,7 +9,7 @@ import settings from "@/modules/settings";
 import TagSet from "@/composites/tagset";
 import { TYP_FUNC, TYP_PCT, TYP_RANGE } from "@/values/consts";
 import RevStat from "@/items/revStat";
-import { TouchMode, isTouch } from "@/ui/touch";
+import { TouchMode, isTouch, registerPopup } from "@/ui/touch";
 import { HIGH_ESTIMATE_FLAG, LOW_ESTIMATE_FLAG } from "@/values/rvals/fvalue";
 /**
  * Information about current rollover object.
@@ -122,7 +122,7 @@ function setupResourceLists(item) {
 
 export const ItemOver = (evt, it, { source = Game.player, title = "" } = {}) => {
 	if (!it) return;
-	if (isTouch() && !TouchMode.info) return;
+	if (isTouch() && !TouchMode.info && !TouchMode.force) return;
 	const next = {};
 	if (it instanceof Object) next.item = it;
 	else next.text = it.toString();
@@ -154,6 +154,8 @@ export const ItemOut = event => {
 	if (event && event.target === RollOver.elm) {
 		return;
 	}
+	// su telefono il passaggio del mouse è simulato dopo ogni tocco: la scheda si chiude toccando fuori
+	if (event && event.type === "mouseover" && isTouch()) return;
 	RollOver.item = null;
 	RollOver.elm = null;
 	RollOver.source = null;
@@ -164,6 +166,8 @@ export const ItemOut = event => {
 	RollOver.producedResources = new Set();
 	RollOver.bothResources = new Set();
 };
+
+registerPopup(ItemOut, () => RollOver.item != null || RollOver.text != null);
 
 /**
  * Box for displaying item information.

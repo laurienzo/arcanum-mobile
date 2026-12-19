@@ -598,7 +598,7 @@ export default {
 				@click="mobilePane = p.id">
 				{{ p.name }}
 			</button>
-			<button type="button" class="info-tog" :class="{ active: touch.info }" @click="toggleInfo">Info</button>
+			<button type="button" class="info-tog" :class="{ active: touch.info }" @click="toggleInfo">ⓘ Info</button>
 		</nav>
 	</div>
 </template>
