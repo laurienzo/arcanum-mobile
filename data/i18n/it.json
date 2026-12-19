@@ -4589,5 +4589,2392 @@
 	"loc_tenwick": {
 		"name": "Peregrinazione",
 		"desc": "Il sentiero di Tenwick fa il giro delle zone notevoli di Dhrune. A piedi ci vuole quasi un anno per completarlo."
+	},
+	"darkbolt": {
+		"name": "Dardo oscuro"
+	},
+	"darkbolt_dot": {
+		"name": "Dardo oscuro"
+	},
+	"obscure1": {
+		"name": "Ombre oscuranti minori"
+	},
+	"immuneblind": {
+		"name": "Sensi penombrali"
+	},
+	"defensivestance": {
+		"name": "Posizione difensiva",
+		"desc": "Sposta l'attenzione dallo schivare al parare.",
+		"flavor": "Faccia a faccia."
+	},
+	"defensivestance_dot": {
+		"name": "Posizione difensiva"
+	},
+	"counterstance": {
+		"name": "Posizione di contrattacco",
+		"desc": "Concentrati sul contrattaccare.",
+		"flavor": "Occhio per occhio."
+	},
+	"counterstance_dot": {
+		"name": "Posizione di contrattacco"
+	},
+	"defensiveunstance": {
+		"name": "Posizione base",
+		"desc": "Torna alla posizione di combattimento normale.",
+		"flavor": "Gioco di gambe e agilità."
+	},
+	"invigorate": {
+		"name": "Rinvigorisci",
+		"desc": "Usa la tua stamina in combattimento."
+	},
+	"speak": {
+		"name": "Parla",
+		"desc": "Spezza una maledizione di silenzio."
+	},
+	"cureparalyze": {
+		"name": "Cura la paralisi",
+		"desc": "Scioglie muscoli, nervi e ossa irrigiditi."
+	},
+	"pilfer_gold": {
+		"name": "Sgraffigna",
+		"desc": "Alleggerisci l'avversario dell'oro in eccesso, di pezzi pregiati di anatomia e di altri materiali utili a un mago intraprendente.",
+		"flavor": "Monete d'oro, scaglie di drago, frutti di mare di montagna, una specie di faro...",
+		"extdesc": "L'effetto cresce con il livello dell'avversario e con la tua dedizione all'inganno. È piuttosto casuale. Il valore mostrato è circa quello che otterresti derubando te stesso."
+	},
+	"pilfered_dot": {
+		"name": "Oggetti di valore spariti"
+	},
+	"quell": {
+		"name": "Soggioga",
+		"desc": "Il peso dello sguardo di un mago spesso è schiacciante."
+	},
+	"poisonnettle": {
+		"name": "Ortiche velenose"
+	},
+	"whirl1": {
+		"name": "Passo vorticoso minore"
+	},
+	"whirl2": {
+		"name": "Passo vorticoso"
+	},
+	"whirl3": {
+		"name": "Passo vorticoso superiore"
+	},
+	"lightregen1": {
+		"name": "Luce pulsante minore",
+		"desc": "Un piccolo impulso di luce ti sfreccia intorno, riparando le crepe della barriera."
+	},
+	"magicmissile": {
+		"name": "Dardo magico"
+	},
+	"prismaticspray": {
+		"name": "Spruzzo prismatico",
+		"desc": "Linee di energia arcana danneggiano tutti i nemici."
+	},
+	"prismaticspray2": {
+		"name": "Spruzzo prismatico superiore",
+		"desc": "Linee di energia arcana colpiscono tutti i nemici."
+	},
+	"moveearth": {
+		"name": "Scaglia pietra",
+		"desc": "Lancia un sasso con la magia."
+	},
+	"slow1": {
+		"name": "Fango",
+		"desc": "Avvolge il bersaglio nel fango."
+	},
+	"mk_spirit": {
+		"name": "Richiama spirito",
+		"desc": "Evoca un piccolo spirito che ti protegga, anche solo per un attimo."
+	},
+	"mk_willowisp": {
+		"name": "Richiama fuoco fatuo",
+		"desc": "Evoca uno spirito di luce tremolante."
+	},
+	"lightbolt": {
+		"name": "Dardo di luce",
+		"desc": "Un piccolo dardo di luce solida."
+	},
+	"waterblast": {
+		"name": "Getto d'acqua",
+		"desc": "Un violento getto d'acqua."
+	},
+	"frostbolt": {
+		"name": "Dardo di gelo",
+		"desc": "Una scheggia di ghiaccio affilata."
+	},
+	"poisonward": {
+		"name": "Protezione dal veleno",
+		"desc": "Riduce l'efficacia dei veleni comuni."
+	},
+	"vinewhip": {
+		"name": "Frusta di rampicanti",
+		"desc": "Rampicanti sferzano dal terreno."
+	},
+	"mk_hobgoblin": {
+		"name": "Evoca hobgoblin",
+		"desc": "In combattimento, evoca un hobgoblin che combatta per te."
+	},
+	"mk_spider": {
+		"name": "Evoca ragno",
+		"desc": "Evoca un ragno che combatta per te."
+	},
+	"revive": {
+		"name": "Rianima",
+		"desc": "Riporta in vita un servitore umanoide o goblinoide debole."
+	},
+	"mk_unicorn": {
+		"name": "Evoca unicorno",
+		"desc": "In combattimento, evoca un unicorno che combatta per te."
+	},
+	"quicksand": {
+		"name": "Sabbie mobili",
+		"desc": "Ordina alla terra di inghiottire il nemico."
+	},
+	"fissure": {
+		"name": "Fenditura",
+		"desc": "Spacca la terra sotto i piedi del nemico."
+	},
+	"heal1": {
+		"name": "Luce sigillante",
+		"desc": "Cuciture di luce chiudono le tue ferite."
+	},
+	"gold_exploration": {
+		"name": "Pettine di vento",
+		"desc": "Usa raffiche di vento mirate per spazzare via detriti e rifiuti: esplorare diventa molto più redditizio."
+	},
+	"earthinsight": {
+		"name": "Senso della terra",
+		"desc": "Aumenta per un po' la tua naturale predisposizione per la terra."
+	},
+	"airinsight": {
+		"name": "Senso del vento",
+		"desc": "Aumenta per un po' la tua naturale predisposizione per l'aria."
+	},
+	"herbs_exploration": {
+		"name": "Istinto naturale",
+		"desc": "Affina l'olfatto per trovare più facilmente erbe da raccogliere."
+	},
+	"magebolt": {
+		"name": "Dardo del mago"
+	},
+	"knowledge_exploration": {
+		"name": "Comunione antica",
+		"desc": "Chiedi ai resti dei morti di trasmetterti ciò che sapevano in vita. Il raggio d'azione è piuttosto corto.",
+		"flavor": "Hai sentito qualcosa?"
+	},
+	"venom1": {
+		"name": "Tossina I"
+	},
+	"hex1": {
+		"name": "Maleficio dispettoso",
+		"desc": "Colpisci un nemico con un maleficio minore.",
+		"flavor": "Provoca dolore, sofferenza e una lieve indigestione."
+	},
+	"hex": {
+		"name": "Maleficio"
+	},
+	"jinx": {
+		"name": "Iettatura",
+		"desc": "Maledici un nemico con una serie di sfortune."
+	},
+	"dot_jinx1": {
+		"name": "Iettatura"
+	},
+	"speed1": {
+		"name": "Mulinello di polvere",
+		"desc": "Un vortice di vento ai tuoi piedi."
+	},
+	"dot_dustdevil1": {
+		"name": "Mulinello di polvere"
+	},
+	"speed2": {
+		"name": "Mulinello di polvere II",
+		"desc": "Un vortice di vento ai tuoi piedi."
+	},
+	"dot_dustdevil2": {
+		"name": "Mulinello di polvere"
+	},
+	"massjinx": {
+		"name": "Iettatura di massa",
+		"desc": "Maledici tutti i nemici con una serie di sfortune."
+	},
+	"dot_jinx2": {
+		"name": "Iettatura"
+	},
+	"guidestr": {
+		"name": "Colpo guidato"
+	},
+	"truestrike": {
+		"name": "Colpo sicuro"
+	},
+	"perfectstrike": {
+		"name": "Colpo perfetto"
+	},
+	"airburst": {
+		"name": "Scoppio"
+	},
+	"zap": {
+		"name": "Scossa",
+		"desc": "Una scossa elettrica ti salta dalle dita."
+	},
+	"elec1": {
+		"name": "Fulmine",
+		"desc": "Un arco di fulmine lampeggia dal cielo.",
+		"flavor": "Shazaaam?"
+	},
+	"elec2": {
+		"name": "Doppio colpo",
+		"desc": "Due archi di fulmine lampeggiano dal cielo.",
+		"flavor": "A volte il fulmine colpisce due volte."
+	},
+	"elec3": {
+		"name": "Colpo di tuono",
+		"desc": "Una tempesta di fulmini accecante."
+	},
+	"gems_exploration": {
+		"name": "Risonanza delle gemme",
+		"desc": "Usa la tua conoscenza della terra per trovare le gemme preziose dalla loro risonanza.",
+		"flavor": "Ehi-ho, ehi-ho."
+	},
+	"mk_apiary": {
+		"name": "Alveare di Dbulm",
+		"desc": "In combattimento, evoca un'ape molto arrabbiata che combatta per te.",
+		"flavor": "Apiii."
+	},
+	"starfall": {
+		"name": "Pioggia di stelle",
+		"desc": "Al cielo non si sfugge."
+	},
+	"stoneskin": {
+		"name": "Pelle di pietra"
+	},
+	"copperskin": {
+		"name": "Pelle di rame",
+		"desc": "Indurisce la tua pelle."
+	},
+	"ironskin": {
+		"name": "Pelle di ferro",
+		"desc": "Indurisce la tua pelle."
+	},
+	"steelskin": {
+		"name": "Pelle d'acciaio",
+		"desc": "Indurisce la tua pelle."
+	},
+	"adamantshell": {
+		"name": "Guscio adamantino",
+		"desc": "La tua pelle diventa adamantina."
+	},
+	"tremor": {
+		"name": "Scossa sismica",
+		"desc": "La terra trema sotto i piedi dei tuoi nemici."
+	},
+	"quake": {
+		"name": "Terremoto",
+		"desc": "La terra trema al tuo comando."
+	},
+	"resistparalysis": {
+		"name": "Resisti alla paralisi",
+		"desc": "Mantieni le membra sciolte."
+	},
+	"resistsilence": {
+		"name": "Resisti al silenzio",
+		"desc": "Mantieni la mente attiva e vigile."
+	},
+	"abundance": {
+		"name": "Abbondanza",
+		"desc": "Mentre cammini, ti spuntano erbe tutt'intorno."
+	},
+	"venom2": {
+		"name": "Tossina II"
+	},
+	"hightide": {
+		"name": "Alta marea",
+		"desc": "Allaga il campo di battaglia."
+	},
+	"forceten": {
+		"name": "Forza dieci",
+		"desc": "La tempesta prima della quiete.",
+		"flavor": "Forza senza forma."
+	},
+	"calming": {
+		"name": "Mormorii calmanti",
+		"desc": "Sussurri nel vento calmano la tua mente agitata."
+	},
+	"soothing": {
+		"name": "Brezza lenitiva",
+		"desc": "Un vento leggero ti calma i nervi."
+	},
+	"quickening_melody": {
+		"name": "Melodia accelerante",
+		"desc": "Una melodia magica che accelera il passo di tutti."
+	},
+	"luminescent_enchantment": {
+		"name": "Incanto luminescente",
+		"desc": "Evoca uno sciame vorticante di luci danzanti che si attaccano a tutti."
+	},
+	"glimmering_aura": {
+		"name": "Aura scintillante",
+		"desc": "Trasforma una gemma in una fonte di luce temporanea."
+	},
+	"eclipsing_desolate_destinies": {
+		"name": "Eclissi di destini desolati",
+		"desc": "Riempi la mente di un nemico con visioni di destini orribili, costringendolo a fare i conti con la sua fine imminente."
+	},
+	"clarity": {
+		"name": "Lucidità",
+		"desc": "Libera te stesso o un alleato da un incanto."
+	},
+	"bolstering_hope": {
+		"name": "Speranza rinvigorente",
+		"desc": "Diffondi con dolcezza l'essenza di aspirazioni piene di speranza nelle menti altrui."
+	},
+	"aura_of_benevolence": {
+		"name": "Aura di benevolenza",
+		"desc": "Usa la tua forza vitale per creare un'aura benefica che risana ferite e spirito dei tuoi alleati."
+	},
+	"waterregen1": {
+		"name": "Fiume risanatore minore",
+		"desc": "Acque purificatrici ti scorrono addosso, riparando lentamente la barriera."
+	},
+	"waterregen2": {
+		"name": "Fiume risanatore",
+		"desc": "Acque purificatrici ti scorrono addosso, riparando lentamente la barriera."
+	},
+	"waterregen3": {
+		"name": "Fiume risanatore superiore",
+		"desc": "Acque purificatrici ti travolgono, riparando rapidamente la barriera."
+	},
+	"natureheal1": {
+		"name": "Fioritura della vita minore",
+		"desc": "Energie selvagge ti attraversano, chiudendo lentamente le ferite prima di liberare una scarica di energia curativa."
+	},
+	"natureheal2": {
+		"name": "Fioritura della vita",
+		"desc": "Energie selvagge ti percorrono, ricucendo le ferite e poi liberando una rapida scarica curativa."
+	},
+	"etherealness1": {
+		"name": "Eterealità minore",
+		"desc": "Una parziale intangibilità che protegge dagli attacchi fisici."
+	},
+	"etherealness2": {
+		"name": "Eterealità",
+		"desc": "Più potente della precedente, protegge meglio dalle armi dei nemici."
+	},
+	"spiritconfuse": {
+		"name": "Spiriti confondenti",
+		"desc": "Confonde la mente del bersaglio."
+	},
+	"confuse": {
+		"name": "Confuso"
+	},
+	"mk_snek": {
+		"name": "Evoca serpente arcano",
+		"desc": "In combattimento, evoca un serpente arcano che combatta per te."
+	},
+	"mk_prism": {
+		"name": "Evoca prisma fulminante",
+		"desc": "In combattimento, crea un prisma fulminante che distrugga i nemici."
+	},
+	"mk_hero_ancestor": {
+		"name": "Evoca antenato eroico",
+		"desc": "In combattimento, evoca un eroe antenato che ti difenda."
+	},
+	"mk_frostgiant": {
+		"name": "Evoca gigante del gelo",
+		"desc": "In combattimento, evoca un gigante del gelo che combatta per te."
+	},
+	"mon_mk_stingybee": {
+		"name": "Genera api"
+	},
+	"mk_phoenix": {
+		"name": "Evoca fenice",
+		"desc": "In combattimento, evoca una fenice che combatta per te."
+	},
+	"mk_sandmite": {
+		"name": "Evoca acaro delle sabbie",
+		"desc": "In combattimento, evoca un acaro delle sabbie che combatta per te."
+	},
+	"mon_dig": {
+		"name": "Scava"
+	},
+	"mk_shadow": {
+		"name": "Condensa l'ombra",
+		"desc": "Anima la tua ombra per avere un alleato affidabile. Una mossa rischiosa."
+	},
+	"mk_painrune": {
+		"name": "Evoca runa dell'agonia",
+		"desc": "Evoca una runa di pura sofferenza. Il suo potere oscuro non distingue tra amici e nemici."
+	},
+	"mk_nova": {
+		"name": "Evoca nova",
+		"desc": "Evoca come alleato un'incarnazione della luce estrema."
+	},
+	"mk_black_hole": {
+		"name": "Evoca buco nero",
+		"desc": "Evoca come alleato un'incarnazione dell'ombra estrema."
+	},
+	"reclaim_power": {
+		"name": "Riprendi il potere",
+		"desc": "Sacrifica il servitore con meno vita in proporzione per potenziare tutti gli altri. Tranquillo, le evocazioni sono solo simulacri di mana.",
+		"flavor": "Basta non usarlo su servitori non evocati, d'accordo? D'accordo."
+	},
+	"absorb_minion": {
+		"name": "Assorbi evocazione",
+		"desc": "Sacrifica il servitore con più vita per curarti. Ricorda, le evocazioni sono solo simulacri di mana.",
+		"flavor": "Basta non usarlo su servitori non evocati, d'accordo? D'accordo."
+	},
+	"conjure_minion_armor": {
+		"name": "Evoca armatura per servitori",
+		"desc": "Evoca un'armatura per i tuoi preziosi servitori."
+	},
+	"conjure_stone_barrier": {
+		"name": "Evoca barriera di pietra",
+		"desc": "Evoca un muro di pietra per proteggerti."
+	},
+	"conjure_beartrap": {
+		"name": "Evoca tagliola",
+		"desc": "Evoca una tagliola per mutilare qualcuno."
+	},
+	"illusiondance": {
+		"name": "Danza illusoria",
+		"desc": "Una danza sconcertante che ti fa sembrare in più posti contemporaneamente."
+	},
+	"superposition": {
+		"name": "Sovrapposizione",
+		"desc": "Questa ti fa davvero spostare tra più posti contemporaneamente.",
+		"flavor": "O stai solo rotolando alla velocità del suono?"
+	},
+	"stealdodge": {
+		"name": "Ruba la fortuna",
+		"desc": "Prenditi la fortuna del tuo nemico."
+	},
+	"toonphysics": {
+		"name": "Fisica di comodo",
+		"desc": "Altera la realtà per rendere irrilevanti certe ferite.",
+		"flavor": "Il fuoco lascia solo uno strato di fuliggine. Il corpo rimbalza dopo gli urti. I buchi si richiudono da soli."
+	},
+	"chaosbolt": {
+		"name": "Dardo del caos",
+		"desc": "Una breve scarica di magia che destabilizza qualsiasi cosa tocchi."
+	},
+	"chaoswave": {
+		"name": "Onda del caos",
+		"desc": "Le ricerche suggeriscono che ai tuoi nemici non piace avere pezzi scambiati a caso."
+	},
+	"chaosblast": {
+		"name": "Esplosione del caos",
+		"desc": "Un assalto di caos sommerge il nemico."
+	},
+	"chaosstorm": {
+		"name": "Tempesta del caos",
+		"desc": "Hai imparato a scambiare pezzi tra esseri viventi e cose inanimate."
+	},
+	"unmake": {
+		"name": "Disfa",
+		"desc": "Il peso della tua volontà macina via gli avversari."
+	},
+	"chaosworld": {
+		"name": "Mondo del caos",
+		"desc": "Gli elementi si invertono. Terra e cielo danzano. Le raffiche ululano e i frammenti tagliano.",
+		"flavor": "Che tutti intravedano com'era prima dell'inizio."
+	},
+	"petroleumdouse": {
+		"name": "Cospargi di petrolio",
+		"desc": "Rendi un nemico più vulnerabile alle fiamme.",
+		"flavor": "Per quando non hai la pazienza di scaldare catrame e piume."
+	},
+	"invertelements": {
+		"name": "Inversione elementale",
+		"desc": "Inverti il ciclo degli elementi naturali nel bersaglio, rendendolo vulnerabile a essi."
+	},
+	"invertesoterics": {
+		"name": "Inversione esoterica",
+		"desc": "Inverti il ciclo degli elementi esoterici nel bersaglio, rendendolo vulnerabile a essi."
+	},
+	"invertphysical": {
+		"name": "Inversione fisica",
+		"desc": "Inverti la regolazione della materia nel bersaglio, rendendolo vulnerabile agli attacchi fisici."
+	},
+	"invertreality": {
+		"name": "Inversione della realtà",
+		"desc": "Inverti le leggi della realtà nel bersaglio, rendendolo vulnerabile al caos."
+	},
+	"debilitate": {
+		"name": "Debilita",
+		"desc": "Indebolisci il concetto stesso del nemico quel tanto che basta da renderlo non più immune agli attacchi."
+	},
+	"chaosconfuse": {
+		"name": "Follia caotica",
+		"desc": "Il caos rende impossibile ragionare."
+	},
+	"stickygum": {
+		"name": "Scherzo della gomma da masticare",
+		"desc": "Fai inciampare i nemici.",
+		"flavor": "Doppio gusto: incolla entrambi i piedi al suolo e raddoppia il divertimento."
+	},
+	"randomizearmor": {
+		"name": "Rimescola armature",
+		"desc": "Riordina a caso le difese dei nemici.",
+		"flavor": "Uno spallaccio non serve a niente indossato come una corona."
+	},
+	"newfaceheal": {
+		"name": "Facioplastica",
+		"desc": "Sostituisci la carne ferita.",
+		"flavor": "Per molti sarebbe una ferita deturpante. Per me è solo un fastidio."
+	},
+	"starbolt": {
+		"name": "Dardo stellare",
+		"desc": "Una debole proiezione di energia astrale. Forse faresti meglio dedicandoti del tutto allo studio delle stelle."
+	},
+	"astrology": {
+		"name": "Astrologia",
+		"desc": "Prendi in prestito un po' dell'influsso di una stella. Forse faresti meglio dedicandoti del tutto allo studio delle stelle."
+	},
+	"manaveil": {
+		"name": "Velo di mana",
+		"desc": "Ripristina la barriera con un'ondata di energia arcana"
+	},
+	"manasanctuary": {
+		"name": "Santuario di mana",
+		"desc": "Ripristina la barriera con un torrente immenso di energia arcana"
+	},
+	"mk_mirror_image": {
+		"name": "Evoca immagine speculare",
+		"desc": "Evoca un'illusione a tua immagine per distrarre i nemici.",
+		"flavor": "Cerca di non ammirarla troppo a lungo."
+	},
+	"venom": {
+		"name": "Tossina"
+	},
+	"newt": {
+		"name": "Tritone",
+		"flavor": "Sgusciante."
+	},
+	"kakapo": {
+		"name": "Kakapo",
+		"flavor": "Meglio lasciarlo stare. È una specie protetta."
+	},
+	"wisp": {
+		"name": "Spiritello",
+		"desc": "Un filo d'aria spettrale."
+	},
+	"gremlin": {
+		"name": "Gremlin",
+		"flavor": "Na-na-na-na-Na-na Na-na-na-na-Na-na..."
+	},
+	"twikman": {
+		"name": "Twik-Man",
+		"desc": "Un minuscolo umanoide feroce in groppa a una libellula."
+	},
+	"bat": {
+		"name": "Pipistrello"
+	},
+	"lgmouse": {
+		"name": "Topo grosso"
+	},
+	"stingybee": {
+		"name": "Ape pungente"
+	},
+	"bigstone": {
+		"name": "Pietrone"
+	},
+	"cave_bigstone": {
+		"name": "Vena scoperta"
+	},
+	"gardengnome": {
+		"name": "Nano da giardino",
+		"desc": "Nano da giardino, varietà standard."
+	},
+	"paralyze": {
+		"name": "Paralisi"
+	},
+	"homunculus": {
+		"name": "Homunculus",
+		"desc": "Dev'essere scappato dal suo barattolo."
+	},
+	"jackal": {
+		"name": "Sciacallo",
+		"desc": "Sono furbetti."
+	},
+	"lgsnail": {
+		"name": "Lumaca grossa"
+	},
+	"lgrat": {
+		"name": "Ratto grosso"
+	},
+	"lgbird": {
+		"name": "Uccello arrabbiato"
+	},
+	"lgsnake": {
+		"name": "Serpente grosso",
+		"desc": "Velenosissimo."
+	},
+	"lgsnake_venom": {
+		"name": "Tossina"
+	},
+	"cavesnake": {
+		"name": "Serpente bianco",
+		"desc": "Scintillante e velenoso."
+	},
+	"cavesnake_venom": {
+		"name": "Tossina"
+	},
+	"cave_shrooms": {
+		"name": "Funghi luminosi",
+		"desc": "Un piccolo gruppo di funghi luminosi."
+	},
+	"cave_shrooms_rat": {
+		"name": "Ratto fungino",
+		"desc": "Un grosso ratto coperto di spore luminose."
+	},
+	"ratskeleton": {
+		"name": "Ratto scheletrico",
+		"desc": "Persino i ratti morti sono un problema..."
+	},
+	"raven": {
+		"name": "Corvo",
+		"flavor": "Come una scrivania."
+	},
+	"wombat": {
+		"name": "Vombato",
+		"desc": "Se ne va in giro a vombateggiare."
+	},
+	"coyote": {
+		"name": "Coyote"
+	},
+	"hawk": {
+		"name": "Falco"
+	},
+	"willowisp": {
+		"name": "Fuoco fatuo",
+		"desc": "Una sfera di luce scintillante."
+	},
+	"warthog": {
+		"name": "Facocero"
+	},
+	"mutantrat": {
+		"name": "Ratto mutante"
+	},
+	"skeleton": {
+		"name": "Scheletro",
+		"desc": "Sembra che gli manchino tutte le parti carnose."
+	},
+	"badexperiment": {
+		"name": "Esperimento fallito",
+		"desc": "A quanto pare un esperimento arcano perduto da tempo, con una mente tutta sua. Non sembra amichevole."
+	},
+	"ratking": {
+		"name": "Re dei ratti"
+	},
+	"m_scarab": {
+		"name": "Scarabeo",
+		"desc": "Un enorme scarabeo cangiante con un corno sporgente."
+	},
+	"goblin": {
+		"name": "Goblin"
+	},
+	"gobwarrior": {
+		"name": "Guerriero goblin"
+	},
+	"gobpriest": {
+		"name": "Sciamano goblin",
+		"desc": "Coperto da capo a piedi di pelli d'animale.",
+		"flavor": "Cerca di predire un mal di testa nel tuo futuro"
+	},
+	"gobshaman": {
+		"name": "Sciamano goblin",
+		"desc": "Un goblin con rozzi totem magici che lancia protezioni e maledizioni.",
+		"flavor": "Le maledizioni sembrano più verbali che magiche"
+	},
+	"totem_gaze": {
+		"name": "Sguardo del totem"
+	},
+	"gobchief": {
+		"name": "Capo goblin"
+	},
+	"gobchief2": {
+		"name": "Anziano capo goblin",
+		"desc": "Il cugino più vecchio del capo goblin che hai trovato ai margini del bosco di Treffil",
+		"extdesc": "E sembra anche più arrabbiato"
+	},
+	"gobchamp": {
+		"name": "Campione goblin"
+	},
+	"gobking": {
+		"name": "Re dei goblin",
+		"flavor": "Mi ricordi il bambino."
+	},
+	"warg": {
+		"name": "Warg"
+	},
+	"giantspider": {
+		"name": "Ragno gigante"
+	},
+	"kobold": {
+		"name": "Coboldo",
+		"flavor": "Tu non prendere candela!"
+	},
+	"orc": {
+		"name": "Orco",
+		"flavor": "Per l'Orda!"
+	},
+	"orcpriest": {
+		"name": "Sciamano orco"
+	},
+	"orcchief": {
+		"name": "Capotribù orco",
+		"desc": "L'orco più forte di tutta la tribù."
+	},
+	"zombie": {
+		"name": "Zombi",
+		"desc": "Un cadavere lento e in putrefazione."
+	},
+	"vulture": {
+		"name": "Avvoltoio"
+	},
+	"cutpurse": {
+		"name": "Borseggiatore",
+		"desc": "Vuole rubarti la roba."
+	},
+	"elf": {
+		"name": "Elfo",
+		"desc": "Così agile. Così aggraziato."
+	},
+	"slinger": {
+		"name": "Fromboliere hobbit",
+		"flavor": "Quanto male potrà mai fare con una semplice fionda?"
+	},
+	"direbat": {
+		"name": "Pipistrello feroce",
+		"desc": "Questo sì che è un pipistrello grosso."
+	},
+	"direrat": {
+		"name": "Ratto feroce",
+		"desc": "Occhi rossi... questa è nuova."
+	},
+	"scrapling": {
+		"name": "Rottamino",
+		"desc": "Una creaturina fatta di rottami metallici a caso, animata da energia magica residua",
+		"flavor": "Sorprendentemente veloce, ma fragile"
+	},
+	"eel": {
+		"name": "Anguilla scintillante",
+		"desc": "Così sgusciante.",
+		"flavor": "L'acqua intorno a lei diventa piccante"
+	},
+	"piranha": {
+		"name": "Banco di piranha",
+		"desc": "Morde."
+	},
+	"jellyfish": {
+		"name": "Sciame di meduse",
+		"flavor": "Non toccare."
+	},
+	"icewalker": {
+		"name": "Camminatore dei ghiacci",
+		"desc": "Si dice che chi muore sulle vette gelide vaghi per i passi in cerca di mortali da portare con sé."
+	},
+	"ranger": {
+		"name": "Ranger",
+		"desc": "I ranger non sono molto bravi con la gente."
+	},
+	"highelf": {
+		"name": "Alto elfo",
+		"desc": "Gli altri elfi sono come neonati di fronte ai loro anziani parenti."
+	},
+	"highranger": {
+		"name": "Ranger di Thangmor",
+		"desc": "Tutti i ranger viaggiano lontano. Alcuni più degli altri."
+	},
+	"eledin": {
+		"name": "Eledin Arcoforte",
+		"desc": "Quando Tenwick disse a Eledin che le brughiere di Ettin non si potevano attraversare in sicurezza, il ranger prese l'arco e si diresse a est."
+	},
+	"gildella": {
+		"name": "Gildella la Spensierata",
+		"desc": "L'elfa Gildella vagava per le brughiere di Ettin da secoli quando Eledin incrociò per la prima volta la sua strada. Da allora la loro strada è la stessa."
+	},
+	"thrall": {
+		"name": "Schiavo",
+		"desc": "Uno non è un gran problema. Cento sì."
+	},
+	"bandit": {
+		"name": "Brigante",
+		"desc": "Vuole rubarti la roba."
+	},
+	"electriceel": {
+		"name": "Anguilla elettrica",
+		"desc": "Così sgusciante."
+	},
+	"orcwarrior": {
+		"name": "Guerriero orco"
+	},
+	"hobgoblin": {
+		"name": "Hobgoblin"
+	},
+	"snek": {
+		"name": "Serpente arcano",
+		"desc": "Fedelissimo quando è evocato con la magia.",
+		"flavor": "Non toccargli il naso."
+	},
+	"constrict": {
+		"name": "Stritola"
+	},
+	"envenomate": {
+		"name": "Avvelena"
+	},
+	"snek_venom": {
+		"name": "Tossina"
+	},
+	"barracuda": {
+		"name": "Grande barracuda",
+		"desc": "Morde."
+	},
+	"giantcentipede": {
+		"name": "Millepiedi gigante",
+		"desc": "Strisciante e inquietante."
+	},
+	"centipede_venom": {
+		"name": "Tossina"
+	},
+	"wolf": {
+		"name": "Lupo"
+	},
+	"leech": {
+		"name": "Sanguisuga",
+		"desc": "Una sanguisuga che succhia sangue."
+	},
+	"slime": {
+		"name": "Melma",
+		"desc": "Nella sua... 'pancia'? vedi ossa e gioielli non digeriti. Che schifo.",
+		"flavor": "Bleah, non prova nemmeno a mantenere una forma, schizza acido dappertutto."
+	},
+	"corpse": {
+		"name": "Cadavere gonfio"
+	},
+	"banditlord": {
+		"name": "Signore dei briganti",
+		"desc": "Armato, agile e letale. Le sue borse sono di certo piene fino all'orlo.",
+		"flavor": "Tutto il tuo bottino appartiene a lui."
+	},
+	"ghoul": {
+		"name": "Ghoul"
+	},
+	"mechswordsman": {
+		"name": "Spadaccino meccanico",
+		"desc": "Resistente, ma non molto bravo nel suo lavoro."
+	},
+	"crab": {
+		"name": "Granchio zampettante",
+		"desc": "Un enorme granchio che zampetta."
+	},
+	"crocodile": {
+		"name": "Coccodrillo",
+		"flavor": "Sono selvaggi!"
+	},
+	"snowleopard": {
+		"name": "Leopardo delle nevi"
+	},
+	"minotaur": {
+		"name": "Minotauro"
+	},
+	"werewolf": {
+		"name": "Lupo mannaro"
+	},
+	"lion": {
+		"name": "Leone"
+	},
+	"harpy": {
+		"name": "Arpia",
+		"desc": "Non sembra arpiamente felice di vederti."
+	},
+	"drunkenboxer": {
+		"name": "Pugile ubriaco",
+		"desc": "Questo monaco ha bevuto un po' troppo..."
+	},
+	"imp": {
+		"name": "Diavoletto",
+		"desc": "Piccoli bastardi demoniaci."
+	},
+	"lgspider": {
+		"name": "Ragno grosso",
+		"desc": "Non capisci se ha fame. O cosa mangi un ragno grande come un cane."
+	},
+	"spider_venom": {
+		"name": "Tossina"
+	},
+	"vampirebat": {
+		"name": "Pipistrello vampiro",
+		"desc": "Vuole zucchiarti il zangue."
+	},
+	"sandmite": {
+		"name": "Acaro delle sabbie",
+		"desc": "Parassiti giganti delle dune."
+	},
+	"vrrek": {
+		"name": "Vrrek",
+		"desc": "Uno spazzino intelligente con le fattezze di un avvoltoio.",
+		"flavor": "Vrrek è il suono di quasi tutte le loro parole."
+	},
+	"callodiper": {
+		"name": "Callodiper",
+		"desc": "Le loro mani a globo brillano di una luce pallida e ultraterrena.",
+		"flavor": "Si dice che si nutrano di oscurità."
+	},
+	"direwolf": {
+		"name": "Lupo feroce"
+	},
+	"wight": {
+		"name": "Spettro"
+	},
+	"doppelganger": {
+		"name": "Doppelganger",
+		"desc": "Che bel ragazzo!"
+	},
+	"ghost": {
+		"name": "Fantasma",
+		"flavor": "Bu!"
+	},
+	"ghost2": {
+		"name": "Fantasma",
+		"flavor": "Buuuuuu!"
+	},
+	"salamander": {
+		"name": "Salamandra"
+	},
+	"giantsnake": {
+		"name": "Serpente gigante",
+		"desc": "Per niente velenoso."
+	},
+	"bugbear": {
+		"name": "Bugbear"
+	},
+	"evilpriest": {
+		"name": "Sacerdote malvagio",
+		"desc": "Adora il male."
+	},
+	"blasphemer": {
+		"name": "Blasfema",
+		"desc": "Urla oscenità nere."
+	},
+	"m_hierophant": {
+		"name": "Ierofante malvagio",
+		"desc": "Capo di una congregazione malvagia"
+	},
+	"palus": {
+		"name": "Palus il Peccatore",
+		"desc": "Palus era un semplice dilettante prima di dissotterrare i resti di un cavaliere dhrozeno. Ora guida i sacerdoti dei Tumuli."
+	},
+	"magicblade": {
+		"name": "Lama magica",
+		"desc": "Galleggia lì e basta..."
+	},
+	"bear": {
+		"name": "Orso",
+		"desc": "Adesso è arrabbiato!!!"
+	},
+	"ghast": {
+		"name": "Ghast"
+	},
+	"berserker": {
+		"name": "Berserker",
+		"flavor": "Devi... ballare."
+	},
+	"quasit": {
+		"name": "Quasit",
+		"desc": "Come un avvoltoio umanoide demoniaco."
+	},
+	"greaterzombie": {
+		"name": "Zombi superiore",
+		"desc": "Si è mangiato tutti gli zombi più piccoli."
+	},
+	"shriekingeel": {
+		"name": "Anguilla urlante",
+		"desc": "Un'anguilla gigante con denti a lama e uno strillo terrificante."
+	},
+	"dwarp": {
+		"name": "Dwarp",
+		"desc": "Il suo corpo viola e contorto si nasconde nelle fessure più piccole.",
+		"flavor": "Un dwarp sente il gocciolio dell'acqua attraverso trenta metri di roccia."
+	},
+	"ogre": {
+		"name": "Ogre",
+		"flavor": "Ti sei mai chiesto come sarebbero gli orchi se fossero tre volte più grandi?"
+	},
+	"ogrewarrior": {
+		"name": "Guerriero ogre",
+		"flavor": "Ti sei mai chiesto come sarebbero gli ogre se fossero due volte più forti?"
+	},
+	"ogrechief": {
+		"name": "Capo degli ogre",
+		"flavor": "Ti sei mai chiesto come sarebbero gli ettin se guidassero una tribù per anni?"
+	},
+	"frixie": {
+		"name": "Frixie",
+		"desc": "Una fata cattiva dal carattere gelido."
+	},
+	"claygolem": {
+		"name": "Golem d'argilla",
+		"desc": "Un tipetto massiccio, ma lentissimo.",
+		"flavor": "Ti ho fatto con l'argilla..."
+	},
+	"direcrocodile": {
+		"name": "Coccodrillo feroce"
+	},
+	"spiderqueen": {
+		"name": "Regina dei ragni"
+	},
+	"ettin": {
+		"name": "Ettin",
+		"flavor": "Ti sei mai chiesto come sarebbero i guerrieri ogre con il doppio delle teste? E con la magia?"
+	},
+	"shark": {
+		"name": "Squalo",
+		"desc": "Morde."
+	},
+	"shade": {
+		"name": "Ombra"
+	},
+	"stalker": {
+		"name": "Inseguitore invisibile",
+		"desc": "Non vedi niente."
+	},
+	"m_druid": {
+		"name": "Druido",
+		"desc": "Fervente della natura."
+	},
+	"steelgolem": {
+		"name": "Golem d'acciaio",
+		"desc": "In questa creazione sono finiti magia e materiali molto più raffinati: lo vedi rotolare veloce di qua e di là"
+	},
+	"masterswordsman": {
+		"name": "Maestro spadaccino",
+		"flavor": "Cerca un uomo con sei dita."
+	},
+	"pegasus": {
+		"name": "Pegaso",
+		"desc": "È un unicorno con le ali e senza corno."
+	},
+	"earthelemental": {
+		"name": "Elementale della terra",
+		"desc": "Come si combatte la terra?"
+	},
+	"airelemental": {
+		"name": "Elementale dell'aria",
+		"desc": "Dev'essere stato il vento"
+	},
+	"stonegolem": {
+		"name": "Golem di pietra",
+		"desc": "La pietra della testa è collegata alla... pietra della schiena."
+	},
+	"unicorn": {
+		"name": "Unicorno",
+		"desc": "Il suo corno è pieno di magia."
+	},
+	"vampire": {
+		"name": "Vampiro",
+		"desc": "Varietà standard, succhiasangue."
+	},
+	"wraith": {
+		"name": "Spettro nero",
+		"desc": "Una forma nera e spettrale."
+	},
+	"magicmirror": {
+		"name": "Specchio magico"
+	},
+	"phoenix": {
+		"name": "Fenice",
+		"desc": "È più fuoco che uccello."
+	},
+	"iceelemental": {
+		"name": "Elementale del ghiaccio",
+		"desc": "Cosa c'è di così spaventoso in un mucchio di ghiaccioli?"
+	},
+	"roc": {
+		"name": "Giovane roc",
+		"desc": "Un terrore alato di fama leggendaria.",
+		"extdesc": "Questo sembra piuttosto giovane."
+	},
+	"roc2": {
+		"name": "Roc",
+		"desc": "Un terrore alato di fama leggendaria."
+	},
+	"incubus": {
+		"name": "Incubo",
+		"desc": "Su quegli addominali potresti far rimbalzare una moneta."
+	},
+	"medusa": {
+		"name": "Medusa",
+		"desc": "Un po' bruttina."
+	},
+	"orcchampion": {
+		"name": "Campione orco",
+		"desc": "Un campione tra gli orchi."
+	},
+	"direbear": {
+		"name": "Orso feroce",
+		"desc": "Adesso è ancora più arrabbiato!!!"
+	},
+	"undeadhorror": {
+		"name": "Orrore non morto",
+		"desc": "Devi smettere di guardarlo prima di impazzire."
+	},
+	"dullahan": {
+		"name": "Dullahan",
+		"desc": "Non ha la testa. Ma tu sì."
+	},
+	"naga": {
+		"name": "Naga",
+		"desc": "Dalla vita in su non sembra così male."
+	},
+	"naga_venom": {
+		"name": "Tossina"
+	},
+	"poltergeist": {
+		"name": "Poltergeist",
+		"desc": "Solo gli oggetti che ti volano verso la testa tradiscono la sua presenza."
+	},
+	"fireelemental": {
+		"name": "Elementale del fuoco",
+		"desc": "Troppo caldo per avvicinarsi."
+	},
+	"lightelem": {
+		"name": "Elementale della luce",
+		"desc": "Troppo luminoso per guardarlo.",
+		"flavor": "I miei occhiiii!!!!"
+	},
+	"cavetroll": {
+		"name": "Troll delle caverne",
+		"flavor": "Hanno un troll delle caverne..."
+	},
+	"irongolem": {
+		"name": "Golem di ferro",
+		"desc": "Si muove con passi pesanti e rimbombanti."
+	},
+	"succubus": {
+		"name": "Succube",
+		"flavor": "Oh, mamma!"
+	},
+	"drunkenmaster": {
+		"name": "Maestro ubriaco",
+		"flavor": "Maestro Wong Fei-Hung."
+	},
+	"yeti": {
+		"name": "Yeti",
+		"flavor": "Non hai ancora visto niente."
+	},
+	"lightningelemental": {
+		"name": "Elementale del fulmine",
+		"flavor": "Ti si rizzano tutti i peli."
+	},
+	"mindslayer": {
+		"name": "Uccisore di menti",
+		"desc": "Ti lecca il cervello con la mente."
+	},
+	"lesserwyrm": {
+		"name": "Wyrm minore",
+		"desc": "Un incrocio tra un verme e un drago."
+	},
+	"basilisk": {
+		"name": "Basilisco",
+		"desc": "Una grossa lucertola dal morso pietrificante."
+	},
+	"m_cordyceps": {
+		"name": "Cordyceps",
+		"desc": "Un fungo contorto soffoca l'aria di spore."
+	},
+	"m_stranglevine": {
+		"name": "Rampicante strangolatore",
+		"desc": "Viticci contorti cercano di intrappolare prede fresche."
+	},
+	"stranglingvine": {
+		"name": "Strangolamento"
+	},
+	"entangle": {
+		"name": "Impigliato"
+	},
+	"cockatrice": {
+		"name": "Coccatrice",
+		"desc": "Lo sguardo della coccatrice è morte."
+	},
+	"basilisk2": {
+		"name": "Basilisco superiore",
+		"desc": "Un'enorme lucertola dal morso pietrificante."
+	},
+	"hillgiant": {
+		"name": "Gigante delle colline",
+		"desc": "Ne hai visti di più grossi."
+	},
+	"troll": {
+		"name": "Troll",
+		"flavor": "Tro lo lo."
+	},
+	"vampiremaster": {
+		"name": "Maestro vampiro",
+		"desc": "Ha fatto carriera tra i vampiri e ora ha una covata tutta sua."
+	},
+	"desillaconcubine": {
+		"name": "Concubina di Desilla",
+		"desc": "Una devota seguace della maga Desilla."
+	},
+	"firegolem": {
+		"name": "Golem di fuoco",
+		"desc": "Creato solo con il miglior flogisto."
+	},
+	"grimstalk": {
+		"name": "Grimstalk",
+		"desc": "Un demone di legno con dita come lame."
+	},
+	"valkyrie": {
+		"name": "Valchiria",
+		"flavor": "Ti porterà nel Valhalla."
+	},
+	"trow": {
+		"name": "Trow",
+		"desc": "Un altissimo gigante di pietra.",
+		"flavor": "Avresti dovuto stare lontano dalla Spina delle nuvole."
+	},
+	"gryffon": {
+		"name": "Grifone",
+		"desc": "Corpo di leone. Testa di aquila gigante."
+	},
+	"bloodgolem": {
+		"name": "Golem di sangue",
+		"desc": "Una creatura di puro sangue."
+	},
+	"manticore": {
+		"name": "Manticora"
+	},
+	"bogwitch": {
+		"name": "Strega della palude",
+		"desc": "Una strega crudele nelle acque della Grande Palude."
+	},
+	"skellord": {
+		"name": "Signore degli scheletri",
+		"desc": "Sono rubini quelli nei suoi occhi?"
+	},
+	"ent": {
+		"name": "Ent",
+		"flavor": "In giro in cerca di entesse."
+	},
+	"wyvern": {
+		"name": "Viverna",
+		"desc": "Non è un drago.",
+		"flavor": "Tranne per il fatto che ti uccide come farebbe un vero drago."
+	},
+	"wyvern2": {
+		"name": "Viverna feroce"
+	},
+	"jabberwocky": {
+		"name": "Ciciarampa"
+	},
+	"greendragon": {
+		"name": "Drago verde",
+		"desc": "Il solito drago verde."
+	},
+	"sandwyrm": {
+		"name": "Wyrm delle sabbie",
+		"desc": "Il terrore dei deserti."
+	},
+	"beholder": {
+		"name": "Beholder",
+		"desc": "Ti vedeeeee."
+	},
+	"angel": {
+		"name": "Angelo",
+		"desc": "Ha le ali e un'aureola di luce."
+	},
+	"m_lich": {
+		"name": "Lich",
+		"desc": "Una volta era un mago."
+	},
+	"demon": {
+		"name": "Demone"
+	},
+	"cyclops": {
+		"name": "Ciclope"
+	},
+	"reddragon": {
+		"name": "Drago rosso"
+	},
+	"behemoth": {
+		"name": "Behemoth",
+		"desc": "Che vitalità incredibile.",
+		"flavor": "Molto wow"
+	},
+	"vampirelord": {
+		"name": "Signore dei vampiri",
+		"desc": "I maestri vampiri sono i suoi tirapiedi."
+	},
+	"frostgiant": {
+		"name": "Gigante del gelo"
+	},
+	"m_lichlord": {
+		"name": "Signore dei lich",
+		"desc": "Una volta era un mago."
+	},
+	"mithrilgolem": {
+		"name": "Golem di mithril",
+		"desc": "Varrebbe una fortuna, se solo riuscissi ad ammaccarlo."
+	},
+	"ancientvampire": {
+		"name": "Vampiro antico"
+	},
+	"mon_leviathan": {
+		"name": "Leviatano",
+		"desc": "Una montagna si muove nelle profondità del mare."
+	},
+	"balrog": {
+		"name": "Balrog",
+		"flavor": "Servirebbe volentieri Morgoth, se finisse da quelle parti."
+	},
+	"archon": {
+		"name": "Arconte",
+		"desc": "Ha le ali e un'aureola di luce.",
+		"flavor": "E altre ali e un'altra aureola...",
+		"extdesc": "E altre ali e un'altra aureola..."
+	},
+	"adamantgolem": {
+		"name": "Golem adamantino",
+		"desc": "Indistruttibile."
+	},
+	"maturereddragon": {
+		"name": "Drago rosso adulto"
+	},
+	"mythicvampire": {
+		"name": "Vampiro mitico"
+	},
+	"karnivex": {
+		"name": "Karnivex il Lock del Sangue",
+		"desc": "Il più debole degli Arcilock si è costruito la fama con il puro massacro.",
+		"flavor": "Karnivex non sapeva cosa fosse la sottigliezza."
+	},
+	"desilla": {
+		"name": "Desilla la Crudele",
+		"desc": "Tra gli Arcilock, Desilla era più incline ai piaceri che alla conquista."
+	},
+	"charmed": {
+		"name": "Foschia rossa"
+	},
+	"bodias": {
+		"name": "Bodias il Torvo"
+	},
+	"narz": {
+		"name": "Narz, il Fuso Nero"
+	},
+	"natureswrath": {
+		"name": "Ira della natura"
+	},
+	"m_avatar": {
+		"name": "Avatar",
+		"desc": "L'incarnazione di un dio."
+	},
+	"cthulhu": {
+		"name": "Cthulhu",
+		"flavor": "Nella sua dimora a R'lyeh, il morto Cthulhu attende sognando."
+	},
+	"jazid": {
+		"name": "Jazid",
+		"desc": "L'unico scopo di Jazid è uccidere chi porta la sua bussola.",
+		"flavor": "Le storie su Jazid erano già antiche quando Dhroze fu sepolta."
+	},
+	"m_ancientlich": {
+		"name": "Lich antico",
+		"desc": "Nemmeno un lich su cento vive abbastanza da arrivare a tanto."
+	},
+	"strativax1": {
+		"name": "Strativax, addormentato",
+		"desc": "Non sembra accorgersi della tua presenza."
+	},
+	"strativax2": {
+		"name": "Strativax, al risveglio",
+		"desc": "Gli occhi del drago cominciano ad aprirsi."
+	},
+	"strativax3": {
+		"name": "Strativax, sveglio",
+		"desc": "Ora Strativax è furioso per la tua intrusione impetuosa."
+	},
+	"gorborung": {
+		"name": "Il Gorborung",
+		"desc": "L'entità colossale nelle profondità del monte Gorbu, mai vista da occhi mortali.",
+		"flavor": "Quasi tutti concordano che è meglio che il Gorborung resti nell'oscurità."
+	},
+	"brittelwort": {
+		"name": "Brittelwort il Guardiano",
+		"desc": "Il silenzioso Brittelwort veglia sui monti Felkill, punendo ogni trasgressione.",
+		"flavor": "Somiglia in modo impressionante ai mimi minori."
+	},
+	"dhrozenknight": {
+		"name": "Cavaliere dhrozeno",
+		"desc": "Un cavaliere immortale di Dhroz. Su cinquanta caduti, uno viene fatto cavaliere.",
+		"flavor": "Per fuggire da Sarnagar bastava raccogliere i pezzi di un'unica armatura dhrozena."
+	},
+	"mummer": {
+		"name": "Mimo",
+		"desc": "Una forma senza voce dal cranio nudo e contorto.",
+		"flavor": "Si crede sia una forma corrotta dei Kell minori."
+	},
+	"netherwraith": {
+		"name": "Spettro degli inferi",
+		"desc": "Uno spirito avvolto in nebbie infernali nocive."
+	},
+	"reaper": {
+		"name": "Mietitore",
+		"desc": "Una manifestazione pura della morte: fugace, ma terribile oltre ogni misura."
+	},
+	"fetigern": {
+		"name": "Fetigern",
+		"desc": "Il terrore prima dell'Era del Vento."
+	},
+	"ouroboros": {
+		"name": "Uroboro",
+		"desc": "Il serpente che stringe la terra nelle sue scaglie."
+	},
+	"iceelemental2": {
+		"name": "Elementale del ghiaccio superiore",
+		"desc": "Cosa c'è di così spaventoso in un mucchio di ghiaccioli? Be'... questo."
+	},
+	"airelemental2": {
+		"name": "Elementale dell'aria superiore",
+		"desc": "Dev'essere stato tanto, tanto vento"
+	},
+	"fireelemental2": {
+		"name": "Elementale del fuoco superiore",
+		"desc": "Troppo caldo persino per guardarlo."
+	},
+	"earthelemental2": {
+		"name": "Elementale della terra superiore",
+		"desc": "Come si combatte il terreno stesso su cui stai?"
+	},
+	"tempestelemental": {
+		"name": "Elementale della tempesta",
+		"desc": "Assordante, violento e spietato. Si può solo sperare che passi da un'altra parte. Un vero disastro indomito."
+	},
+	"mudelemental": {
+		"name": "Elementale del fango",
+		"desc": "Una massa enorme che si muove e gocciola di continuo. Lenta, ma immensa. Un vero disastro indomito."
+	},
+	"magmaelemental": {
+		"name": "Elementale del magma",
+		"desc": "Implacabile e sempre in movimento. Ma calmo e sereno... almeno finché non lo provochi. Un vero disastro indomito."
+	},
+	"ashelemental": {
+		"name": "Elementale della cenere",
+		"desc": "Il peso di ciò che è andato perduto e la speranza di ciò che rinascerà. Ciò che resta di un disastro non è mai bello.",
+		"flavor": "Plin plin plon..."
+	},
+	"abyssal_dreg": {
+		"name": "Feccia dell'abisso"
+	},
+	"abyssal_lesser_shadow": {
+		"name": "Ombra minore dell'abisso"
+	},
+	"abyssal_rat_mother": {
+		"name": "Madre dei ratti dell'abisso"
+	},
+	"abyssal_rat": {
+		"name": "Ratto dell'abisso"
+	},
+	"abyssal_raven_flock": {
+		"name": "Stormo di corvi dell'abisso"
+	},
+	"abyssal_cinder_golem": {
+		"name": "Golem di brace dell'abisso"
+	},
+	"abyssal_proselyte": {
+		"name": "Proselito dell'abisso"
+	},
+	"abyssal_soldier": {
+		"name": "Soldato dell'abisso"
+	},
+	"abyssal_knight": {
+		"name": "Cavaliere dell'abisso"
+	},
+	"pestcontrol": {
+		"name": "Cantina che perde",
+		"log.name": "Parassiti eliminati",
+		"log.desc": "Il tuo maestro sarà contento di avere più spazio per il suo armamentario da mago. E hai trovato una scorta di vecchi materiali da lavoro che di sicuro nessuno rimpiangerà."
+	},
+	"stonyhills": {
+		"name": "Colline pietrose"
+	},
+	"treffilwoods": {
+		"name": "Margini del bosco di Treffil",
+		"desc": "Questi boschi incantati non sono particolarmente pericolosi."
+	},
+	"stonyhills_cavern": {
+		"name": "Grotte delle Colline pietrose",
+		"desc": "Tanti piccoli sistemi di grotte che portano a una zona di sottobosco nascosta tra rocce e pietre"
+	},
+	"underden": {
+		"name": "Covo sotterraneo",
+		"desc": "Il proverbiale covo di ladri."
+	},
+	"aragheights": {
+		"name": "Alture di Arag",
+		"desc": "Montagne brulle sulla costa di Arazor."
+	},
+	"goblincamp": {
+		"name": "Accampamento goblin",
+		"desc": "Quelle creature fastidiose sono ovunque."
+	},
+	"hauntedmanor": {
+		"name": "Villa infestata",
+		"desc": "Dopo il tramonto si sentono voci inquietanti in tutta la villa",
+		"flavor": "Ehi mago, sono il fantasma..."
+	},
+	"aragwastes": {
+		"name": "Distese di Arag",
+		"desc": "Una pianura arida che attraversa Arazor dalle Alture di Arag."
+	},
+	"orccamp": {
+		"name": "Accampamento orco",
+		"desc": "Un flagello per paesi e città.",
+		"flavor": "Lok'tar!"
+	},
+	"elementalrift": {
+		"name": "Squarcio elementale",
+		"desc": "Uno strappo nel tessuto della realtà porta a una terra di elementi puri."
+	},
+	"spidercave": {
+		"name": "Caverne brulicanti",
+		"desc": "Gli unici tesori qui sono quelli persi dagli avventurieri in cerca di tesori."
+	},
+	"aragogres": {
+		"name": "Caverna degli ogre",
+		"desc": "Un flagello per paesi e città."
+	},
+	"mtgorborung": {
+		"name": "Monte Gorborung",
+		"desc": "Una delle montagne più pericolose del mondo. In molti ne attraversano i passi; nessuno si avventura dentro."
+	},
+	"veldransstorehouse": {
+		"name": "Magazzino di Veldran",
+		"desc": "Veldran non riuscì mai a ricavarsi un regno dalle rovine del regno di Bodias. Ma accumulò un bel tesoro.",
+		"extdesc": "Edifici abbandonati e invasi dalla vegetazione. Ma in alcuni i sistemi di sicurezza sono ancora attivi."
+	},
+	"sereditetemple": {
+		"name": "Tempio seredita",
+		"desc": "Chi fossero, o perché abbiano costruito questo tempio in rovina sulle scogliere, è un mistero perduto nel tempo.",
+		"flavor": "Gli antichi serediti apprezzerebbero i nuovi abitanti del tempio?"
+	},
+	"veldranswreck": {
+		"name": "Relitto di Veldran",
+		"desc": "Al largo delle scogliere tempestose di Arazor, un ammasso di alberi spezzati segna il luogo di riposo della nave più grande mai varata dall'uomo."
+	},
+	"greatbog": {
+		"name": "La Grande Palude",
+		"desc": "Per centinaia di miglia la grande palude si stende sul cuore oscuro di Dhrune.",
+		"flavor": "Detta anche palude di Barden, anche se nessuno sa dire chi fosse esattamente Barden."
+	},
+	"ettinmarchcamp": {
+		"name": "Accampamento di Ettinmarch",
+		"desc": "Le pericolose terre selvagge di Ettinmarch sono una casa amata da bande di allegri ranger e druidi virtuosi."
+	},
+	"fetidbarrow": {
+		"name": "I Tumuli fetidi",
+		"desc": "Quando furono scoperti i tumuli fetidi, accoliti oscuri si radunarono intorno ai monticelli in cerca degli antichi patroni della loro arte."
+	},
+	"holyhall": {
+		"name": "Sala dei Santi",
+		"desc": "Vari spiriti divini vegliano sul mondo. E i più grandi hanno le loro sale e i loro regni."
+	},
+	"elementalplane": {
+		"name": "Piano elementale",
+		"desc": "Più a fondo nella terra degli elementi puri c'è una zona enorme con una densità di mana molto più alta. Qualcosa al suo interno causa questo fenomeno."
+	},
+	"desillagrotto": {
+		"name": "Grotta di Desilla",
+		"desc": "Il posto più piacevole al mondo in cui morire.",
+		"flavor": "Desilla era nota per i suoi divertimenti quanto per la sua spietatezza."
+	},
+	"charredkeep": {
+		"name": "Rocca carbonizzata",
+		"desc": "Le sue rovine fumanti ricominciano a bruciare.",
+		"flavor": "Bruciata e annerita dai suoi stessi abitanti."
+	},
+	"temple_of_strativax": {
+		"name": "Tempio di Strativax",
+		"desc": "I suoi accoliti nutrivano la bestia con offerte portate da mille leghe.",
+		"flavor": "Strativax si acciambellò per un pisolino. Il tempio andò in rovina, e le ere volarono via come foglie."
+	},
+	"belowgorborung": {
+		"name": "Sotto il monte Gorborung",
+		"desc": "Si dice che le radici della montagna scendano più in basso di quanto salgano le vette."
+	},
+	"abyssal_layer1": {
+		"name": "Profondità abissali: primo strato",
+		"desc": "In fondo al senza fondo si trova l'ingresso di un piano più scuro dell'inchiostro."
+	},
+	"catacrypts": {
+		"name": "Le Catacripte",
+		"desc": "L'antica Mirthemgnar scavò i suoi sotterranei finché non si unirono alle cavità sotto il mondo. Terrorizzati, li sigillarono per sempre. O almeno ci provarono.",
+		"flavor": "Giorno e notte le porte oscure restano aperte a tutti... ma tornare all'aria aperta... questa è l'impresa, questa è la fatica."
+	},
+	"enc_primer1": {
+		"name": "Abbecedario magico",
+		"desc": "Un'introduzione alla teoria magica."
+	},
+	"enc_workbook1": {
+		"name": "Quaderno di esercizi",
+		"desc": "Un libro sulle applicazioni pratiche della magia."
+	},
+	"enc_bookworm": {
+		"name": "Tarlo dei libri",
+		"desc": "Un anellide studioso che ha scelto casa tra le pagine di un tomo."
+	},
+	"mysticwater": {
+		"name": "Acque mistiche",
+		"desc": "Acqua impregnata di incantesimi."
+	},
+	"manatree": {
+		"name": "Albero del mana",
+		"desc": "Un albero accanto a una fonte magica mostra qualità sorprendenti."
+	},
+	"enc_heather": {
+		"name": "Boschetto di erica",
+		"desc": "Riposi all'ombra tra i fiori di erica."
+	},
+	"enc_tapestry": {
+		"name": "Arazzo occulto",
+		"desc": "Un arazzo dai significati strani e nascosti."
+	},
+	"foggydale": {
+		"name": "Valle nebbiosa",
+		"desc": "Qui la nebbia è così fitta che non vedi nemmeno le tue mani."
+	},
+	"enc_chest1": {
+		"name": "Forziere polveroso",
+		"desc": "Un forziere di legno malandato."
+	},
+	"enc_chest2": {
+		"name": "Forziere di ferro",
+		"desc": "Un solido forziere di ferro."
+	},
+	"enc_chest3": {
+		"name": "Forziere polveroso",
+		"desc": "Un forziere piccolo ma robusto."
+	},
+	"enc_chest4": {
+		"name": "Forziere di quercia",
+		"desc": "Un robusto forziere di quercia."
+	},
+	"enc_primer2": {
+		"name": "Abbecedario avanzato",
+		"desc": "Teoria magica più avanzata."
+	},
+	"enc_thyffr": {
+		"name": "Chiacchiere con Thyffr",
+		"desc": "Tra un mare di dettagli banali, Thyffr spesso rivela un po' di storia vera."
+	},
+	"enc_delki": {
+		"name": "Delki chiacchierone",
+		"desc": "I Delki dei boschi sanno molte cose, ma raramente sono coerenti."
+	},
+	"enc_gnome": {
+		"name": "Gnomo affabile",
+		"desc": "Uno gnomo è sempre ben disposto a chiacchierare davanti a una pinta o a una pipa."
+	},
+	"enc_gibber": {
+		"name": "Farfuglione",
+		"desc": "Si nascondono nelle piccole crepe e, in cambio di una malefatta, rivelano un segreto.",
+		"flavor": "La leggenda parla di un farfuglione enorme che risponde a qualsiasi domanda in cambio di un omicidio."
+	},
+	"enc_mummy": {
+		"name": "Resti mummificati",
+		"desc": "Un cadavere conservato dall'aria stantia."
+	},
+	"eeriemoans": {
+		"name": "Gemiti inquietanti",
+		"desc": "Senti un debole gemito, ma non riesci a capire da dove venga."
+	},
+	"strangebones": {
+		"name": "Ossa strane",
+		"desc": "Non hai mai visto ossa del genere."
+	},
+	"enc_embalm1": {
+		"name": "Apparato per l'imbalsamazione",
+		"desc": "Liquidi e recipienti per conservare i cadaveri."
+	},
+	"sarcophagus": {
+		"name": "Sarcofago",
+		"desc": "Un'antica bara segnata da rune sbiadite."
+	},
+	"enc_rats": {
+		"name": "Ratti della peste",
+		"desc": "Quei parassiti che sgattaiolano sono coperti di piaghe."
+	},
+	"hauntedglade": {
+		"name": "Radura infestata",
+		"desc": "Qui gli alberi hanno un aspetto inquietante."
+	},
+	"hiddencache": {
+		"name": "Nascondiglio segreto",
+		"desc": "Senti che c'è qualcosa sepolto qui vicino."
+	},
+	"murkywater": {
+		"name": "Acque torbide",
+		"desc": "Forme minacciose fluttuano sotto le acque torbide."
+	},
+	"enc_hettie": {
+		"name": "Hettie",
+		"desc": "Un antico grifone vive in cima alla torretta solitaria di Rithel, e Hettie passa le giornate a strigliarlo e nutrirlo."
+	},
+	"enc_pidwig": {
+		"name": "Parla con Pidwig",
+		"desc": "Pidwig è di poche parole, ma nei suoi viaggi ha visto molti misteri."
+	},
+	"pidwigtreasure": {
+		"name": "Tesoro di Pidwig",
+		"desc": "Negli anni Pidwig ha accumulato una bella collezione di gemme e manufatti.",
+		"flavor": "Forse si potrebbe convincerlo a separarsi da qualcuno..."
+	},
+	"starrysky1": {
+		"name": "Notte stellata",
+		"desc": "Un cielo limpido offre una vista infinita del firmamento."
+	},
+	"pidwigstars": {
+		"name": "Carte stellari di Pidwig",
+		"desc": "Esperto di calcoli astronomici, Pidwig condivide le sue numerose osservazioni."
+	},
+	"sombersunset": {
+		"name": "Tramonto cupo",
+		"desc": "Le onde che lambiscono la riva nel sole morente lasciano intuire segreti fuori dalla tua portata."
+	},
+	"brightvista": {
+		"name": "Panorama luminoso",
+		"desc": "Da una piccola altura si vedono terre lontanissime."
+	},
+	"enc_tome": {
+		"name": "Tomo runico",
+		"desc": "Anche solo decifrare le rune è un lavoro noioso."
+	},
+	"enc_history": {
+		"name": "Manoscritto dhrunico",
+		"desc": "Molto di ciò che fu è perduto.",
+		"flavor": "Perché ormai non vive più nessuno che lo ricordi."
+	},
+	"enc_workbook2": {
+		"name": "Quaderno del maestro",
+		"desc": "Un libro sulle applicazioni pratiche della magia."
+	},
+	"enc_furnace": {
+		"name": "Fornace di Fazbit",
+		"desc": "Le sue braci ardono ancora dopo secoli."
+	},
+	"enc_alchemy": {
+		"name": "Strumenti alchemici",
+		"desc": "L'uso di questi strumenti ti è del tutto oscuro."
+	},
+	"enc_statue2": {
+		"name": "Statua sgretolata",
+		"desc": "Gli antichi scalpellini spesso incidevano incantesimi nelle loro opere."
+	},
+	"enc_statue4": {
+		"name": "Statua eldar",
+		"desc": "Il suo volto consumato guarda il mondo dall'Era del Vento."
+	},
+	"enc_battle1": {
+		"name": "Antico campo di battaglia",
+		"desc": "Colline devastate e frammenti di armature segnano ancora un antico luogo di battaglia.",
+		"flavor": "L'unico ricordo di una guerra così terribile da spegnere per sempre la sete di battaglia dei Re del Sud."
+	},
+	"enc_mtpass": {
+		"name": "Passo di Thandhrun",
+		"desc": "Più alti persino del Gorborung, i passi di Thandhrun tuonano senza sosta."
+	},
+	"enc_oldstone": {
+		"name": "La vecchia pietra",
+		"desc": "Si dice che l'enorme testa di pietra e muschio sia antica quanto il mondo.",
+		"flavor": "Una voce sembra brontolare dal terreno."
+	},
+	"enc_sindel": {
+		"name": "Santuario della stella",
+		"desc": "Una brace di stella luminosa incastonata in un santuario.",
+		"flavor": "Non riesci a staccarla."
+	},
+	"enc_tenwick": {
+		"name": "Tenwick",
+		"desc": "Tenwick è spesso in cammino, ma è sempre felice di fermarsi a scambiare storie."
+	},
+	"enc_wyrd": {
+		"name": "Sorella fatale",
+		"desc": "La sorella fatale Hecubah aspetta sul ciglio della strada.",
+		"flavor": "I versi sciolti sono difficili da interpretare."
+	},
+	"enc_gap": {
+		"name": "Gola di Markhul",
+		"desc": "Guardando oltre il bordo vertiginoso, non vedi traccia del fondo."
+	},
+	"enc_mirror1": {
+		"name": "Specchio dell'introspezione",
+		"desc": "Ci sei solo tu."
+	},
+	"enc_mirror2": {
+		"name": "Specchio del falso riflesso",
+		"desc": "C'è qualcosa che non va nel vetro."
+	},
+	"enc_futuremirror": {
+		"name": "Specchio della predizione",
+		"desc": "Nel tuo riflesso scorrono visioni del futuro."
+	},
+	"enc_rageemirror": {
+		"name": "Specchio ribollente",
+		"desc": "Il vetro cattura il tuo sguardo e alimenta la tua ira."
+	},
+	"enc_mirrorhall": {
+		"name": "Corridoi riflettenti",
+		"desc": "Ti perdi presto tra i falsi corridoi."
+	},
+	"enc_voidmirror": {
+		"name": "Specchio del vuoto",
+		"desc": "Vedi tutte le forme riflesse con chiarezza, ma completamente nere.",
+		"flavor": "Ora vediamo come in uno specchio, in modo oscuro."
+	},
+	"enc_watermirror": {
+		"name": "Specchio d'acqua",
+		"desc": "Nello specchio sembri annegare."
+	},
+	"enc_pastmirror": {
+		"name": "Specchio della storia",
+		"desc": "Lo specchio mostra scene di tanto tempo fa."
+	},
+	"enc_farmirror": {
+		"name": "Uno specchio lontano",
+		"desc": "Lo specchio mostra scene di luoghi lontani."
+	},
+	"enc_sandstorm": {
+		"name": "Tempesta di sabbia",
+		"desc": "La sabbia rovente ti scortica la pelle."
+	},
+	"enc_oasis": {
+		"name": "Oasi",
+		"desc": "Una fonte fresca e alberi di palma spezzano la monotonia delle distese."
+	},
+	"enc_mirage": {
+		"name": "Miraggio",
+		"desc": "Viaggiare a lungo sotto il sole cocente produce visioni viscerali nella sabbia."
+	},
+	"enc_orremtrade": {
+		"name": "Posto di scambio perduto",
+		"desc": "In mezzo a una vasta desolazione, un'alta creatura dalla pelle grigia e senza occhi ti offre la sua merce.",
+		"flavor": "Parte di un antico circuito commerciale dimenticato che collegava le quattro antiche Chiuse."
+	},
+	"enc_madwinds": {
+		"name": "Venti di follia",
+		"desc": "Voci nel vento urlano e rimbombano nella tua mente."
+	},
+	"orrem_rains": {
+		"name": "Piogge di Orrem",
+		"desc": "Rare ma torrenziali, le piogge di Orrem sono considerate una meraviglia del mondo."
+	},
+	"enc_orrem_cave": {
+		"name": "Grotta nascosta",
+		"desc": "Le sabbie mobili rivelano una grotta rocciosa. Forse dentro sono rimasti dei manufatti."
+	},
+	"enc_caravan": {
+		"name": "Carovana",
+		"desc": "I cavalieri sono completamente nascosti sotto le vesti. Comunicano con suoni gutturali e gesti."
+	},
+	"enc_aeonclock": {
+		"name": "Orologio degli eoni",
+		"desc": "La leggenda dice che Thurn in persona costruì le dieci leghe di ingranaggi nelle sabbie di Orrem. Anno dopo anno, scandisce gli eoni infiniti.",
+		"flavor": "Il suo immenso quadrante non è nulla in confronto a ciò che si dice sia sepolto sotto."
+	},
+	"e_bloodgrass": {
+		"name": "Erba di sangue",
+		"desc": "Fili d'erba affilati come l'acciaio ti mordono gli stivali."
+	},
+	"e_spidermass": {
+		"name": "Sciame di ragni",
+		"desc": "Ammassati più in alto della tua testa, una massa eterogenea di ragni brulicanti sbarra il sentiero."
+	},
+	"e_snakemass": {
+		"name": "Sciame di serpenti",
+		"desc": "Contorcendosi a mucchi e penzolando dai rami, una massa di serpenti ricopre i dintorni."
+	},
+	"e_agolith": {
+		"name": "Agolito",
+		"desc": "Nascosto in uno stagno profondo, attira le prede con un ramo carico di frutti che gli cresce sulla testa."
+	},
+	"e_cockatrice": {
+		"name": "Coccatrice",
+		"desc": "Un incrocio innaturale tra serpente e gallo. Visto che il suo sguardo è morte, distogli gli occhi mentre ti avvicini."
+	},
+	"e_trumple": {
+		"name": "Trumple",
+		"desc": "Un albero tozzo con gambe corte e una faccia incastonata nel tronco.",
+		"flavor": "Non sa parlare, ma gli piace quando gli dai dell'olio."
+	},
+	"e_balmuth": {
+		"name": "Balmuth",
+		"desc": "Un rettile gigantesco ara la terra con la mascella per mangiare.",
+		"flavor": "Sembra preferire i sassi."
+	},
+	"e_moss_portal": {
+		"name": "Portale di pietra e muschio",
+		"desc": "Uno della dozzina di portali muschiosi ai margini del serraglio. Il loro uso è sconosciuto."
+	},
+	"e_big_scale": {
+		"name": "Scaglia dell'uroboro",
+		"desc": "Al centro del serraglio un'unica scaglia enorme si fonde con l'albero.",
+		"flavor": "Meglio non disturbarla."
+	},
+	"e_gryffon": {
+		"name": "Grifone",
+		"desc": "Creature in genere pacifiche, ma un grifone infuriato è letale."
+	},
+	"e_wyvern": {
+		"name": "Viverna",
+		"desc": "Si crede siano lontane parenti dei draghi; alcune sono persino velenose."
+	},
+	"e_hydra": {
+		"name": "Idra",
+		"desc": "Una bestia dalle molte teste le solleva dall'acqua."
+	},
+	"e_barghest": {
+		"name": "Barghest",
+		"desc": "La grande bestia simile a un cane è un presagio di morte."
+	},
+	"e_phoenix": {
+		"name": "Fenice",
+		"desc": "Tra gli uccelli più rari, qui non sono così insolite."
+	},
+	"e_pogler": {
+		"name": "Branco di pogler",
+		"desc": "I placidi pogler orientano al sole i dorsi coperti di foglie folte."
+	},
+	"e_flithy": {
+		"name": "Flithy",
+		"desc": "Incontri una creatura strisciante con venti zampe pelose e nient'altro."
+	},
+	"e_bestiary1": {
+		"name": "Arazzo del serraglio",
+		"desc": "Un arazzo intatto lì vicino mostra un indice parziale del serraglio."
+	},
+	"e_bestiary2": {
+		"name": "Bestiario",
+		"desc": "Un manuale di sapere sulle bestie riposa su un antico piedistallo."
+	},
+	"enc_scrollpile": {
+		"name": "Mucchio di pergamene",
+		"desc": "Qualcuno ha lasciato un po' di pergamene sparse alla rinfusa."
+	},
+	"enc_magicstream": {
+		"name": "Ruscello gorgogliante",
+		"desc": "Un bel ruscello gorgoglia qui. Lungo il suo corso scorre energia magica."
+	},
+	"enc_lilitscache": {
+		"name": "Nascondiglio segreto",
+		"desc": "Senti che c'è qualcosa sepolto qui vicino."
+	},
+	"enc_eyotchest": {
+		"name": "Forziere dimenticato",
+		"desc": "Un forziere polveroso ma robusto. Sembra che nessuno lo tocchi da tempo."
+	},
+	"enc_mossylogs": {
+		"name": "Tronchi muschiosi",
+		"desc": "Tronchi caduti coperti di muschio bloccano il sentiero."
+	},
+	"enc_mudpatch": {
+		"name": "Tratto fangoso",
+		"desc": "Un tratto di sentiero fangoso va attraversato con cura, o scivolerai."
+	},
+	"enc_woodlandcritters": {
+		"name": "Animaletti del bosco",
+		"desc": "Gli uccelli svolazzano qua e là e piccoli animali del bosco corrono in tutte le direzioni, ignorandoti."
+	},
+	"enc_smallcave": {
+		"name": "Piccola grotta",
+		"desc": "Poco più avanti, appena fuori dal sentiero, c'è una piccola grotta. Potrebbe valere la pena esplorarla, se non soffri di claustrofobia."
+	},
+	"enc_flowermeadow": {
+		"name": "Prato fiorito",
+		"desc": "Una radura soleggiata piena di fiori selvatici."
+	},
+	"enc_hugetree": {
+		"name": "Vecchio albero nodoso",
+		"desc": "Qui si erge un antico albero nodoso. Hai quasi l'impressione che ti stia guardando."
+	},
+	"enc_pidwigchest": {
+		"name": "Forziere polveroso",
+		"desc": "Un piccolo forziere chiuso a chiave prende polvere qui. Sembra che nessuno lo apra da tempo."
+	},
+	"rithel_fortifications": {
+		"name": "Fortificazioni di Rithel",
+		"desc": "Passi un po' di tempo a riparare e rinforzare le antiche fortificazioni di Rithel."
+	},
+	"rithel_grizzledveteran": {
+		"name": "Veterano brizzolato",
+		"desc": "Un vecchio ranger segnato dalle battaglie ti racconta le sue avventure passate."
+	},
+	"rithel_woods": {
+		"name": "Sorveglianza dei boschi",
+		"desc": "Passi un po' di tempo a sorvegliare la foresta vicina dall'alto delle mura di Rithel. Sembra tutto tranquillo."
+	},
+	"rithel_towerview": {
+		"name": "Vista dalla torre",
+		"desc": "Dalla cima della torre di Rithel hai una vista spettacolare dei dintorni."
+	},
+	"rithel_rangerpatrol": {
+		"name": "Pattuglia di ranger",
+		"desc": "Passa un gruppo di ranger dall'aria severa. Non sai se stiano arrivando o andando via, ma non hanno voglia di chiacchierare con te."
+	},
+	"enc_alchemy2": {
+		"name": "Trasmutazione alchemica",
+		"desc": "Questo apparato alchemico sembra pensato per trasformare il piombo in oro."
+	},
+	"enc_blazingheat": {
+		"name": "Calore rovente",
+		"desc": "Il caldo implacabile del sole ti martella."
+	},
+	"puppet_crystal": {
+		"name": "Cristallo pulsante",
+		"desc": "Uno strano cristallo pulsa ritmicamente nel buio. .... . .-.. .-.. ---"
+	},
+	"enc_crashingwaves": {
+		"name": "Onde che si infrangono",
+		"desc": "Onde enormi si infrangono contro la costa rocciosa."
+	},
+	"enc_dragonhoard": {
+		"name": "Tesoro del drago",
+		"desc": "Mucchi e mucchi d'oro, gioielli e altri oggetti di valore.",
+		"extdesc": "Però non hai tempo di raccoglierli tutti"
+	},
+	"enc_dead_spelunker": {
+		"name": "Resti di scheletro",
+		"desc": "I resti di un avventuriero caduto, con armi e attrezzatura sparse tutt'intorno."
+	},
+	"enc_ruined_camp": {
+		"name": "Attrezzatura da campo distrutta",
+		"desc": "Tende strappate e polverose, attrezzi rotti e piegati.",
+		"extdesc": "I resti di un accampamento. Non riesci a capire da quanto tempo sia stato abbandonato."
+	},
+	"enc_cave_treasure": {
+		"name": "Nascondigli della grotta",
+		"desc": "Un po' di vicoli ciechi con piccole nicchie usate per nascondere oggetti di valore."
+	},
+	"enc_glowing_crystal": {
+		"name": "Cristallo luminoso",
+		"desc": "Un cristallo misterioso che emana una luce morbida ed eterea.",
+		"extdesc": "Il cristallo pulsa di un'energia ultraterrena che attira la tua attenzione."
+	},
+	"enc_cavewater": {
+		"name": "Stagno sotterraneo",
+		"desc": "Una grande distesa d'acqua sotterranea."
+	},
+	"enc_fungal_warning": {
+		"name": "Piccoli funghi luminosi",
+		"desc": "Strani funghi luminosi che spuntano da fessure strette."
+	},
+	"enc_deep_falls": {
+		"name": "Buio pesto",
+		"desc": "Un pozzo profondo e buio. In fondo vedi una debole luce."
+	},
+	"enc_obsidian_vein": {
+		"name": "Vena di ossidiana",
+		"desc": "Una vena di ossidiana incastonata nella parete della grotta.",
+		"extdesc": "L'ossidiana brilla di una luce interiore scura."
+	},
+	"en_deeparmor": {
+		"name": "Armatura d'acciaio del nucleo",
+		"desc": "Potenzia un pezzo di armatura con l'acciaio del nucleo.",
+		"verb": "infondendo l'armatura"
+	},
+	"en_deepdmg": {
+		"name": "Rivestimento d'acciaio del nucleo",
+		"desc": "Riveste un'arma con l'acciaio del nucleo.",
+		"verb": "infondendo l'arma"
+	},
+	"evt_manafix": {
+		"name": "Correzione tecnica del mana massimo",
+		"desc": "Se vedi questo messaggio, segnalalo su Discord."
+	},
+	"evt_hall_time_1_add": {
+		"name": "Aggiunta tecnica del potenziamento Scissione temporale",
+		"desc": "Se vedi questo messaggio, segnalalo su Discord."
+	},
+	"recal_evil": {
+		"desc": "Aggiornamento interno: i giocatori non dovrebbero vederlo."
+	},
+	"recal_good": {
+		"desc": "Aggiornamento interno: i giocatori non dovrebbero vederlo."
+	},
+	"recal_immoral": {
+		"desc": "Aggiornamento interno: i giocatori non dovrebbero vederlo."
+	},
+	"recal_wicked": {
+		"desc": "Aggiornamento interno: i giocatori non dovrebbero vederlo."
+	},
+	"recal_decent": {
+		"desc": "Aggiornamento interno: i giocatori non dovrebbero vederlo."
+	},
+	"recal_respectable": {
+		"desc": "Aggiornamento interno: i giocatori non dovrebbero vederlo."
+	},
+	"evt_securityconsultantfix": {
+		"desc": "Se stai leggendo questo, segnalalo come bug."
+	},
+	"ruinedpalace_evt": {
+		"desc": "Se un giocatore legge questo, va segnalato come bug."
+	},
+	"ruinedcastle_evt": {
+		"desc": "Se un giocatore legge questo, va segnalato come bug."
+	},
+	"home_idrasil_sprout_evt": {
+		"desc": "Se un giocatore legge questo, va segnalato come bug."
+	},
+	"home_idrasil_saping_evt": {
+		"desc": "Se un giocatore legge questo, va segnalato come bug."
+	},
+	"home_waterfall_evt": {
+		"desc": "Se un giocatore legge questo, va segnalato come bug."
+	},
+	"restfix": {
+		"desc": "Se vedi questo messaggio, dillo su Discord."
+	},
+	"restfix2": {
+		"desc": "Se vedi questo messaggio, dillo su Discord."
+	},
+	"enchantedungrant": {
+		"desc": "Disattiva lo studio illecito, se non lo possedevi."
+	},
+	"evt_apprentice_movein": {
+		"name": "Trasloco nell'alcova",
+		"desc": "Evento interno: se lo vedi, segnalalo su Discord."
+	},
+	"sage": {
+		"desc": "Usa i poteri oracolari per rispondere alle domande dei supplicanti."
+	},
+	"neophyte": {
+		"flavor": "Perché il Maestro chiede così tante tasse?",
+		"actdesc": "L'ultimo gradino della tortuosa scala dell'apprendistato.",
+		"log.name": "Neofita",
+		"log.desc": "Il tuo maestro ha deciso che sei pronto a fare il passo successivo sul sentiero della magia. Puoi persino trasferirti in soffitta, se dimostri di essertelo guadagnato."
+	},
+	"t_0": {
+		"name": "Livello 0 - Magia solitaria",
+		"desc": "Alcuni dicono che lo studio della magia non comincia davvero finché non finisce l'apprendistato. La gente dice tante cose."
+	},
+	"t_1": {
+		"name": "Livello 1 - Magia professionale",
+		"desc": "Ogni provincia ha la sua manciata di apprendisti fuggiaschi e Adepti falliti. Non è raro che ladri e ranger conoscano un incantesimo o due. Non sono nulla in confronto al talento di un vero professionista."
+	},
+	"t_2": {
+		"name": "Livello 2 - Ascendente arcano",
+		"desc": "La massa dei dilettanti dell'arcano non raggiunge mai tali vette."
+	},
+	"t_3": {
+		"name": "Livello 3 - Maestria magica",
+		"desc": "Sei un maestro nel tuo campo della magia."
+	},
+	"t_4": {
+		"name": "Livello 4 - Stregoneria suprema",
+		"desc": "Nemmeno i maestri potrebbero sfidarti."
+	},
+	"t_5": {
+		"name": "Livello 5 - Magia dhrunica",
+		"desc": "Magia di un'epoca dimenticata."
+	},
+	"t_6": {
+		"name": "Livello 6 - Magia senza tempo",
+		"desc": "Le ere del mondo vanno e vengono; solo questa resiste."
+	},
+	"t0unlocker": {
+		"name": "Mago laureando",
+		"desc": "Avendo costruito solide basi di conoscenza magica per specializzarti, c'è ben poco che il tuo maestro possa ancora insegnarti.",
+		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+	},
+	"q_t0mustylibrary": {
+		"name": "Erudizione",
+		"desc": "Studiando tutti i testi più semplici del tuo maestro, hai afferrato a sufficienza i fondamenti della magia."
+	},
+	"q_t0mount": {
+		"name": "Cavaliere",
+		"desc": "I luoghi più interessanti sono troppo lontani per andarci a piedi: ti servirà l'aiuto del tuo fido destriero per spingerti oltre."
+	},
+	"q_t0arcanaaction": {
+		"name": "Nottambulo",
+		"desc": "Il tempo che sprechi a letto potrebbe essere speso bene quanto qualsiasi momento da sveglio. Accelera con la magia il recupero della mente per risparmiare quelle ore preziose."
+	},
+	"q_t0spells": {
+		"name": "Incantatore",
+		"desc": "Finalmente puoi esprimere i frutti dei tuoi studi plasmando il mana in incantesimi per l'avventura."
+	},
+	"t1unlocker": {
+		"name": "Competenza nel mana",
+		"desc": "Pur avendo appena finito gli studi, la tua sete di conoscenza non ha fine. Ora sei competente nell'uso della magia.",
+		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+	},
+	"q_t1mana": {
+		"name": "Spettro energetico",
+		"desc": "Le varie magie prismatiche nascono dal mana grezzo che assume forme di fenomeni naturali. Incanalale tutte nel tuo corpo per far progredire la ricerca."
+	},
+	"q_t1combat": {
+		"name": "Estirpa il brigantaggio",
+		"desc": "Esplorando hai individuato un covo di ladri nei dintorni. Sarebbe saggio stroncare la minaccia sul nascere, prima che scoprano le tue ricchezze.",
+		"flavor": "Rubare a un ladro non è peccato."
+	},
+	"q_t1explore": {
+		"name": "Scopri la cripta",
+		"desc": "Un sinistro antico luogo di sepoltura ai margini delle tue mappe è rimasto quasi inesplorato fino a oggi. Scopri cosa nasconde.",
+		"flavor": "Sembra abbastanza vecchio da essere archeologia invece che profanazione di tombe."
+	},
+	"q_t1house": {
+		"name": "Casa dolce casa",
+		"desc": "Alloggiare in questa locanda squallida con le sue stanze troppo care è una necessità temporanea. Cerca altre dimore."
+	},
+	"q_t1loom": {
+		"name": "Scrittoio incantato",
+		"desc": "Non è pratico scrivere a mano con fatica tutte queste centinaia di pergamene. Hai sentito dire che i maghi esperti affidano questo compito ai loro telai.",
+		"flavor": "Un approccio alla ricerca senza mani."
+	},
+	"q_t1equip": {
+		"name": "Ben armato",
+		"desc": "Anche se bersagliare i nemici con raffiche arcane o usare equipaggiamento da allenamento sembra ancora funzionare, con un'arma vera la tua forza in combattimento potrebbe salire di livello."
+	},
+	"t2unlocker": {
+		"name": "Perizia arcana",
+		"desc": "Superando persino gran parte dei maghi professionisti, la tua abilità arcana è considerata straordinaria.",
+		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+	},
+	"q_t2combat": {
+		"name": "Squarcio prismatico",
+		"desc": "Il regno degli elementi puri offrirà di certo ricche ricompense a chi è in grado di abbattere gli elementali che lo abitano.",
+		"flavor": "Dove trovano le gemme?"
+	},
+	"q_t2explore": {
+		"name": "L'età dell'oro di Vesparia",
+		"desc": "I mercati brulicanti della capitale di Vesparia attirano il meglio e il peggio della società. È ora di fare il tuo ingresso nel quartiere commerciale di Reedburgh."
+	},
+	"q_t2enchanting": {
+		"name": "Taumaturgia",
+		"desc": "Uno degli usi principali della magia, l'incantamento è l'abilità più essenziale perché un mago possa progredire."
+	},
+	"q_t2potion": {
+		"name": "Intrugli gorgoglianti",
+		"desc": "Filtri di ogni genere, usati di solito per potenziamenti duraturi o potenti effetti immediati. Utili a un mago che vuole ottimizzare."
+	},
+	"q_t2shopkeeping": {
+		"name": "Imprese mercantili",
+		"desc": "I tuoi esperimenti sembrano costare sempre più oro. Dovrai trovare modi per finanziare la ricerca."
+	},
+	"q_t2morality": {
+		"name": "Inclinazione morale",
+		"desc": "Anche il carattere morale di un mago può influenzare profondamente le sue capacità magiche. Fai un altro passo lungo il sentiero che hai scelto.",
+		"flavor": "È stata questa strada a scegliere me."
+	},
+	"t3unlocker": {
+		"name": "Mago eminente",
+		"desc": "Una capacità magica che i più possono solo sognare dopo una vita di studio. Ora sei tra i più talentuosi della tua generazione.",
+		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+	},
+	"q_t3combat_spider": {
+		"name": "Ragnatele lacere",
+		"desc": "Ragni mostruosi abitano quella grotta infestata, attirando gli avventurieri verso una fine avvolta nella seta. La loro seta però è di qualità eccellente per creare equipaggiamento."
+	},
+	"q_t3combat_gorborung": {
+		"name": "Trekking in montagna",
+		"desc": "Una delle scalate più pericolose di tutta Dhrune, piena di minacce per ogni aspirante alpinista. Sulla vetta ti senti in cima al mondo."
+	},
+	"q_t3explore": {
+		"name": "Il capolavoro di Fazbit",
+		"desc": "Il laboratorio del leggendario alchimista che si dice sia andato più vicino a creare la pietra filosofale. Anche se in rovina, puoi ancora trarre molta saggezza dagli esperimenti di Fazbit."
+	},
+	"q_t3books": {
+		"name": "Scrittore fantasma",
+		"desc": "È comune che i maghi potenti vincolino spiriti minori a compiti umili. Questi spiriti incatenati aumentano molto la tua produzione di testi.",
+		"flavor": "Conoscenza da un'altra vita."
+	},
+	"q_t3study": {
+		"name": "Gematria",
+		"desc": "Altri significati nascosti giacciono sotto la superficie di un testo magico: incanta i tuoi grimori per decifrare questi codici arcani."
+	},
+	"t4unlocker": {
+		"name": "Occultista esoterico",
+		"desc": "La tua potenza magica è ritenuta quasi disumana, oltre ciò che si crede possibile per un mortale.",
+		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+	},
+	"q_t4books": {
+		"name": "Bibliofilo",
+		"desc": "La tua opera è diventata così voluminosa che ora va custodita in una grande biblioteca."
+	},
+	"q_t4combat": {
+		"name": "Rovine della devozione",
+		"desc": "Sfida gli invasori che abitano il grande tempio dei Sereditti.",
+		"flavor": "Quali dei adoravano? Come mostravano la loro devozione? Ormai lo sa solo il mare."
+	},
+	"q_t4explore": {
+		"name": "Eco delle ere",
+		"desc": "Dove alcuni dei più grandi maghi della storia continuano le loro ricerche in isolamento, avendo reciso da tempo ogni legame col mondo."
+	},
+	"q_t4chronomancy": {
+		"name": "Biforcazione temporale",
+		"desc": "Come un fiume si divide in ruscelli minori, hai diviso in due il tuo tempo e ora puoi compiere più azioni contemporaneamente."
+	},
+	"q_t4spellcraft": {
+		"name": "Costruzione di incantesimi",
+		"desc": "Per i maghi davvero capaci è considerato un rito di passaggio iniziare a creare incantesimi di propria invenzione."
+	},
+	"q_t4rune": {
+		"name": "Operai runici",
+		"desc": "Specializzati soltanto nella forgiatura di rune, chiedono un prezzo più che giusto per ogni pietra runica."
+	},
+	"t5unlocker": {
+		"name": "Magia immemorabile",
+		"desc": "Un livello di magia visto solo nei miti, liquidato come poco più che favole. Eppure miri a un passo ancora più in là.",
+		"flavor": "Non più umano.",
+		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+	},
+	"q_t5combat_plane": {
+		"name": "Emissari del disastro",
+		"desc": "Nel cuore del regno elementale, scontrati con gli elementali superiori degni del nome di 'disastro'."
+	},
+	"q_t5combat_desilla": {
+		"name": "Covo del piacere",
+		"desc": "Dove l'harem di Desilla giace ancora insieme in felice unione. Metti fine ai loro insidiosi giochi."
+	},
+	"q_t5vivification": {
+		"name": "Resistenza infinita",
+		"desc": "Infondendo vitalità magica nei muscoli, ottieni una resistenza ben oltre i limiti umani."
+	},
+	"q_t5frosted": {
+		"name": "Dimora ventilata",
+		"desc": "Un raffreddamento magico perpetuo ti permette di condurre esperimenti di continuo con una stanchezza minima."
+	},
+	"q_t5nexus": {
+		"name": "Divisore di regni",
+		"desc": "Meraviglia dell'ingegneria magica, un nesso è la massima applicazione della magia dei piani: un portale permanente verso regni lontani."
+	},
+	"t6unlocker": {
+		"name": "Trascendenza eterna",
+		"desc": "Un potere insondabile, eppure dedichi questa eternità a ricerche ancora più profonde. Sei il più forte che un mago possa sperare di essere.",
+		"extdesc": "Necessaria per il prossimo avanzamento di classe."
+	},
+	"q_t6combat": {
+		"name": "Gloria cinerea",
+		"desc": "È un'occasione rara poter combattere uno dei famigerati Arcistregoni. Uccidi il più grande macellaio di uomini della storia, che ancora si aggira per queste terre."
+	},
+	"q_t6explore": {
+		"name": "Dune di Orrem",
+		"desc": "Le sabbie solitarie e piatte si estendono lontano, tutto ciò che resta delle grandi città di Orrem. Del tutto inospitali, riecheggiano ancora la magia di quel potente stato."
+	},
+	"q_t6voidlore": {
+		"name": "Ricambia lo sguardo",
+		"desc": "Il vuoto chiama. Impara a plasmarlo in spazio positivo e negativo utile.",
+		"flavor": "Ha sbattuto le palpebre per primo."
+	},
+	"q_t6astrallore": {
+		"name": "Desiderio su una stella",
+		"desc": "Segreti arcani sono sparsi per i cieli, nascosti in bella vista."
+	},
+	"q_t6werry": {
+		"name": "Dimensione tascabile",
+		"desc": "Usando con cura il tuo Nesso dhrunico, puoi costruire piani di varie energie magiche. Si rivelerebbero preziosissimi per altro spazio di stoccaggio."
+	},
+	"q_t6hall": {
+		"name": "Associazione dei maghi",
+		"desc": "Una sala dei maghi è dove si riuniscono i maghi più potenti, scambiandosi i segreti più custoditi. Davvero inarrestabili come forza unita."
 	}
 }
