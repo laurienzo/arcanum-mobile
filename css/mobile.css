@@ -206,3 +206,15 @@ html:lang(it) .log-title {
 		overflow-y: auto;
 	}
 }
+
+/* italiano: i nomi hanno già la maiuscola giusta */
+html:lang(it) .task-btn,
+html:lang(it) .item-name,
+html:lang(it) .lg-name,
+html:lang(it) div.groupTitle,
+html:lang(it) div.keytitle,
+html:lang(it) .home-furniture table,
+html:lang(it) .vitals,
+html:lang(it) .quickslot {
+	text-transform: none !important;
+}
