@@ -8412,27 +8412,27 @@
 		"name": "Commercio"
 	},
 	"sellbooks": {
-		"name": "Vendi tomi",
+		"name": "Commercia tomi",
 		"desc": "Anche con i migliori scribi, sono sempre sottovalutati.",
 		"verb": "contrattando sui tomi"
 	},
 	"sellcodices": {
-		"name": "Vendi codici",
+		"name": "Commercia codici",
 		"desc": "Vendi codici a chiunque li voglia.",
 		"verb": "contrattando sui codici"
 	},
 	"sellscrolls": {
-		"name": "Vendi pergamene",
+		"name": "Commercia pergamene",
 		"desc": "Vendi pergamene a chiunque passi.",
 		"verb": "contrattando sulle pergamene"
 	},
 	"mass_sellherbs": {
-		"name": "Vendi erbe",
+		"name": "Commercia erbe",
 		"desc": "Vendi erbe a chi vuole preparare pozioni o incenso.",
 		"verb": "contrattando sulle erbe"
 	},
 	"sellgems": {
-		"name": "Vendi gemme",
+		"name": "Commercia gemme",
 		"desc": "Vendi gemme a gioiellieri e commercianti.",
 		"verb": "contrattando sulle gemme"
 	},
