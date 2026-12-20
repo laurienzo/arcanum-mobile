@@ -49,6 +49,9 @@ export default {
 			return Game.state.getData(key).name.toTitleCase();
 		},
 		precise: precise,
+		togglePause(it) {
+			it.convertPaused = !it.convertPaused;
+		},
 	},
 	computed: {
 		allSections() {
@@ -87,13 +90,14 @@ export default {
 		<div class="conv-list">
 			<table v-for="(list, title) in allSections">
 				<tr>
-					<th colspan="4">{{ title.toTitleCase() }}</th>
+					<th colspan="5">{{ title.toTitleCase() }}</th>
 				</tr>
 				<tr>
 					<th>Converter</th>
 					<th>Total Inputs</th>
 					<th>Total Outputs</th>
 					<th>Converter Status</th>
+					<th></th>
 				</tr>
 				<tr v-for="it in list" :key="it.id" @mouseenter.capture.stop="itemOver($event, it)">
 					<td>{{ it.name.toTitleCase() + count(it) }}</td>
@@ -112,8 +116,15 @@ export default {
 						</div>
 					</td>
 					<td>
-						<div v-if="isFull(it)">Not running - output full</div>
+						<div v-if="it.convertPaused">Paused</div>
+						<div v-else-if="isFull(it)">Not running - output full</div>
 						<div v-else-if="isEmpty(it)">Not running - input missing</div>
+					</td>
+					<td class="pause-cell">
+						<button type="button" class="pause-btn" @click="togglePause(it)">
+							<span>{{ it.convertPaused ? "▶" : "⏸" }}</span>
+							<span class="pb-label">{{ it.convertPaused ? "Resume" : "Pause" }}</span>
+						</button>
 					</td>
 				</tr>
 			</table>
@@ -147,7 +158,12 @@ td {
 	padding-right: 5px;
 	border-right: solid 1px #000;
 	border-left: solid 1px #000;
-	width: 25%;
+	width: 22%;
+}
+
+td.pause-cell {
+	width: auto;
+	white-space: nowrap;
 }
 
 table tr:first-child {

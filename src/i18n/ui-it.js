@@ -472,3 +472,13 @@ Object.assign(EXACT, {
 	"Werry:": "Werry:",
 	"Move in": "Trasferisciti",
 });
+
+/* pausa convertitori */
+Object.assign(EXACT, {
+	Paused: "In pausa",
+	Resources: "Risorse",
+	"▶ Resume": "▶ Riprendi",
+	"⏸ Pause": "⏸ Pausa",
+	Resume: "Riprendi",
+	Pause: "Pausa",
+});

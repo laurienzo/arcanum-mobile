@@ -156,6 +156,10 @@ export default {
 		if (vars && vars.name) vars.name = this.sname;
 
 		if (vars && this.timer > 0) vars.timer = this.timer;
+		if (this.convertPaused) {
+			vars = vars || {};
+			vars.convertPaused = true;
+		}
 
 		return vars && Object.keys(vars).length ? vars : undefined;
 	},
@@ -170,6 +174,7 @@ export default {
 		if (data.template && typeof data.template === "object") data.template = data.template.id;
 		if (data.val) data.value = undefined;
 		data.name = this.sname;
+		if (this.convertPaused) data.convertPaused = true;
 
 		return data;
 	},

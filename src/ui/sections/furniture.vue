@@ -306,17 +306,50 @@ export default {
 						<td class="space" v-if="space">{{ it.cost[spaceId] || it.mod[spaceId] }}</td>
 
 						<template v-if="typeof it.max !== 'undefined'">
-							<td class="name">{{ it.name }}</td>
+							<td class="name">
+								{{ it.name }}
+								<button
+									v-if="it.convert && it.value > 0"
+									type="button"
+									class="pause-btn"
+									:title="it.convertPaused ? 'Resume' : 'Pause'"
+									@click.stop="it.convertPaused = !it.convertPaused">
+									<span>{{ it.convertPaused ? "▶" : "⏸" }}</span>
+									<span>{{ it.convertPaused ? "Resume" : "Pause" }}</span>
+								</button>
+							</td>
 							<td class="count">{{ it.value.valueOf() }}/{{ precise(it.max.valueOf(), 1, 1) }}</td>
 						</template>
 
 						<template v-else-if="it.repeat == true">
-							<td class="name">{{ it.name }}</td>
+							<td class="name">
+								{{ it.name }}
+								<button
+									v-if="it.convert && it.value > 0"
+									type="button"
+									class="pause-btn"
+									:title="it.convertPaused ? 'Resume' : 'Pause'"
+									@click.stop="it.convertPaused = !it.convertPaused">
+									<span>{{ it.convertPaused ? "▶" : "⏸" }}</span>
+									<span>{{ it.convertPaused ? "Resume" : "Pause" }}</span>
+								</button>
+							</td>
 							<td class="count">{{ it.value.valueOf() }}/∞</td>
 						</template>
 
 						<template v-else>
-							<td class="name">{{ it.name }}</td>
+							<td class="name">
+								{{ it.name }}
+								<button
+									v-if="it.convert && it.value > 0"
+									type="button"
+									class="pause-btn"
+									:title="it.convertPaused ? 'Resume' : 'Pause'"
+									@click.stop="it.convertPaused = !it.convertPaused">
+									<span>{{ it.convertPaused ? "▶" : "⏸" }}</span>
+									<span>{{ it.convertPaused ? "Resume" : "Pause" }}</span>
+								</button>
+							</td>
 							<td class="count">{{ it.value.valueOf() }}/1</td>
 						</template>
 
@@ -438,6 +471,11 @@ table .nameheader {
 table tr:nth-child(2n) {
 	background: var(--odd-list-color);
 }
+.pause-btn {
+	margin-left: 0.4em !important;
+	padding: 0.1em 0.5em;
+}
+
 .sortbutton {
 	align-self: flex-start;
 }

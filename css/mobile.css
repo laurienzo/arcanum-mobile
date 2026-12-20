@@ -310,3 +310,16 @@ html:lang(it) .quickslot {
 		font-size: 0.85em;
 	}
 }
+@media (max-width: 820px) {
+	div.converters .pb-label {
+		display: none;
+	}
+	div.converters td,
+	div.converters th {
+		padding-left: 3px !important;
+		padding-right: 3px !important;
+	}
+}
+.pause-btn {
+	font-variant-emoji: text;
+}

@@ -490,7 +490,7 @@ export default {
 			if (stat.locked === false && !stat.disabled && stat.convert) {
 				const convert = stat.convert;
 				//if something has a convert definition
-				if (stat.value > 0 && this.canPay(convert.input, convert.singular ? 1 : stat.value)) {
+				if (!stat.convertPaused && stat.value > 0 && this.canPay(convert.input, convert.singular ? 1 : stat.value)) {
 					let stripped = {}; //erase any effects with 0 value from blocking fills.
 					for (let a in convert.output.effect) {
 						if (convert.output.effect[a].value != 0) {
