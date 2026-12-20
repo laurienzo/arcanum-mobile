@@ -6807,14 +6807,16 @@
 		"desc": "Evento interno: se lo vedi, segnalalo su Discord."
 	},
 	"sage": {
-		"desc": "Usa i poteri oracolari per rispondere alle domande dei supplicanti."
+		"desc": "Usa i poteri oracolari per rispondere alle domande dei supplicanti.",
+		"name": "Saggio"
 	},
 	"neophyte": {
 		"flavor": "Perché il Maestro chiede così tante tasse?",
 		"actdesc": "L'ultimo gradino della tortuosa scala dell'apprendistato.",
 		"log.name": "Neofita",
 		"log.desc": "Il tuo maestro ha deciso che sei pronto a fare il passo successivo sul sentiero della magia. Puoi persino trasferirti in soffitta, se dimostri di essertelo guadagnato.",
-		"needtext": "Il maestro si rifiuta di insegnarti altro finché non ripulisci la Cantina che perde (scheda Avventura)."
+		"needtext": "Il maestro si rifiuta di insegnarti altro finché non ripulisci la Cantina che perde (scheda Avventura).",
+		"name": "Neofita"
 	},
 	"t_0": {
 		"name": "Livello 0 - Magia solitaria",
@@ -7502,7 +7504,8 @@
 		"desc": "Rende le tue vasche più efficienti."
 	},
 	"transfusions": {
-		"desc": "Impara a eseguire trasfusioni di forza vitale."
+		"desc": "Impara a eseguire trasfusioni di forza vitale.",
+		"name": "Trasfusioni"
 	},
 	"manatrans": {
 		"name": "Trasfusione d'energia",
@@ -7529,10 +7532,12 @@
 	"bloodshot": {
 		"desc": "Un proiettile fatto del tuo sangue mutila selvaggiamente il nemico.",
 		"flavor": "Lo metteresti in un sanguinaccio, ma non sei dell'umore.",
-		"extdesc": "Costa parte dei tuoi PV, in base a quante classi di maestria del sangue hai preso. Infligge danni in base ai tuoi PV massimi, migliorati con l'uso e con le classi del sangue prese."
+		"extdesc": "Costa parte dei tuoi PV, in base a quante classi di maestria del sangue hai preso. Infligge danni in base ai tuoi PV massimi, migliorati con l'uso e con le classi del sangue prese.",
+		"name": "Colpo di sangue"
 	},
 	"bloodspike": {
-		"desc": "Colpisce tutti i nemici con schegge cristallizzate di sangue carico di magia."
+		"desc": "Colpisce tutti i nemici con schegge cristallizzate di sangue carico di magia.",
+		"name": "Aculeo di sangue"
 	},
 	"bloodgem_acquisition": {
 		"name": "Iniezione coagulante",
@@ -8000,7 +8005,8 @@
 		"flavor": "Abbiamo messo il lancio nel tuo lancio, così puoi lanciare mentre lanci."
 	},
 	"duelist": {
-		"desc": "Maestro del combattimento uno contro uno, la velocità dei tuoi incantesimi è pari solo a quella del tuo stocco."
+		"desc": "Maestro del combattimento uno contro uno, la velocità dei tuoi incantesimi è pari solo a quella del tuo stocco.",
+		"name": "Duellante"
 	},
 	"rune_fencer": {
 		"name": "Schermidore runico",
@@ -8012,12 +8018,14 @@
 	"engagement": {
 		"desc": "Ingaggia il nemico a distanza ravvicinata, sacrificando la difesa per l'attacco.",
 		"flavor": "In guardia!",
-		"needtext": "L'arma equipaggiata deve essere uno stocco."
+		"needtext": "L'arma equipaggiata deve essere uno stocco.",
+		"name": "Ingaggio"
 	},
 	"disengage": {
 		"desc": "Salta via dal nemico, ripristinando le tue capacità difensive",
 		"flavor": "Adios!",
-		"needtext": "L'arma equipaggiata deve essere uno stocco."
+		"needtext": "L'arma equipaggiata deve essere uno stocco.",
+		"name": "Disimpegno"
 	},
 	"moulinet": {
 		"name": "Mulinello",
@@ -8066,7 +8074,8 @@
 		"desc": "Unisciti all'assemblea che riconosce il bene insito nella luce."
 	},
 	"lightbringer": {
-		"desc": "[D] La luce ti benedice nella tua missione di creare un mondo virtuoso."
+		"desc": "[D] La luce ti benedice nella tua missione di creare un mondo virtuoso.",
+		"name": "Portatore di luce"
 	},
 	"highpriest": {
 		"name": "Sommo sacerdote",
@@ -8399,7 +8408,8 @@
 		"flavor": "Adora gli scherzi infantili."
 	},
 	"shopkeeping": {
-		"desc": "Compra e vendi di tutto alla ricerca dell'oro."
+		"desc": "Compra e vendi di tutto alla ricerca dell'oro.",
+		"name": "Commercio"
 	},
 	"sellbooks": {
 		"name": "Vendi tomi",
@@ -8720,7 +8730,8 @@
 		"desc": "Prosciuga i cadaveri della forza vitale residua per prolungare la tua cupa esistenza."
 	},
 	"dreadlord": {
-		"desc": "Araldo della distruzione."
+		"desc": "Araldo della distruzione.",
+		"name": "Signore del terrore"
 	},
 	"shadowlore2": {
 		"name": "Maestria dell'ombra",
@@ -8760,7 +8771,8 @@
 		"name": "Ombre oscuranti superiori"
 	},
 	"gloom": {
-		"desc": "Riduce la resistenza del bersaglio alla magia d'ombra."
+		"desc": "Riduce la resistenza del bersaglio alla magia d'ombra.",
+		"name": "Tenebra"
 	},
 	"terrifyingvisage": {
 		"name": "Volto terrificante"
@@ -8774,7 +8786,8 @@
 		"desc": "Semplici contenitori per conservare i corpi."
 	},
 	"dungeon": {
-		"desc": "Un vasto complesso dove rinchiudere esperimenti pericolosi, creature letali e tutti quelli che ti scontentano."
+		"desc": "Un vasto complesso dove rinchiudere esperimenti pericolosi, creature letali e tutti quelli che ti scontentano.",
+		"name": "Segrete"
 	},
 	"model_skeleton": {
 		"name": "Scheletro modello",
@@ -9105,7 +9118,8 @@
 	},
 	"witch": {
 		"flavor": "'Che cosa fate?' 'Un'azione senza nome'",
-		"actdesc": "Entra nella pratica della stregoneria."
+		"actdesc": "Entra nella pratica della stregoneria.",
+		"name": "Strega"
 	},
 	"warlock": {
 		"name": "Stregone",
@@ -9291,7 +9305,8 @@
 		"desc": "La guglia ha restituito armi strane e interessanti; forse puoi trovare il modo di usarle."
 	},
 	"breakthrough": {
-		"desc": "Una svolta nelle tue meditazioni spirituali."
+		"desc": "Una svolta nelle tue meditazioni spirituali.",
+		"name": "Svolta"
 	},
 	"fastsoul": {
 		"name": "Tecniche di raffinazione",
@@ -9377,7 +9392,8 @@
 		"desc": "Uno specialista del combattimento che fonde la stregoneria con le tecniche marziali tradizionali."
 	},
 	"bladeweaver": {
-		"desc": "Hai portato oltre il tuo addestramento, intrecciando magia e acciaio con un tocco di grazia magica."
+		"desc": "Hai portato oltre il tuo addestramento, intrecciando magia e acciaio con un tocco di grazia magica.",
+		"name": "Tessilame"
 	},
 	"arcanedervish": {
 		"name": "Derviscio arcano",
@@ -9462,20 +9478,24 @@
 	"geomancer": {
 		"desc": "Signore delle rocce.",
 		"flavor": "Il tuo impero di terra.",
-		"actdesc": "Un mago specializzato nella manipolazione della terra e nella resistenza."
+		"actdesc": "Un mago specializzato nella manipolazione della terra e nella resistenza.",
+		"name": "Geomante"
 	},
 	"earthshaker": {
 		"desc": "Maestro della tettonica.",
 		"flavor": "Finalmente una licenza di subduzione!",
-		"actdesc": "Un maestro supremo delle magie distruttive della terra."
+		"actdesc": "Un maestro supremo delle magie distruttive della terra.",
+		"name": "Scuotiterra"
 	},
 	"titan": {
 		"desc": "Un manto di metallo e pietra.",
 		"flavor": "Di buon umore, i Titani scolpivano montagne. Di cattivo umore, le nazioni diventavano crateri.",
-		"actdesc": "Una forza della natura inarrestabile, il Titano è la Volontà incarnata."
+		"actdesc": "Una forza della natura inarrestabile, il Titano è la Volontà incarnata.",
+		"name": "Titano"
 	},
 	"geosculpting": {
-		"desc": "Piega la terra al tuo volere."
+		"desc": "Piega la terra al tuo volere.",
+		"name": "Geoscultura"
 	},
 	"earthlore2": {
 		"name": "Maestria della terra",
@@ -9516,7 +9536,8 @@
 		"desc": "Copriti con un guscio d'acciaio del nucleo."
 	},
 	"entomb": {
-		"desc": "Seppellisci i nemici in profondità sotto terra."
+		"desc": "Seppellisci i nemici in profondità sotto terra.",
+		"name": "Seppellire"
 	},
 	"earthspire": {
 		"name": "Guglia di terra",
@@ -9545,7 +9566,8 @@
 	},
 	"earthworks": {
 		"desc": "Mura robuste intorno alla tua casa, per scoraggiare gli aggressori incauti.",
-		"flavor": "Funge anche da tumulo funerario."
+		"flavor": "Funge anche da tumulo funerario.",
+		"name": "Terrapieni"
 	},
 	"geomeditation": {
 		"name": "Sintonia terrena",
@@ -9684,7 +9706,8 @@
 		"name": "Sintonia del werry"
 	},
 	"debitomancy": {
-		"desc": "Padroneggia ciò che è dovuto, e chi lo deve."
+		"desc": "Padroneggia ciò che è dovuto, e chi lo deve.",
+		"name": "Debitomanzia"
 	},
 	"burningrecords": {
 		"name": "Registri sempre ardenti",
@@ -9796,7 +9819,8 @@
 		"desc": "Trasforma debito e oro in nulla."
 	},
 	"debt": {
-		"desc": "Il debito ti sta divorando."
+		"desc": "Il debito ti sta divorando.",
+		"name": "Debito"
 	},
 	"mk_loan_shark": {
 		"name": "Evoca strozzino",
@@ -10128,7 +10152,8 @@
 	},
 	"kindling": {
 		"desc": "Ritagli di carta, pronti per la fiamma.",
-		"flavor": "Perfetti per accendere un fuoco."
+		"flavor": "Perfetti per accendere un fuoco.",
+		"name": "Esca da fuoco"
 	},
 	"blaze": {
 		"name": "Rogo",
@@ -10937,14 +10962,16 @@
 		"desc": "Un rapporto completo sulla ricognizione dei boschi di Treffil e della loro ecologia."
 	},
 	"necromancer": {
-		"desc": "Un maestro della magia della morte."
+		"desc": "Un maestro della magia della morte.",
+		"name": "Negromante"
 	},
 	"greynecromancer": {
 		"name": "Negromante grigio",
 		"desc": "Discepolo della morte."
 	},
 	"necromancy": {
-		"desc": "Magia proibita della morte."
+		"desc": "Magia proibita della morte.",
+		"name": "Negromanzia"
 	},
 	"undeadmastery": {
 		"name": "Maestria dei non morti"
@@ -10953,13 +10980,16 @@
 		"name": "Maestria delle ombre"
 	},
 	"bodies": {
-		"desc": "Corpi per la magia negromantica."
+		"desc": "Corpi per la magia negromantica.",
+		"name": "Cadaveri"
 	},
 	"skulls": {
-		"desc": "Teschio umano."
+		"desc": "Teschio umano.",
+		"name": "Teschi"
 	},
 	"bones": {
-		"desc": "Ossa umane."
+		"desc": "Ossa umane.",
+		"name": "Ossa"
 	},
 	"bonedust": {
 		"name": "Polvere d'ossa",
@@ -11051,7 +11081,8 @@
 		"flavor": "Riposa in pezzi."
 	},
 	"ossuary": {
-		"desc": "Ricettacolo per ossa."
+		"desc": "Ricettacolo per ossa.",
+		"name": "Ossario"
 	},
 	"ironcell": {
 		"name": "Cella di ferro",
@@ -11100,7 +11131,8 @@
 	},
 	"phylactory": {
 		"desc": "Strappa un pezzo della tua anima e conservalo in una gemma magica.",
-		"actname": "Crea filatterio"
+		"actname": "Crea filatterio",
+		"name": "Filatterio"
 	},
 	"up_lich": {
 		"name": "Lich",
@@ -11165,10 +11197,12 @@
 	},
 	"glassware": {
 		"desc": "Vetreria per conservare erbe o polveri.",
-		"flavor": "Un bel servizio di vetreria con coperchi abbinati."
+		"flavor": "Un bel servizio di vetreria con coperchi abbinati.",
+		"name": "Vetreria"
 	},
 	"urn": {
-		"desc": "Ricettacolo per la polvere."
+		"desc": "Ricettacolo per la polvere.",
+		"name": "Urna"
 	},
 	"unholyspecimens": {
 		"name": "Esemplari empi",
@@ -11294,7 +11328,8 @@
 	},
 	"suffocate": {
 		"desc": "Condensa una bolla d'acqua intorno al viso del nemico.",
-		"needtext": "Per lanciare questo incantesimo devi avere attivo Senso dell'acqua."
+		"needtext": "Per lanciare questo incantesimo devi avere attivo Senso dell'acqua.",
+		"name": "Soffocare"
 	},
 	"holdingbreath": {
 		"name": "Trattenendo il respiro"
@@ -11328,7 +11363,8 @@
 	},
 	"desalination": {
 		"desc": "Ottieni acqua dolce direttamente dalla fonte più grande che ci sia.",
-		"verb": "desalinizzando"
+		"verb": "desalinizzando",
+		"name": "Desalinizzazione"
 	},
 	"pearl_diving": {
 		"name": "Pesca di perle",
@@ -11381,7 +11417,8 @@
 	},
 	"jetty": {
 		"desc": "Barriere robuste intorno alla tua casa, per scoraggiare gli aggressori incauti.",
-		"flavor": "Funge anche da sepoltura in mare."
+		"flavor": "Funge anche da sepoltura in mare.",
+		"name": "Frangiflutti"
 	},
 	"sharpenspear": {
 		"name": "Affila la lancia",
@@ -12061,7 +12098,8 @@
 		"flavor": "Nessun legame con l'uso dei postini per consegnare materiali instabili."
 	},
 	"instability": {
-		"desc": "Il tempo è una cosa pericolosa. Cerca di non svanire dall'esistenza"
+		"desc": "Il tempo è una cosa pericolosa. Cerca di non svanire dall'esistenza",
+		"name": "Instabilità"
 	},
 	"clepsydra100": {
 		"name": "Armadio a orologeria",
@@ -12322,7 +12360,8 @@
 		"desc": "Una saetta di magma liquido incandescente."
 	},
 	"firestorm": {
-		"desc": "Fai piovere l'inferno dall'alto."
+		"desc": "Fai piovere l'inferno dall'alto.",
+		"name": "Tempesta di fuoco"
 	},
 	"cauterizewounds": {
 		"name": "Cauterizza ferite",
@@ -14203,7 +14242,8 @@
 	},
 	"puppets": {
 		"desc": "Facili da controllare, ma fondamentalmente inerti.",
-		"flavor": "Un utente esperto potrebbe mettere in scena uno spettacolo meraviglioso."
+		"flavor": "Un utente esperto potrebbe mettere in scena uno spettacolo meraviglioso.",
+		"name": "Marionette"
 	},
 	"machinae": {
 		"name": "Macchine",
@@ -14307,7 +14347,8 @@
 	},
 	"puppeteer": {
 		"desc": "Assembla e controlla servitori meccanici.",
-		"flavor": "Qualunque cosa accadesse, i fili non si sarebbero spezzati."
+		"flavor": "Qualunque cosa accadesse, i fili non si sarebbero spezzati.",
+		"name": "Burattinaio"
 	},
 	"mechanist": {
 		"name": "Meccanista",
@@ -14428,9 +14469,155 @@
 		"desc": "Un manuale sui metodi per smontare le macchine. Però non dice niente su come rimontarle."
 	},
 	"campfire": {
-		"needtext": "Devi vivere all'aperto."
+		"needtext": "Devi vivere all'aperto.",
+		"name": "Falò"
 	},
 	"smite": {
-		"needtext": "L'arma equipaggiata deve essere contundente."
+		"needtext": "L'arma equipaggiata deve essere contundente.",
+		"name": "Castigo"
+	},
+	"iron": {
+		"name": "Ferro"
+	},
+	"quicksteel": {
+		"name": "Acciaio rapido"
+	},
+	"adamant": {
+		"name": "Adamantio"
+	},
+	"leather": {
+		"name": "Cuoio"
+	},
+	"aetherhide": {
+		"name": "Pelle eterea"
+	},
+	"cotton": {
+		"name": "Cotone"
+	},
+	"rubies": {
+		"name": "Rubini"
+	},
+	"diamonds": {
+		"name": "Diamanti"
+	},
+	"t_slash": {
+		"name": "Da taglio"
+	},
+	"t_pierce": {
+		"name": "Perforante"
+	},
+	"t_blunt": {
+		"name": "Contundente"
+	},
+	"t_sword": {
+		"name": "Spada"
+	},
+	"t_rapier": {
+		"name": "Stocco"
+	},
+	"t_hammer": {
+		"name": "Martello"
+	},
+	"t_spear": {
+		"name": "Lancia"
+	},
+	"pendulum": {
+		"name": "Pendolo"
+	},
+	"jeweler": {
+		"name": "Gioielliere"
+	},
+	"telescope": {
+		"name": "Telescopio"
+	},
+	"menagerie": {
+		"name": "Serraglio"
+	},
+	"mineshaft": {
+		"name": "Pozzo di miniera"
+	},
+	"hallSize": {
+		"name": "Dimensione della sala"
+	},
+	"etherealness": {
+		"name": "Eterealità"
+	},
+	"chant": {
+		"name": "Canto"
+	},
+	"naturecamp": {
+		"name": "Accampamento nella natura"
+	},
+	"eatchildren": {
+		"name": "Divora bambini"
+	},
+	"hallofmirrors": {
+		"name": "Sala degli specchi"
+	},
+	"charm": {
+		"name": "Fascino"
+	},
+	"taunting": {
+		"name": "Provocazione"
+	},
+	"provoking": {
+		"name": "Provocante"
+	},
+	"hiding": {
+		"name": "Nascosto"
+	},
+	"camouflaged": {
+		"name": "Mimetizzato"
+	},
+	"icethorn": {
+		"name": "Spina di ghiaccio"
+	},
+	"nightshade": {
+		"name": "Morella"
+	},
+	"blackrot": {
+		"name": "Marciume nero"
+	},
+	"belladonna": {
+		"name": "Belladonna"
+	},
+	"milkweed": {
+		"name": "Asclepiade"
+	},
+	"crimsonice": {
+		"name": "Ghiaccio cremisi"
+	},
+	"coldsteel": {
+		"name": "Acciaio gelido"
+	},
+	"permafrost": {
+		"name": "Permafrost"
+	},
+	"frostbite": {
+		"name": "Congelamento"
+	},
+	"stabilize": {
+		"name": "Stabilizza"
+	},
+	"tangled": {
+		"name": "Impigliato"
+	},
+	"encyclopedia": {
+		"name": "Enciclopedia"
+	},
+	"mangle": {
+		"name": "Sbranare"
+	},
+	"Splendor": {
+		"name": "Splendore"
+	},
+	"braveaura": {
+		"name": "Aura di coraggio"
+	},
+	"crypt": {
+		"name": "Cripta"
+	},
+	"demonology": {
+		"name": "Demonologia"
 	}
 }
