@@ -465,3 +465,10 @@ Object.assign(EXACT, {
 	weapon: "Arma",
 	"winter ❄️": "Inverno ❄️",
 });
+
+/* casa */
+Object.assign(EXACT, {
+	"Home:": "Casa:",
+	"Werry:": "Werry:",
+	"Move in": "Trasferisciti",
+});
