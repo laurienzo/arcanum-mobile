@@ -33,7 +33,7 @@ export const loadOverlay = async dir => {
 	if (LANG === "en") return null;
 	if (overlay) return overlay;
 	try {
-		const r = await window.fetch(dir + "i18n/" + LANG + ".json");
+		const r = await window.fetch(dir + "i18n/" + LANG + ".json", { cache: "no-cache" });
 		overlay = r.ok ? await r.json() : {};
 	} catch (e) {
 		console.warn("traduzione non caricata", e);
