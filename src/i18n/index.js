@@ -78,7 +78,8 @@ const lowerExact = new Map(Object.entries(EXACT).map(([k, v]) => [k.toLowerCase(
 const prefixes = Object.entries(PREFIX).sort((a, b) => b[0].length - a[0].length);
 
 export const translateText = s => {
-	const t = s.trim();
+	const t0 = s.trim();
+	const t = t0.replace(/\s+/g, " ");
 	if (!t || t.length > 300) return null;
 	let r = exact.get(t);
 	if (r === undefined) r = lowerExact.get(t.toLowerCase());
@@ -100,7 +101,7 @@ export const translateText = s => {
 		}
 	}
 	if (r === undefined || r === t) return null;
-	return s.replace(t, r);
+	return s.replace(t0, r);
 };
 
 const doNode = n => {

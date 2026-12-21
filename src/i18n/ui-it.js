@@ -542,3 +542,11 @@ Object.assign(EXACT, {
 	Adaptation: "Adattamento", Birthsign: "Segno di nascita", Basicsource: "Fonte di base", Werry: "Werry",
 	Familiar: "Famiglio", Barrier_upgrade: "Barriera", Trickerypranks: "Scherzi", Restmod: "Riposo",
 });
+
+/* traduzioni aggiuntive delle schede */
+import { EXACT_EXTRA, REGEX_EXTRA, tokenize } from "./ui-it-extra.js";
+Object.assign(EXACT, EXACT_EXTRA);
+delete PREFIX["Title: "];
+delete PREFIX["Title Earned: "];
+REGEX.unshift(...REGEX_EXTRA.slice(0, 1));
+REGEX.push(...REGEX_EXTRA.slice(1), [/[\s\S]*/, t => tokenize(t) ?? t]);
