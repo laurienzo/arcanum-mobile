@@ -39,7 +39,11 @@ export default {
 		convertRate(lookups) {
 			let rate = 0;
 			for (let converter of Game.state.converters) {
-				if (!checkConverterOutputsFull(converter) && !checkConverterInputEmpty(converter)) {
+				if (
+					!converter.convertPaused &&
+					!checkConverterOutputsFull(converter) &&
+					!checkConverterInputEmpty(converter)
+				) {
 					const amount = converter.convert.singular ? 1 : converter.value;
 					if (converter.convert.input) {
 						Object.keys(converter.convert.input).forEach(key => {
